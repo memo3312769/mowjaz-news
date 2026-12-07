@@ -1,176 +1,268 @@
 {
-  "updatedAt": "2026-12-06T23:01:40.783Z",
+  "updatedAt": "2026-12-07T04:13:55.226Z",
   "items": [
     {
-      "title": "مسيّرة حوثية تصيب برج الفيصلية في الرياض والجيش الأمريكي يرجح سقوط مقاتلة إف-16 قرب هرمز بنيران صديقة",
-      "link": "https://www.france24.com/ar/%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7/20261206-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-%D9%87%D8%AC%D9%88%D9%85-%D8%A8%D9%85%D8%B3%D9%8A%D8%B1%D8%A9-%D8%AD%D9%88%D8%AB%D9%8A%D8%A9-%D8%A8%D8%B1%D8%AC-%D8%A7%D9%84%D9%81%D9%8A%D8%B5%D9%84%D9%8A%D8%A9-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6-%D8%B3%D9%82%D9%88%D8%B7-%D9%85%D9%82%D8%A7%D8%AA%D9%84%D8%A9-%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D9%8A%D8%A9-%D8%A5%D9%81-16-%D9%85%D8%B6%D9%8A%D9%82-%D9%87%D8%B1%D9%85%D8%B2-%D8%A7%D8%AD%D8%AA%D9%85%D8%A7%D9%84-%D9%86%D9%8A%D8%B1%D8%A7%D9%86-%D8%B5%D8%AF%D9%8A%D9%82%D8%A9",
-      "description": "تبنى الحوثيون الهجوم على برج الفيصلية في الرياض مساء الأحد، غداة تهديدهم باستهدافه، وأفاد الدفاع المدني السعودي بأضرار محدودة من دون إصابات. وقرب مضيق هرمز، أشار الجيش الأمريكي إلى أن مقاتلة إف-16 سقطت الجمعة بعدما استهدفتها طائرة أمريكية أخرى عن طريق الخطأ، بحسب تقييمه الأولي. وفي غزة، أكد مصدران في حماس مقتل قائد كتائب القسام نافذ صبيح في غارة إسرائيلية.",
-      "date": "Sun, 06 Dec 2026 22:58:15 GMT",
-      "source": "France 24 العربية",
-      "sourceScore": 10,
-      "sourceType": "official-rss",
-      "cat": "العالم",
-      "image": "https://s.france24.com/media/display/a8ca9824-f186-11f1-b2a9-bb901a9e300d/w:1024/p:16x9/AP23005560694589.jpg",
+      "title": "لمحات سريعة في طقس اليوم الإثنين - جريدة الديار",
+      "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE13dVFOUEFNR2lQdUxmcWhvbXJNbkdfenZhVG55dVk5ZWduTVR3Smt6bGNSODhlRzZmU00zR2VEYzRCeWc?oc=5",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiQ0FVX3lxTE13dVFOUEFNR2lQdUxmcWhvbXJNbkdfenZhVG55dVk5ZWduTVR3Smt6bGNSODhlRzZmU00zR2VEYzRCeWc?oc=5\" target=\"_blank\">لمحات سريعة في طقس اليوم الإثنين</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">جريدة الديار</font>",
+      "date": "Mon, 07 Dec 2026 00:55:41 GMT",
+      "source": "Google News مصر",
+      "sourceScore": 6,
+      "sourceType": "aggregator",
+      "cat": "مصر",
+      "image": "",
       "sourceCount": 1,
       "sources": [
-        "France 24 العربية"
+        "Google News مصر"
       ]
     },
     {
-      "title": "Watch: What hurdles remain before a new Israeli government forms?",
-      "link": "https://www.bbc.co.uk/news/videos/cmx2rveez66ko?at_medium=RSS&at_campaign=rss",
-      "description": "Gadi Eisenkot told Israel's President Isaac Herzog he is ready to form a government. The BBC's Jon Donnison explains what hurdles remain.",
-      "date": "Sun, 06 Dec 2026 22:51:59 GMT",
+      "title": "حالة الطقس اليوم الإثنين - جريدة الديار",
+      "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBfY3BZek1jNWRGNFQtSXppU20tajcyc2tLMXBEdmJTeVd1QVFyWEdVcW96cGhvOXJuejhNZ3NVdkRlQmM?oc=5",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBfY3BZek1jNWRGNFQtSXppU20tajcyc2tLMXBEdmJTeVd1QVFyWEdVcW96cGhvOXJuejhNZ3NVdkRlQmM?oc=5\" target=\"_blank\">حالة الطقس اليوم الإثنين</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">جريدة الديار</font>",
+      "date": "Mon, 07 Dec 2026 00:07:42 GMT",
+      "source": "Google News مصر",
+      "sourceScore": 6,
+      "sourceType": "aggregator",
+      "cat": "مصر",
+      "image": "",
+      "sourceCount": 1,
+      "sources": [
+        "Google News مصر"
+      ]
+    },
+    {
+      "title": "موعد زيادة المعاشات الجديدة 2027 - جريدة الديار",
+      "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE1FYVBXTGM0ZXpSVnhzWW96RXJLZEhsYjFCYWRXcGRKeVlfWlVlLXlFT1ZMZ250TU5EUjZiYjVuY0dCSnc?oc=5",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiQ0FVX3lxTE1FYVBXTGM0ZXpSVnhzWW96RXJLZEhsYjFCYWRXcGRKeVlfWlVlLXlFT1ZMZ250TU5EUjZiYjVuY0dCSnc?oc=5\" target=\"_blank\">موعد زيادة المعاشات الجديدة 2027</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">جريدة الديار</font>",
+      "date": "Sun, 06 Dec 2026 21:42:36 GMT",
+      "source": "Google News مصر",
+      "sourceScore": 6,
+      "sourceType": "aggregator",
+      "cat": "مصر",
+      "image": "",
+      "sourceCount": 1,
+      "sources": [
+        "Google News مصر"
+      ]
+    },
+    {
+      "title": "مصر تسعى لانتزاع عضوية مجلس الأمن للمرة الخامسة - www.alghad.tv",
+      "link": "https://news.google.com/rss/articles/CBMi1ANBVV95cUxNWXhSNTdGZ1dqN1QtMFR2dV9tMElzV0JIRHNjdlpNcnplOUdxcWNYZmtSeVRTcnZCQWFWdUlVaTBOeVlKWnYwaTE3Z3BxOEFoZUlKX0VBRFVORmdiMEQ3Y3AxaXZYLVFtRlFzbkxBajBnZDFRb1J1WnZNbDhUaUtqYlBMRGQwNzBoVnpVTUFFLWpiTXBTTmJKQkxKRWxTbXprOWtHa2RHYW02UjF5WWFCdzZ3YThTUkpyM09BY0FWcktmYmtjemZtUXlTd3prNjRGQ1F3NWVxNmU4WVkwcVpqb1lBSXp4SnViMnhMemZOR0pjTmluaktBMGdWWno2RE0tZjBiUzlqM29vZTVhZzJOaGNjV2RWVFpxcmEyd3BpeWlTVzh2WkZrcUFoOXJqWXczREhHUjQ0aDBtZ0piR0NsQW13LWRtQk1mQXhMVVNieEt1bDg0Q3FQTVFtZ29hOEQ4LVo3cVNZSkM1TVYtRUoxcVNfT1AwTEdmd0dsOTN0Z3JsME5pSjMtUnBJd1dSM0IzTno2X1JsTU1SOFRLZnMwdi1yb2xSVk5jQUdlLWVwOUIxWXd4V055aEZ5RGJtRVpiOWdvYmZZSjlQRkVOd3V4ckYwekI?oc=5",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMi1ANBVV95cUxNWXhSNTdGZ1dqN1QtMFR2dV9tMElzV0JIRHNjdlpNcnplOUdxcWNYZmtSeVRTcnZCQWFWdUlVaTBOeVlKWnYwaTE3Z3BxOEFoZUlKX0VBRFVORmdiMEQ3Y3AxaXZYLVFtRlFzbkxBajBnZDFRb1J1WnZNbDhUaUtqYlBMRGQwNzBoVnpVTUFFLWpiTXBTTmJKQkxKRWxTbXprOWtHa2RHYW02UjF5WWFCdzZ3YThTUkpyM09BY0FWcktmYmtjemZtUXlTd3prNjRGQ1F3NWVxNmU4WVkwcVpqb1lBSXp4SnViMnhMemZOR0pjTmluaktBMGdWWno2RE0tZjBiUzlqM29vZTVhZzJOaGNjV2RWVFpxcmEyd3BpeWlTVzh2WkZrcUFoOXJqWXczREhHUjQ0aDBtZ0piR0NsQW13LWRtQk1mQXhMVVNieEt1bDg0Q3FQTVFtZ29hOEQ4LVo3cVNZSkM1TVYtRUoxcVNfT1AwTEdmd0dsOTN0Z3JsME5pSjMtUnBJd1dSM0IzTno2X1JsTU1SOFRLZnMwdi1yb2xSVk5jQUdlLWVwOUIxWXd4V055aEZ5RGJtRVpiOWdvYmZZSjlQRkVOd3V4ckYwekI?oc=5\" target=\"_blank\">مصر تسعى لانتزاع عضوية مجلس الأمن للمرة الخامسة</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">www.alghad.tv</font>",
+      "date": "Sun, 06 Dec 2026 20:23:27 GMT",
+      "source": "Google News مصر",
+      "sourceScore": 6,
+      "sourceType": "aggregator",
+      "cat": "مصر",
+      "image": "",
+      "sourceCount": 1,
+      "sources": [
+        "Google News مصر"
+      ]
+    },
+    {
+      "title": "لم تتفق معهما على إقامة علاقة جنسية.. ماذا حدث بواقعة طلاب مصر الجديدة؟ - Masrawy",
+      "link": "https://news.google.com/rss/articles/CBMixgRBVV95cUxOcGd0UVdYZVMxZlg1MzM0VmF5eGJpNGJXdzBQMUhGT2k1UnFmNzR2Zk9WZUZiT3A1Uk1Oc1hmajNWVUpualR1U0U4bURKSE5jMzV6YjFGeXVjWldDaHJManR2bXVlZUk0cDFWNVdOcTE1TWM3MEJUUDhOQVpyVDZGZ0NCbmpBYTFrREhYUHNrOFpMeGlWYVNqNFVGWG5nTm1fU3hFWFZGbVc1TUU3QzF1MjhrblIxU1J1eFFCcnBMaXU4TEk1RlhNQ1MycjlEeV9rYkd6VWJOWV9WMFFqZmpDbndXUWdSTklLZjk4b1EtSnMyblJYWHBCbk8zYnR3OGZwY3ZYa0h3UzktTERJUDVCaHhYTXNSamZkczIxanlmcktDUDRrajVVbjJIQmxRVWo4RlZUdHBRVmo3SHdxWEJNN3pGVzBzM2hCZDRRUGdnR2lISVZXbVYtemNGU2JnQWtqU1BsT1BnTEtXZ1doa2VDUVEyeTdKcHlCOHdTeGtVaktxTnVFc0g0bTdaSGhoLWFrc0NwTU1FSlJmVE1YQXhWb2p6UWsyRmYzSmN5SzRydTlRcE5udHhlU3FUS0U1M2RlSmRScDR5THYxWXpUTDFZQ3dPNmxXOHNGTWVxUzBUckNHMmFnQTJaWjRxZkV4XzFEV3Q2V3IwOWV2ZlNMU3VYNm5pTWJYdzNZeDJ1ZjVyZ3VaN2tNX1dUbk5tTW1HMUhWN2w1N2NvZ1VCRmZFUWFiWVFTWUJ2N3o1RFBTdXMyYmNiS2d6ZmfSAcsEQVVfeXFMT0ZzTnVQLXRuOTd3X2lEcTd5WkZUcGE0VU0xVGYzeW9sNS1UdFFFUXRUMXU5eHRLYVBlTFZuSmc1QnZwbFYtWll4UWFfUFYyZ3J5LU1FSnpHS1dqa2dYYjRJMjlrLWlrMHpXb2htVDRpX1NZdXprOGIwOHRWSDk3VUdLa2dLdDJrMkR3ZWRDV05rOTB2MnNvT0tubmdWUHBubWtqNXJXY0xIYTZFdlA0WnlkMmNENXdHS1N5RS0wQXlOeVNILVJJQ0k2M01SNTdLdFc4YlVaOUlYRmlQUTk1N1hoWjR2V3NpZEtfd3Z3LUE0eWk3dzV5VmpBQWhBbDBZZF9DbFZMYloxd2xWbnMtcnp2VlFFeEM2TlNjSXZOcGo2LU5zSW83UkowNnc2SnFkWFJ0MWtqREx6Y3JWM3Y0bjBOMTczTWtScTFBd2hyekltRTJ2cU9xeFlEZlRxREpPTEtWbEFtUjgtRTJfaWUzdjFvUGFDNXhNRVZoUDBBczUyLVJqMXlTdmpKOVRFUEIwVm1iSHNmMHVuQS1WUWlLc0tTam54MWp6eEZYamEyaC1KZXBDN2Z4eXJmLWpxVUY0V1lxNmF6d0U4eVpQMmVzM0d6R2RSTlFhdS1MUG5VLV83V0E0ZjEzSi1VRE42MTNPYXVPTWIxWW5sYVNBWTlUcUZaX3NHcXBtY0ExcXl1RUF3M2F0YjZ2bjdlRkZDRC1leUZyaE1Ta3NFTTN2bTV3MFJRdmZjZVZrNkFuN282SHpxeEpfTlJ3aFRNNFU?oc=5",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMixgRBVV95cUxOcGd0UVdYZVMxZlg1MzM0VmF5eGJpNGJXdzBQMUhGT2k1UnFmNzR2Zk9WZUZiT3A1Uk1Oc1hmajNWVUpualR1U0U4bURKSE5jMzV6YjFGeXVjWldDaHJManR2bXVlZUk0cDFWNVdOcTE1TWM3MEJUUDhOQVpyVDZGZ0NCbmpBYTFrREhYUHNrOFpMeGlWYVNqNFVGWG5nTm1fU3hFWFZGbVc1TUU3QzF1MjhrblIxU1J1eFFCcnBMaXU4TEk1RlhNQ1MycjlEeV9rYkd6VWJOWV9WMFFqZmpDbndXUWdSTklLZjk4b1EtSnMyblJYWHBCbk8zYnR3OGZwY3ZYa0h3UzktTERJUDVCaHhYTXNSamZkczIxanlmcktDUDRrajVVbjJIQmxRVWo4RlZUdHBRVmo3SHdxWEJNN3pGVzBzM2hCZDRRUGdnR2lISVZXbVYtemNGU2JnQWtqU1BsT1BnTEtXZ1doa2VDUVEyeTdKcHlCOHdTeGtVaktxTnVFc0g0bTdaSGhoLWFrc0NwTU1FSlJmVE1YQXhWb2p6UWsyRmYzSmN5SzRydTlRcE5udHhlU3FUS0U1M2RlSmRScDR5THYxWXpUTDFZQ3dPNmxXOHNGTWVxUzBUckNHMmFnQTJaWjRxZkV4XzFEV3Q2V3IwOWV2ZlNMU3VYNm5pTWJYdzNZeDJ1ZjVyZ3VaN2tNX1dUbk5tTW1HMUhWN2w1N2NvZ1VCRmZFUWFiWVFTWUJ2N3o1RFBTdXMyYmNiS2d6ZmfSAcsEQVVfeXFMT0ZzTnVQLXRuOTd3X2lEcTd5WkZUcGE0VU0xVGYzeW9sNS1UdFFFUXRUMXU5eHRLYVBlTFZuSmc1QnZwbFYtWll4UWFfUFYyZ3J5LU1FSnpHS1dqa2dYYjRJMjlrLWlrMHpXb2htVDRpX1NZdXprOGIwOHRWSDk3VUdLa2dLdDJrMkR3ZWRDV05rOTB2MnNvT0tubmdWUHBubWtqNXJXY0xIYTZFdlA0WnlkMmNENXdHS1N5RS0wQXlOeVNILVJJQ0k2M01SNTdLdFc4YlVaOUlYRmlQUTk1N1hoWjR2V3NpZEtfd3Z3LUE0eWk3dzV5VmpBQWhBbDBZZF9DbFZMYloxd2xWbnMtcnp2VlFFeEM2TlNjSXZOcGo2LU5zSW83UkowNnc2SnFkWFJ0MWtqREx6Y3JWM3Y0bjBOMTczTWtScTFBd2hyekltRTJ2cU9xeFlEZlRxREpPTEtWbEFtUjgtRTJfaWUzdjFvUGFDNXhNRVZoUDBBczUyLVJqMXlTdmpKOVRFUEIwVm1iSHNmMHVuQS1WUWlLc0tTam54MWp6eEZYamEyaC1KZXBDN2Z4eXJmLWpxVUY0V1lxNmF6d0U4eVpQMmVzM0d6R2RSTlFhdS1MUG5VLV83V0E0ZjEzSi1VRE42MTNPYXVPTWIxWW5sYVNBWTlUcUZaX3NHcXBtY0ExcXl1RUF3M2F0YjZ2bjdlRkZDRC1leUZyaE1Ta3NFTTN2bTV3MFJRdmZjZVZrNkFuN282SHpxeEpfTlJ3aFRNNFU?oc=5\" target=\"_blank\">لم تتفق معهما على إقامة علاقة جنسية.. ماذا حدث بواقعة طلاب مصر الجديدة؟</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Masrawy</font>",
+      "date": "Sun, 06 Dec 2026 20:12:00 GMT",
+      "source": "Google News مصر",
+      "sourceScore": 6,
+      "sourceType": "aggregator",
+      "cat": "مصر",
+      "image": "",
+      "sourceCount": 1,
+      "sources": [
+        "Google News مصر"
+      ]
+    },
+    {
+      "title": "مصر منارة القرآن - بوابة أخبار اليوم الإلكترونية",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQcWxCS0pCSHFrWkdVejFnVGQxUG93YjE4UUQzZnRLclo0MnliOWVvR2hpMjQ3MUJyblJhc1BmUHBzaWZkQXBJWmFTc3FxZnhkQXFPdlF4OEJtaFc5Wk1zLVU3SC1JOVFlVmFGN3pJSVA3TFRObDhsMWlSUFdiT1cyMzZILVpHQzF0U1NsZ1kyVVoyOXB4UkxXZUJwSDNrOEt6bGhaa3M4OTA0WXV5MW5YNlpwSXRMT2VaQjQ0TUp3TENsMWZOQ0FXdHVqcnFhcWxPdUE?oc=5",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMi0gFBVV95cUxQcWxCS0pCSHFrWkdVejFnVGQxUG93YjE4UUQzZnRLclo0MnliOWVvR2hpMjQ3MUJyblJhc1BmUHBzaWZkQXBJWmFTc3FxZnhkQXFPdlF4OEJtaFc5Wk1zLVU3SC1JOVFlVmFGN3pJSVA3TFRObDhsMWlSUFdiT1cyMzZILVpHQzF0U1NsZ1kyVVoyOXB4UkxXZUJwSDNrOEt6bGhaa3M4OTA0WXV5MW5YNlpwSXRMT2VaQjQ0TUp3TENsMWZOQ0FXdHVqcnFhcWxPdUE?oc=5\" target=\"_blank\">مصر منارة القرآن</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">بوابة أخبار اليوم الإلكترونية</font>",
+      "date": "Sun, 06 Dec 2026 19:50:33 GMT",
+      "source": "Google News مصر",
+      "sourceScore": 6,
+      "sourceType": "aggregator",
+      "cat": "مصر",
+      "image": "",
+      "sourceCount": 1,
+      "sources": [
+        "Google News مصر"
+      ]
+    },
+    {
+      "title": "ماذا حدث لسعر الذهب اليوم في مصر بحلول التعاملات المسائية؟ - Masrawy",
+      "link": "https://news.google.com/rss/articles/CBMihARBVV95cUxNOENHVlMyRXRTTkRxQmpKczhyZ2pMZ3lxZjVwWEFsemc4Tk9TeTNBbjVwQjhVb1BuRXJXN3dOSE91blFQZk56eTkyQ3FBcFp5SzltSEJCMDFqN0FBQm1jRlpab1JxWlNjdDZRY1ZXaWxFblcwS0hjS1kyQjljOUlQNEdoaGI4X2dJS2cxcVBNVk5lUi1pOS1SLWlwM3VYT2NlN05hZXNnRjFfVHNrd3R5YkRWMGFxVUM2SzdCZ3M3eTRwR2ZvaVpCRnNzOVBNZFpoU2RWZldvTHpSU1J5WFlTWDZmZnV1T0tMTFJfWUJ3NFBFVlhic1QwWldNUHpxZDNianJLaTVqVDdrMUpKbXEzU0ViTVdwS0dRZ0otSGFKdVNSNDNDcThJeGRzaXVzVk92YU9Nb1VCTGpiVWR3ajNoaFQ5MDFRMzFiT2VXUmYwcjZISTlrMXZad3hVSEpYQ1ZFWWw4WTBFc1loSU1DMHBibThnUjVncmVURzlVbWI0NDU3SWt0b3l6M0hwVXItUnpKbjZreGNlTE1YbHBrcko3THJXSjRsZzlsN3lwdmxuamxtZC1mQ2JWQnBMbEs1N2JXRVdwSjJncUtjS3Nsb1FOckgzMldnYnQtVHMzeWdWZmtET3VUSmpVSlpfQ01Vbm91NmhHQzE2STdQVVdKaVJDX0ExZnfSAYoEQVVfeXFMT3E2VGlDVzdWMjhPbjlIQ0ZMRjh6WE5vcG1hR0JBRzQ1eFkybF9va0xReENmaTBKdG5sS2p0ZTBwQkYtSGdEb213X1hYM1pWemtXUG5xNHZKZXl4VE5TaUFIMlhITmJ4QnpmOEphbjhmOE9UX3pQTktxQU1NcjJnQWlwczM0RENJRENKOUJuSXZMSm9BeS1PYkxPajdZOFU1THJvRGFtQ1FwMU5YRDluaHFxYjh2a0o5M1NDdU5mbno1SGZFODU5WXhZWWN4VFlVNWFzamd4a0NBc0Fpd241QW5kV2h5UWJLZjlrLUotRktjcWVXNjl3YTZoQnNHa3RpSDd0ZGhEYjhrTzc1Qm1jMlBDY01KZzU1VEtvVkhSU183N1FhQl9Wb21LcDc4Sk8yN2RQdlZvZTlKLWFaMnptRVpVSkhqdS1yNnc5MUw1MzZzVXR4eDNFMWxybk5jWi1Vc1Z4T01lYjF4a2FGa0FmUUNoekpKNHI0SjUxSld2YnNSb2ZoMEZwWnNreW1vZm1ZX1FPazJiaDRLWWpFNElYTGVCaU1wNGtLV0pHSlVSVHJVV2Jkb21uYWdGdEs5cWM0Q292RlJ3VmVBT1Rld1Zuc2dPVkh5OEtXT19JbVdaM0kyWUVOdlZjUndzZnFQYWh2RGhqT2lOWXN3WmktcHk1XzBkUmVOYnJ6cFZB?oc=5",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMihARBVV95cUxNOENHVlMyRXRTTkRxQmpKczhyZ2pMZ3lxZjVwWEFsemc4Tk9TeTNBbjVwQjhVb1BuRXJXN3dOSE91blFQZk56eTkyQ3FBcFp5SzltSEJCMDFqN0FBQm1jRlpab1JxWlNjdDZRY1ZXaWxFblcwS0hjS1kyQjljOUlQNEdoaGI4X2dJS2cxcVBNVk5lUi1pOS1SLWlwM3VYT2NlN05hZXNnRjFfVHNrd3R5YkRWMGFxVUM2SzdCZ3M3eTRwR2ZvaVpCRnNzOVBNZFpoU2RWZldvTHpSU1J5WFlTWDZmZnV1T0tMTFJfWUJ3NFBFVlhic1QwWldNUHpxZDNianJLaTVqVDdrMUpKbXEzU0ViTVdwS0dRZ0otSGFKdVNSNDNDcThJeGRzaXVzVk92YU9Nb1VCTGpiVWR3ajNoaFQ5MDFRMzFiT2VXUmYwcjZISTlrMXZad3hVSEpYQ1ZFWWw4WTBFc1loSU1DMHBibThnUjVncmVURzlVbWI0NDU3SWt0b3l6M0hwVXItUnpKbjZreGNlTE1YbHBrcko3THJXSjRsZzlsN3lwdmxuamxtZC1mQ2JWQnBMbEs1N2JXRVdwSjJncUtjS3Nsb1FOckgzMldnYnQtVHMzeWdWZmtET3VUSmpVSlpfQ01Vbm91NmhHQzE2STdQVVdKaVJDX0ExZnfSAYoEQVVfeXFMT3E2VGlDVzdWMjhPbjlIQ0ZMRjh6WE5vcG1hR0JBRzQ1eFkybF9va0xReENmaTBKdG5sS2p0ZTBwQkYtSGdEb213X1hYM1pWemtXUG5xNHZKZXl4VE5TaUFIMlhITmJ4QnpmOEphbjhmOE9UX3pQTktxQU1NcjJnQWlwczM0RENJRENKOUJuSXZMSm9BeS1PYkxPajdZOFU1THJvRGFtQ1FwMU5YRDluaHFxYjh2a0o5M1NDdU5mbno1SGZFODU5WXhZWWN4VFlVNWFzamd4a0NBc0Fpd241QW5kV2h5UWJLZjlrLUotRktjcWVXNjl3YTZoQnNHa3RpSDd0ZGhEYjhrTzc1Qm1jMlBDY01KZzU1VEtvVkhSU183N1FhQl9Wb21LcDc4Sk8yN2RQdlZvZTlKLWFaMnptRVpVSkhqdS1yNnc5MUw1MzZzVXR4eDNFMWxybk5jWi1Vc1Z4T01lYjF4a2FGa0FmUUNoekpKNHI0SjUxSld2YnNSb2ZoMEZwWnNreW1vZm1ZX1FPazJiaDRLWWpFNElYTGVCaU1wNGtLV0pHSlVSVHJVV2Jkb21uYWdGdEs5cWM0Q292RlJ3VmVBT1Rld1Zuc2dPVkh5OEtXT19JbVdaM0kyWUVOdlZjUndzZnFQYWh2RGhqT2lOWXN3WmktcHk1XzBkUmVOYnJ6cFZB?oc=5\" target=\"_blank\">ماذا حدث لسعر الذهب اليوم في مصر بحلول التعاملات المسائية؟</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Masrawy</font>",
+      "date": "Sun, 06 Dec 2026 17:00:00 GMT",
+      "source": "Google News مصر",
+      "sourceScore": 6,
+      "sourceType": "aggregator",
+      "cat": "مصر",
+      "image": "",
+      "sourceCount": 1,
+      "sources": [
+        "Google News مصر"
+      ]
+    },
+    {
+      "title": "وزير الشباب والرياضة يجتمع مع رئيس مجلس إدارة شركة مصر سيناء لبحث سبل التعاون المشترك وفرص الاستثمار في المجال الرياضي - وزارة الشباب والرياضة",
+      "link": "https://news.google.com/rss/articles/CBMi-AZBVV95cUxQVEhZc2xJUjYtWjRtYi1BWHlWVlYxOU8tdkZsaEI3NURfc0R4RURDVnBndVVKY1h5c1FOUG83THdXSkVxWkFrcDJvZjMyR3lPcVQ1S2J1bjBJWnFVTlMxeGp5UXhzSHRyVHJsSE5OSVpMNTZLTG5jNjlEbG1wT2tRWklyanFuSWxma1pYWXItV2V6VG9XMk5aYUhnTFU4Z3VLejNfUEtuaUZRdnpZU2pQdGdTQjdyNUpuR0pDZ0t6cE5uUFhuZGdlUFFqbm8tWWNMNy1ETzFDVFVSTC1WbEMxNFYteUFsV1lCUE1hMGVWRHZJV2RYaTY3Mzdudm94c01HSWVvUmNIUlQxeks3aThfMjdtSl9GV08xMmFJUUo4cWhsUFJ0TVA4UlcxUHJYZlBLX0dfaThna2g2TzdRVkNzUkZaY0tFdTRSQ2haLVdKOTc0WWNkSWpOeGgxQzVzdHIyZ3A2MEJxcXkzLXlndlp3cnpEVjhldHNkVjJwX3lRSldwYWFiQVh6dEhPWVBDWXZxUzRfbkxYSUJ2ckFnUFA3eF83eEUzcGFjZ3h2VFJoeG82ZjNHamJKZUhZNHVldjJrNjd1bml6Y3dfVFotV09aMWtwaXduX00ySE94QW50RjdfVk5Dc002SzJnZ1hzZFBGX0IybHRDbTZiUjIyeFRYd3NidjZscnV2VjljY2lseEhMT3pPN3MwZTdRbVN4WmJGYmU4UEp0eWdwUjJzRUFMb1J6REU3NW5naWJTb2F6dGxIc28zNTVtcVR3aS11eUxSNm9odFhHc1ZkLU5uSXZQYllDVXdDRTJlaFBrRXJKbk91X1lJQ3QtWEw3NC1aUnpGUGdqLTN4N05SVmhZaS1DdF9TanlsU2VQNncwaVA4aDRzMXZ0dUpBTUo2QzZ3ejlVb24xbUlQbXd3ODVFRTlzamNYOE1OTWhrRFhBZTllMElCQllYNUtBTXd2Z3VmbnZfM1BoREFLZTB1Sk1OSFI0ZmtQUGwwWU4xU2JhM2N0THRPeGVZRTJXQzlMNVgtT2lqZWRkWXB0NERFWkxZUEJTSktMcTNzRW5rZGNmS3F3OEhBdGxXSExZQ3lFdzFKa2dnZlRZNGxOdXFoenBBLVlyQzQ2U1N0R0VtYWxjZjRNcmZqMjJsdzdRbWFCOWdNVVFZWnVtcmdjVmw?oc=5",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMi-AZBVV95cUxQVEhZc2xJUjYtWjRtYi1BWHlWVlYxOU8tdkZsaEI3NURfc0R4RURDVnBndVVKY1h5c1FOUG83THdXSkVxWkFrcDJvZjMyR3lPcVQ1S2J1bjBJWnFVTlMxeGp5UXhzSHRyVHJsSE5OSVpMNTZLTG5jNjlEbG1wT2tRWklyanFuSWxma1pYWXItV2V6VG9XMk5aYUhnTFU4Z3VLejNfUEtuaUZRdnpZU2pQdGdTQjdyNUpuR0pDZ0t6cE5uUFhuZGdlUFFqbm8tWWNMNy1ETzFDVFVSTC1WbEMxNFYteUFsV1lCUE1hMGVWRHZJV2RYaTY3Mzdudm94c01HSWVvUmNIUlQxeks3aThfMjdtSl9GV08xMmFJUUo4cWhsUFJ0TVA4UlcxUHJYZlBLX0dfaThna2g2TzdRVkNzUkZaY0tFdTRSQ2haLVdKOTc0WWNkSWpOeGgxQzVzdHIyZ3A2MEJxcXkzLXlndlp3cnpEVjhldHNkVjJwX3lRSldwYWFiQVh6dEhPWVBDWXZxUzRfbkxYSUJ2ckFnUFA3eF83eEUzcGFjZ3h2VFJoeG82ZjNHamJKZUhZNHVldjJrNjd1bml6Y3dfVFotV09aMWtwaXduX00ySE94QW50RjdfVk5Dc002SzJnZ1hzZFBGX0IybHRDbTZiUjIyeFRYd3NidjZscnV2VjljY2lseEhMT3pPN3MwZTdRbVN4WmJGYmU4UEp0eWdwUjJzRUFMb1J6REU3NW5naWJTb2F6dGxIc28zNTVtcVR3aS11eUxSNm9odFhHc1ZkLU5uSXZQYllDVXdDRTJlaFBrRXJKbk91X1lJQ3QtWEw3NC1aUnpGUGdqLTN4N05SVmhZaS1DdF9TanlsU2VQNncwaVA4aDRzMXZ0dUpBTUo2QzZ3ejlVb24xbUlQbXd3ODVFRTlzamNYOE1OTWhrRFhBZTllMElCQllYNUtBTXd2Z3VmbnZfM1BoREFLZTB1Sk1OSFI0ZmtQUGwwWU4xU2JhM2N0THRPeGVZRTJXQzlMNVgtT2lqZWRkWXB0NERFWkxZUEJTSktMcTNzRW5rZGNmS3F3OEhBdGxXSExZQ3lFdzFKa2dnZlRZNGxOdXFoenBBLVlyQzQ2U1N0R0VtYWxjZjRNcmZqMjJsdzdRbWFCOWdNVVFZWnVtcmdjVmw?oc=5\" target=\"_blank\">وزير الشباب والرياضة يجتمع مع رئيس مجلس إدارة شركة مصر سيناء لبحث سبل التعاون المشترك وفرص الاستثمار في المجال الرياضي</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">وزارة الشباب والرياضة</font>",
+      "date": "Sun, 06 Dec 2026 16:38:10 GMT",
+      "source": "Google News مصر",
+      "sourceScore": 6,
+      "sourceType": "aggregator",
+      "cat": "مصر",
+      "image": "",
+      "sourceCount": 1,
+      "sources": [
+        "Google News مصر"
+      ]
+    },
+    {
+      "title": "مصر تدعو إلى «تكثيف وتكامل» جهود الوسطاء لخفض التصعيد في المنطقة - الشرق الأوسط",
+      "link": "https://news.google.com/rss/articles/CBMiqwVBVV95cUxPZnBoejFSd3RkbmUzeWlYUFRHdnA1OFhjY0VmUDhBTzhCYmtVZF83NXBfb3FWYXV6MjRNZ3liYzBzNXRZM2ZnZUluUDhKOXBqTkxKVzJsSWJHSTBaRXpXbHdRcW10VTlIZTN0QmI5Ykk1ZVZtV2FsSnNOWWdaNGN0cjZkMmZybjhLeFJCRTlDVXkweTkwTVJHOHZFU1R4SXVSTzVTczBFSUx1Vlp2TW1yeFpnY1hyOF9mYkdGbzkzY3RjX1gtS1lXUjFYMWlLYklTalFEa1FieWV2YjZGbDFBNlIzU19jTFJhM3k3bl8tNHBiZTNfa3Z1dUFJblF3OC14MnZZekF4Z05xc25jN281U0k2TWxVM2JZU2hUUVlCMlZnV2dXRU8tUTUtZUMyeGNoMnJXX3RzdWNmZmJHeDRiU1VmOFdYTHJVejBFV2E3YjZ1aEVRZ2dsSnJBNVVBblhWcmVCNFJYaGV3aVZORmNxcXNNb0hFU2UwM1RvLWxMRU42QnYwR3hDb0o3RGctQmFUc09xbWJWTFFjeGtpR0VfeHI4TjVzOW41MlFOVU9FeHN0dDlsdTBndV9GcEJ6NWFiQXFLSDRxQTVQZHdKOGNvX0d2STZyRHpHZE1sZG1rTEdzSEEwVkdwY3dnaXZqdW5DUVFIR0J6UW45WVRQYVdQNEFyS2NjYUlBaEluVUhNMnk5SVRDV2g2RTAtM25sdjlEeGxYeU5aV3Y5Zi1fWkc3bjQ4YjdLM1FvM05nQ1h5NmxKRENaZkNMY0tzME95emtNd1J1d25Jdi1CaWJaSHU5WmtTcWh5TGJ3bl9jUzlPTlhRaFp3YWNrTm45VGFSN0ZFSm1UZEZ1S3RvbHVJMnZPMkFfVG9MSDg1Z013cmhmd3VaTUxfSzhPN2tSZw?oc=5",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiqwVBVV95cUxPZnBoejFSd3RkbmUzeWlYUFRHdnA1OFhjY0VmUDhBTzhCYmtVZF83NXBfb3FWYXV6MjRNZ3liYzBzNXRZM2ZnZUluUDhKOXBqTkxKVzJsSWJHSTBaRXpXbHdRcW10VTlIZTN0QmI5Ykk1ZVZtV2FsSnNOWWdaNGN0cjZkMmZybjhLeFJCRTlDVXkweTkwTVJHOHZFU1R4SXVSTzVTczBFSUx1Vlp2TW1yeFpnY1hyOF9mYkdGbzkzY3RjX1gtS1lXUjFYMWlLYklTalFEa1FieWV2YjZGbDFBNlIzU19jTFJhM3k3bl8tNHBiZTNfa3Z1dUFJblF3OC14MnZZekF4Z05xc25jN281U0k2TWxVM2JZU2hUUVlCMlZnV2dXRU8tUTUtZUMyeGNoMnJXX3RzdWNmZmJHeDRiU1VmOFdYTHJVejBFV2E3YjZ1aEVRZ2dsSnJBNVVBblhWcmVCNFJYaGV3aVZORmNxcXNNb0hFU2UwM1RvLWxMRU42QnYwR3hDb0o3RGctQmFUc09xbWJWTFFjeGtpR0VfeHI4TjVzOW41MlFOVU9FeHN0dDlsdTBndV9GcEJ6NWFiQXFLSDRxQTVQZHdKOGNvX0d2STZyRHpHZE1sZG1rTEdzSEEwVkdwY3dnaXZqdW5DUVFIR0J6UW45WVRQYVdQNEFyS2NjYUlBaEluVUhNMnk5SVRDV2g2RTAtM25sdjlEeGxYeU5aV3Y5Zi1fWkc3bjQ4YjdLM1FvM05nQ1h5NmxKRENaZkNMY0tzME95emtNd1J1d25Jdi1CaWJaSHU5WmtTcWh5TGJ3bl9jUzlPTlhRaFp3YWNrTm45VGFSN0ZFSm1UZEZ1S3RvbHVJMnZPMkFfVG9MSDg1Z013cmhmd3VaTUxfSzhPN2tSZw?oc=5\" target=\"_blank\">مصر تدعو إلى «تكثيف وتكامل» جهود الوسطاء لخفض التصعيد في المنطقة</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">الشرق الأوسط</font>",
+      "date": "Sun, 06 Dec 2026 15:18:10 GMT",
+      "source": "Google News مصر",
+      "sourceScore": 6,
+      "sourceType": "aggregator",
+      "cat": "مصر",
+      "image": "",
+      "sourceCount": 1,
+      "sources": [
+        "Google News مصر"
+      ]
+    },
+    {
+      "title": "من رصد المخالفات إلى توقع المخاطر.. مصر تتجه للطرق الذكية - سكاي نيوز عربية",
+      "link": "https://news.google.com/rss/articles/CBMisANBVV95cUxQWVZTQlJxdk1vLUxKZEpDQXN3d3hwZHdJRFREOEE4N2NsTmgyVjV2d2Y1MFpPQlFtcWR4UlctYk51Z2wzX2tBWTlpZlQtdWVEOVd3V3ZoNmMwNi0tdGdFOEcyTURWYlZaXzZyRlNWZGU3QzEyMENqd0puMlhicmU1M21QczZOdHdzMjFodFBRcnk3cU5kdFUyZlA1MDNXRWc3SHMxRU5scFpKQ2FTcVdrcjFQaWczUnlZaDA1WWZGT3J0Z18zQkh4QnJBUm9nak52SXRzNjFKdDkzMWtrTnlrTjNBTFhBQlZzVE5Xek0zWXhFYkNCYlNFQmducDY2Z0hZYUFVcTM4VEc0MFEtQXJMWjlIaU13VWNqcWJ1d21Qc0l4bk1Cak5HanVsRkZOendaX3NXTHZibTc3bFB1SWdJZkc2X2QzSUVkc0RRS3RJajFPVHd3eFczdXJYbmIzWUQtM09LNmRFNU5zSDJvaUVaWUFjTW9fbWRRRW9qMEF4N0t2bHdWRmN2dGNYejB5YkpsWHJITDJVSWtHeGY4OTY0aG81NGlxQ1poN2NTN00yY0HSAbYDQVVfeXFMTk1hVjBRdmRvX3J2OXQ5eXJDWTBHS0FvOTJqX3h6MnY0TU92dkdiei1xYlNDTHdWVkZqR1BFRUxSeFBCajE1NnpXaEFLWno3eTh6YTBVVnVrc0RVUVdTMXZDWXBEUHlCTG1SNVFLbUh1OGY4dUhiZU5XcjduT0F0Z2Vja2JpS0NZZUpLUDBjYS1VSVoyOHFFaVpjcXM2T1F5NjZJR3k0WnBpR01SLWVLVWxGRHlJYzdfYUhvZGdacUpoenQ4Ri1RaGphTjdMTC1LcHNCQkxwMTZnZVVJNzJRQWN5MWE0QnBZSWNkMEpzNGlBZjZUMXBoRUhfSGg1Q2lQc3IwZmtaMDluT3ZhR2FCQ09vR3ROYmtWYTFqR0RwQUZDOW03VE8xbUt1R0phemE1V0lmX0diUGlEbVByclE1cHZEalNaM1h0bFVYdE1zNzk4Umo2QTJfMTMtOWtMdDV0TTRkLU1zdWRJMjNGeHlvWXRfRF9VbGFVc3c3WHgyQXhobTRzUmkxaGxaLTByc1BKNk02VHNWOF9yS05JdU9tMktQSXRvVUdubllQc0t0TzNhVDJsTU5n?oc=5",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMisANBVV95cUxQWVZTQlJxdk1vLUxKZEpDQXN3d3hwZHdJRFREOEE4N2NsTmgyVjV2d2Y1MFpPQlFtcWR4UlctYk51Z2wzX2tBWTlpZlQtdWVEOVd3V3ZoNmMwNi0tdGdFOEcyTURWYlZaXzZyRlNWZGU3QzEyMENqd0puMlhicmU1M21QczZOdHdzMjFodFBRcnk3cU5kdFUyZlA1MDNXRWc3SHMxRU5scFpKQ2FTcVdrcjFQaWczUnlZaDA1WWZGT3J0Z18zQkh4QnJBUm9nak52SXRzNjFKdDkzMWtrTnlrTjNBTFhBQlZzVE5Xek0zWXhFYkNCYlNFQmducDY2Z0hZYUFVcTM4VEc0MFEtQXJMWjlIaU13VWNqcWJ1d21Qc0l4bk1Cak5HanVsRkZOendaX3NXTHZibTc3bFB1SWdJZkc2X2QzSUVkc0RRS3RJajFPVHd3eFczdXJYbmIzWUQtM09LNmRFNU5zSDJvaUVaWUFjTW9fbWRRRW9qMEF4N0t2bHdWRmN2dGNYejB5YkpsWHJITDJVSWtHeGY4OTY0aG81NGlxQ1poN2NTN00yY0HSAbYDQVVfeXFMTk1hVjBRdmRvX3J2OXQ5eXJDWTBHS0FvOTJqX3h6MnY0TU92dkdiei1xYlNDTHdWVkZqR1BFRUxSeFBCajE1NnpXaEFLWno3eTh6YTBVVnVrc0RVUVdTMXZDWXBEUHlCTG1SNVFLbUh1OGY4dUhiZU5XcjduT0F0Z2Vja2JpS0NZZUpLUDBjYS1VSVoyOHFFaVpjcXM2T1F5NjZJR3k0WnBpR01SLWVLVWxGRHlJYzdfYUhvZGdacUpoenQ4Ri1RaGphTjdMTC1LcHNCQkxwMTZnZVVJNzJRQWN5MWE0QnBZSWNkMEpzNGlBZjZUMXBoRUhfSGg1Q2lQc3IwZmtaMDluT3ZhR2FCQ09vR3ROYmtWYTFqR0RwQUZDOW03VE8xbUt1R0phemE1V0lmX0diUGlEbVByclE1cHZEalNaM1h0bFVYdE1zNzk4Umo2QTJfMTMtOWtMdDV0TTRkLU1zdWRJMjNGeHlvWXRfRF9VbGFVc3c3WHgyQXhobTRzUmkxaGxaLTByc1BKNk02VHNWOF9yS05JdU9tMktQSXRvVUdubllQc0t0TzNhVDJsTU5n?oc=5\" target=\"_blank\">من رصد المخالفات إلى توقع المخاطر.. مصر تتجه للطرق الذكية</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">سكاي نيوز عربية</font>",
+      "date": "Sun, 06 Dec 2026 12:42:44 GMT",
+      "source": "Sky News عربية",
+      "sourceScore": 10,
+      "sourceType": "official-rss",
+      "cat": "مصر",
+      "image": "https://images.skynewsarabia.com/images/v1/2026/12/06/1909315/95/53/1-1909315.jpeg",
+      "sourceCount": 2,
+      "sources": [
+        "Google News مصر",
+        "Sky News عربية"
+      ]
+    },
+    {
+      "title": "مصر تطالب بحسم آليات عمل ومهام «قوة الاستقرار» في غزة - الشرق الأوسط",
+      "link": "https://news.google.com/rss/articles/CBMi2gRBVV95cUxOdnltSThsdzF3WGJDTXdEWTlwdFhaYWRyTnNvUGV6NmEzRVh4cWJINThPN0VHVVk0ZUpjVjd2YVBITldfWWJpSnpLWk5ldEZCa01pOTFuUnRPZHpSNFFiYWtvekY3Z05DUmIwTlF2RFFPQ2pmdVY1WWsxNmRDWXJLZDB6YVZQRm9zSHM4MnprMnU2U1BicDcwcm9KOEtFZGQtWTIxdlllMnNJUDhhSUt1dTBMazFqakx4V3k2bWdrVWR5WTJvWjNyNXpLbFdOVGc0bkxUMkJkdE0xbDUxclVTUlpDNi16eml3YmZHQjNVSWp1aWM1Q3FfMk1BdVBPcFJwbWdadXlpVHd3RGJfTEpfTUlpR3FyaEtwMWtOV1NfT2Nnb0xYZURFNEQ3OVgtVWNNeVg3X2FTS05FNDF6NWRxbDdiYmVXWmM4dFVOMWhzX1l0RUdYeXhFUjBZUExPb0dfeUstT042RXp1YW4zYUVYTTVHblJ4enJRV1lZR3JLUW5YMjZIRm1Wd3NzOHVEbEo4ZmhnWWNxOWtzaV9xN1h6bW9kQ0JEaWFHY01YVTd0bzV6N19rX0hYU2FqOXJRUmdtWE90eFRMRXpXLXMyTkZobkhxMGNoUk9xMDlBaUlTeFU1LXFRWEkxaEpsZzl4UkhtS0p3dFpJWXZhd1RPTEtNdDlkUW03VEtXeHQxc2hZVVhHMll4a1UzWUY1OGVJVlJVYzAxUnhtcFlsZXMwUmtXSnpnTXhYamZKWXljNkh4WnpETTR4R2pNUGpiUmpYaWtXWGpYckFXNjBKZw?oc=5",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMi2gRBVV95cUxOdnltSThsdzF3WGJDTXdEWTlwdFhaYWRyTnNvUGV6NmEzRVh4cWJINThPN0VHVVk0ZUpjVjd2YVBITldfWWJpSnpLWk5ldEZCa01pOTFuUnRPZHpSNFFiYWtvekY3Z05DUmIwTlF2RFFPQ2pmdVY1WWsxNmRDWXJLZDB6YVZQRm9zSHM4MnprMnU2U1BicDcwcm9KOEtFZGQtWTIxdlllMnNJUDhhSUt1dTBMazFqakx4V3k2bWdrVWR5WTJvWjNyNXpLbFdOVGc0bkxUMkJkdE0xbDUxclVTUlpDNi16eml3YmZHQjNVSWp1aWM1Q3FfMk1BdVBPcFJwbWdadXlpVHd3RGJfTEpfTUlpR3FyaEtwMWtOV1NfT2Nnb0xYZURFNEQ3OVgtVWNNeVg3X2FTS05FNDF6NWRxbDdiYmVXWmM4dFVOMWhzX1l0RUdYeXhFUjBZUExPb0dfeUstT042RXp1YW4zYUVYTTVHblJ4enJRV1lZR3JLUW5YMjZIRm1Wd3NzOHVEbEo4ZmhnWWNxOWtzaV9xN1h6bW9kQ0JEaWFHY01YVTd0bzV6N19rX0hYU2FqOXJRUmdtWE90eFRMRXpXLXMyTkZobkhxMGNoUk9xMDlBaUlTeFU1LXFRWEkxaEpsZzl4UkhtS0p3dFpJWXZhd1RPTEtNdDlkUW03VEtXeHQxc2hZVVhHMll4a1UzWUY1OGVJVlJVYzAxUnhtcFlsZXMwUmtXSnpnTXhYamZKWXljNkh4WnpETTR4R2pNUGpiUmpYaWtXWGpYckFXNjBKZw?oc=5\" target=\"_blank\">مصر تطالب بحسم آليات عمل ومهام «قوة الاستقرار» في غزة</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">الشرق الأوسط</font>",
+      "date": "Sun, 06 Dec 2026 12:39:05 GMT",
+      "source": "Google News مصر",
+      "sourceScore": 6,
+      "sourceType": "aggregator",
+      "cat": "مصر",
+      "image": "",
+      "sourceCount": 1,
+      "sources": [
+        "Google News مصر"
+      ]
+    },
+    {
+      "title": "الرئيس السيسي يوجه بخفض دين أجهزة الموازنة إلى 69.5% من الناتج المحلي بحلول 2030 - Masrawy",
+      "link": "https://news.google.com/rss/articles/CBMi4ARBVV95cUxOSlhnblcyNy1UUzFtWEl4V29aS1N2dmtLWmdqeGJfYWVjRVdWSm1Sa21VMHRJQXJVckM4c216X0x1c2FSV1pRM09vVDU0aUZzQVU0ay1TRzJsQ2xDVlJTc29hZm9ZOEFyQU1RZmF3MmswT2lQTVlKdVNlV3ZoaTlaeVVPQlV3UjlSSkZ6S21mOXJFSUFCRU1CSndOb1FSOHIxS1pvcF92bDc4SFhUUEMwaUxVWUVIa2FBaXB5SjhKenY1ek03YmUycngyalRtcGdxb2hLdjVoZFpKUF9fY3Z5MHFiNzVERFMwNXEyVGlIOEk0QjdWV0pXSkg2b2V3Y2VmbXVnakx3ZWF2ckNVeFBvOXVYX3pqV2REZjhkSVR0ZXZfTVZ6TjJvbnJiS2tDWTlmTk5BaWhESHNURFlHM3A2QThSNjlUQjktMGpiVjRydlZmbXIyTVpMLVNjWGtEeTh3YjVuS3FBd1JWbDJCNzRsNV82SHdHWEh2enpGU2pBSl9uYnh3Nk52ZWNTcUk1X0ZuSFBJTUE2NGI2RVFXZTZaWDlvc05Ua1RnNGdmOGRPeEpidVNTRU91ZktxUHNqcEdfMmR6S0lzWWFrSndxXzlmV0p4R0t0WURXdDcwcHFPMDg2WENzWGs4OFdSTDRWa2VQOXJsQXVoTF81VXVQN3B2WXhKdURBWklrUENHXy1xQWRmQWFkdGJuRlUxZEFlNDhRUXBnZ05TSzFYaC13aDR1RmhlaHVyN2pTRmhKRGo1djhzbVVWeTJWd0FoUzI0TVFqdjZLZ3dPYnJuajByeWVzatIB5gRBVV95cUxPUTlHVDdaS1hzR0pqUURuMTJGdjI2ZS0yejI0UktrRHk4OWdvbjVDR2wzaXhjMS1vMks2QnhmeFJURWdWZ04yTnU2Wnh1U1ljU3VuTGtYdjNsSzFfTGxnTVNGQU9iX2R6R05MWC03X3dnNlluaDJWSlhNbDJTRXdXcS1WempwTkI0eEdnRkRYVjVYN2UwZm1kb3dpMzQyWlp5Zmh6QzFzM1lxZUp4TTlYbG5vdEdLLXpzUlpOcm0yR3lVZTN6V3kzRTNtMlRubGNreVcwTXp1b1daeWRyVDhVWlFROWRJcGRKZ0pYNHpmOHY2d3c3UnJnYk9yS3AxX280X1NzVmI2ZjZfS093TE1yUXhDd2FOQ25Qc2dIT0ZjMGhad1hTVkF0VXdSVUpwVmlOMEptWTFxM1hNMTRyNko0S0htcVM1cVBQMnJ2ckxrZ3VtZ3E2Q3BxeHhQR2J3dU8xWkdaNlRBMHpRYVlyWklaM0k5Q2JzX1NjR2dDMkRoTHpIc1dmNHVYdlpfcFYtVGVRcV9WSzg1cEx4ekZPOENJaE5qTC1iRjdnc1E0b2JQLWhFQVRUcHNROXVGNmstN0RKWFBzbWxJSTI2MURBY0VmMzcxcEhmejhfWDlwVENUMUw2UVd5Y1NPN0pxa190b3Naa3FwODJyTl83Z0pLYl9kaU44RnAtby1HUWtuaHJNUjZlS0NQd2VEY0ZMb25WZ3BGOW1hbnh2NXREenVDYUJKWU9wZzhYMTlLc3k5SzlqV0Z6SDc0a0hIQWp6VGtGelZLSHNVOTZfQThybUFKZWZyOERsclNNUQ?oc=5",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMi4ARBVV95cUxOSlhnblcyNy1UUzFtWEl4V29aS1N2dmtLWmdqeGJfYWVjRVdWSm1Sa21VMHRJQXJVckM4c216X0x1c2FSV1pRM09vVDU0aUZzQVU0ay1TRzJsQ2xDVlJTc29hZm9ZOEFyQU1RZmF3MmswT2lQTVlKdVNlV3ZoaTlaeVVPQlV3UjlSSkZ6S21mOXJFSUFCRU1CSndOb1FSOHIxS1pvcF92bDc4SFhUUEMwaUxVWUVIa2FBaXB5SjhKenY1ek03YmUycngyalRtcGdxb2hLdjVoZFpKUF9fY3Z5MHFiNzVERFMwNXEyVGlIOEk0QjdWV0pXSkg2b2V3Y2VmbXVnakx3ZWF2ckNVeFBvOXVYX3pqV2REZjhkSVR0ZXZfTVZ6TjJvbnJiS2tDWTlmTk5BaWhESHNURFlHM3A2QThSNjlUQjktMGpiVjRydlZmbXIyTVpMLVNjWGtEeTh3YjVuS3FBd1JWbDJCNzRsNV82SHdHWEh2enpGU2pBSl9uYnh3Nk52ZWNTcUk1X0ZuSFBJTUE2NGI2RVFXZTZaWDlvc05Ua1RnNGdmOGRPeEpidVNTRU91ZktxUHNqcEdfMmR6S0lzWWFrSndxXzlmV0p4R0t0WURXdDcwcHFPMDg2WENzWGs4OFdSTDRWa2VQOXJsQXVoTF81VXVQN3B2WXhKdURBWklrUENHXy1xQWRmQWFkdGJuRlUxZEFlNDhRUXBnZ05TSzFYaC13aDR1RmhlaHVyN2pTRmhKRGo1djhzbVVWeTJWd0FoUzI0TVFqdjZLZ3dPYnJuajByeWVzatIB5gRBVV95cUxPUTlHVDdaS1hzR0pqUURuMTJGdjI2ZS0yejI0UktrRHk4OWdvbjVDR2wzaXhjMS1vMks2QnhmeFJURWdWZ04yTnU2Wnh1U1ljU3VuTGtYdjNsSzFfTGxnTVNGQU9iX2R6R05MWC03X3dnNlluaDJWSlhNbDJTRXdXcS1WempwTkI0eEdnRkRYVjVYN2UwZm1kb3dpMzQyWlp5Zmh6QzFzM1lxZUp4TTlYbG5vdEdLLXpzUlpOcm0yR3lVZTN6V3kzRTNtMlRubGNreVcwTXp1b1daeWRyVDhVWlFROWRJcGRKZ0pYNHpmOHY2d3c3UnJnYk9yS3AxX280X1NzVmI2ZjZfS093TE1yUXhDd2FOQ25Qc2dIT0ZjMGhad1hTVkF0VXdSVUpwVmlOMEptWTFxM1hNMTRyNko0S0htcVM1cVBQMnJ2ckxrZ3VtZ3E2Q3BxeHhQR2J3dU8xWkdaNlRBMHpRYVlyWklaM0k5Q2JzX1NjR2dDMkRoTHpIc1dmNHVYdlpfcFYtVGVRcV9WSzg1cEx4ekZPOENJaE5qTC1iRjdnc1E0b2JQLWhFQVRUcHNROXVGNmstN0RKWFBzbWxJSTI2MURBY0VmMzcxcEhmejhfWDlwVENUMUw2UVd5Y1NPN0pxa190b3Naa3FwODJyTl83Z0pLYl9kaU44RnAtby1HUWtuaHJNUjZlS0NQd2VEY0ZMb25WZ3BGOW1hbnh2NXREenVDYUJKWU9wZzhYMTlLc3k5SzlqV0Z6SDc0a0hIQWp6VGtGelZLSHNVOTZfQThybUFKZWZyOERsclNNUQ?oc=5\" target=\"_blank\">الرئيس السيسي يوجه بخفض دين أجهزة الموازنة إلى 69.5% من الناتج المحلي بحلول 2030</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Masrawy</font>",
+      "date": "Sun, 06 Dec 2026 11:52:00 GMT",
+      "source": "Google News مصر",
+      "sourceScore": 6,
+      "sourceType": "aggregator",
+      "cat": "مصر",
+      "image": "",
+      "sourceCount": 1,
+      "sources": [
+        "Google News مصر"
+      ]
+    },
+    {
+      "title": "سعر الذهب اليوم في مصر يرتفع مع بداية تعاملات الأحد - Masrawy",
+      "link": "https://news.google.com/rss/articles/CBMi1ANBVV95cUxOSmh1RW9ldThhaGJRdE95NGVXeWJoMzZMUkQ4dEJLeTBqajBhejg4VDZJdFVnaUttdU5ENHdQZVBPUXRpZV9XOC12eGVhTFA4clBwQ3NNTXZlcUVhZmJ6UEEzQmk0UjNZOVVQMmVpeTVkVEZZeWJUQ3VDU2pkLS0yNjA0eXJDYmc3UENZRkh2cEFnZGZrWjRtUzFPNmxaQ2Fhck1CR29RUUppOVB5b3BkMGtnVGlhYTN0RGZTcDBKa2hLb19zd05jbTJSN2JEa2lGMVQ5ZGZ3VzBqenl0ZFlJNXplaFpNSUVuN21RRzRwNHdndm55akFYdVpIZWlJVC1oaHo2VWN2NVRBdDhyVF80czZjSlhGN2RrQS1HNVlOZlRua3NPbE5aTDJiQVRESE1vXzlmaHlaeWp5eEhiczc2d0VHUk5XT3IzQnNfMWEwTWtXX21XTDZQeFZCdE1sVGU1d2YzOUZFVTdMS2xaaEo3ZDNxUnhlUEhzWlNiTjdJbEw4R3lkTEtsQXlwNDlMUEZiRmlXanN4SzMzWTVvWXVuaEp4ejV3MHhZVUk3VTJqRlVsU1FyXzhGQTdxd05MT0E5QnF0NmNXRWtFS0Qwb0VMcnRZWXjSAdoDQVVfeXFMTi02d0U3Q1NiUVgyc1pQQWZsUDVhb1k4N0V6YVJWVWowd1NPRTRYbjZIVzJYRlNkNWFabDBGa3RkMElaT3VmM3dLVFY4QzJmTmNDWDVQRDFCanBHeE9KdDF6cTdnSkxJNVZUa2t2TE5QWU5VbEYwMEphT1hVRXV0OU1rZ1dORFYzc2sxYWFJU2lSNlk5ZXZwY1hRakwtUXRvMVczTDFsOGlIeElrbnlkdF9weC0wY25hV3lVb3YyVUxDdTNzb2lYN2E1Ty1ILTJhWnRRMjVYY1lHTnFRTzFzc3RwZTl4Y3B5SHd4YWxZTV9nM1hxVTFaZG00R3ZTSWlCS3d5bmtfOThzbUQ1NjA0cDhURXptaGtDWWFackZiMVYyOGJhTWpaeG1qaXk1T3QzUXhza2tNUU9YdnVPQzIzMXJJTkt6eFdvQzZYMWo2Sk5lbUZkTGxfdDIxODJUakF3S096RmZYMHBQalpUejBnQXJCRVlsSklhSU5ycTMxcTMtRWdlUEFDTkNiaF9uZTIxTlhkeFZpMlpvSjF1dFBDYUJZeWhFRGpzVlY5OS1SVV83MzdXRGlWQ0FVWFg1OVBublJ6N3kzc2ctc2ZyTG9zQ2lxZ0hfa0JxREt3?oc=5",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMi1ANBVV95cUxOSmh1RW9ldThhaGJRdE95NGVXeWJoMzZMUkQ4dEJLeTBqajBhejg4VDZJdFVnaUttdU5ENHdQZVBPUXRpZV9XOC12eGVhTFA4clBwQ3NNTXZlcUVhZmJ6UEEzQmk0UjNZOVVQMmVpeTVkVEZZeWJUQ3VDU2pkLS0yNjA0eXJDYmc3UENZRkh2cEFnZGZrWjRtUzFPNmxaQ2Fhck1CR29RUUppOVB5b3BkMGtnVGlhYTN0RGZTcDBKa2hLb19zd05jbTJSN2JEa2lGMVQ5ZGZ3VzBqenl0ZFlJNXplaFpNSUVuN21RRzRwNHdndm55akFYdVpIZWlJVC1oaHo2VWN2NVRBdDhyVF80czZjSlhGN2RrQS1HNVlOZlRua3NPbE5aTDJiQVRESE1vXzlmaHlaeWp5eEhiczc2d0VHUk5XT3IzQnNfMWEwTWtXX21XTDZQeFZCdE1sVGU1d2YzOUZFVTdMS2xaaEo3ZDNxUnhlUEhzWlNiTjdJbEw4R3lkTEtsQXlwNDlMUEZiRmlXanN4SzMzWTVvWXVuaEp4ejV3MHhZVUk3VTJqRlVsU1FyXzhGQTdxd05MT0E5QnF0NmNXRWtFS0Qwb0VMcnRZWXjSAdoDQVVfeXFMTi02d0U3Q1NiUVgyc1pQQWZsUDVhb1k4N0V6YVJWVWowd1NPRTRYbjZIVzJYRlNkNWFabDBGa3RkMElaT3VmM3dLVFY4QzJmTmNDWDVQRDFCanBHeE9KdDF6cTdnSkxJNVZUa2t2TE5QWU5VbEYwMEphT1hVRXV0OU1rZ1dORFYzc2sxYWFJU2lSNlk5ZXZwY1hRakwtUXRvMVczTDFsOGlIeElrbnlkdF9weC0wY25hV3lVb3YyVUxDdTNzb2lYN2E1Ty1ILTJhWnRRMjVYY1lHTnFRTzFzc3RwZTl4Y3B5SHd4YWxZTV9nM1hxVTFaZG00R3ZTSWlCS3d5bmtfOThzbUQ1NjA0cDhURXptaGtDWWFackZiMVYyOGJhTWpaeG1qaXk1T3QzUXhza2tNUU9YdnVPQzIzMXJJTkt6eFdvQzZYMWo2Sk5lbUZkTGxfdDIxODJUakF3S096RmZYMHBQalpUejBnQXJCRVlsSklhSU5ycTMxcTMtRWdlUEFDTkNiaF9uZTIxTlhkeFZpMlpvSjF1dFBDYUJZeWhFRGpzVlY5OS1SVV83MzdXRGlWQ0FVWFg1OVBublJ6N3kzc2ctc2ZyTG9zQ2lxZ0hfa0JxREt3?oc=5\" target=\"_blank\">سعر الذهب اليوم في مصر يرتفع مع بداية تعاملات الأحد</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Masrawy</font>",
+      "date": "Sun, 06 Dec 2026 07:41:00 GMT",
+      "source": "Google News مصر",
+      "sourceScore": 6,
+      "sourceType": "aggregator",
+      "cat": "مصر",
+      "image": "",
+      "sourceCount": 1,
+      "sources": [
+        "Google News مصر"
+      ]
+    },
+    {
+      "title": "تقلبات جوية تضرب 10 دول عربية ومصر تعلّق الدراسة - الجزيرة نت",
+      "link": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxQM3ByeWUxWTQ5bFFVVmMxZ09ZaU9jT0hsTldLbTE3ZVhmUzJRV2lHTkVvRmFvdi1lNHNtM256RzRZQzF5VG84ZU9qTW9lQzBWcVk4cElIMjhyMzVoVGRBZlNLejlSTjFvbXg1ek5WLUdBUld2WDRDeXpabGR4WDdKODlrRDBDRS01QkZvOXRBN0NxbS1ZbWZTSWVTamhkSjRTRHF0cFJmWklDRXNkNElqVnRuUmVIRjJEZFdWdmd4dnU4WXo4bVNKUzlSalZyWENtelJtVk1SQWJDd19jLVZTOU03Qlh4N3BFelRYM2w1R3Q3T3NmR00xbEZQcUhRQzR4cEEtN1loYkxaY3lQMmw1a1cyRm5ORi14YkxaX0NVNmtIMVdsX04tVmVyRWlWUUpseHFsYVFWSU53bEZ5LTNGZXVSSG55bDFw?oc=5",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiyAJBVV95cUxQM3ByeWUxWTQ5bFFVVmMxZ09ZaU9jT0hsTldLbTE3ZVhmUzJRV2lHTkVvRmFvdi1lNHNtM256RzRZQzF5VG84ZU9qTW9lQzBWcVk4cElIMjhyMzVoVGRBZlNLejlSTjFvbXg1ek5WLUdBUld2WDRDeXpabGR4WDdKODlrRDBDRS01QkZvOXRBN0NxbS1ZbWZTSWVTamhkSjRTRHF0cFJmWklDRXNkNElqVnRuUmVIRjJEZFdWdmd4dnU4WXo4bVNKUzlSalZyWENtelJtVk1SQWJDd19jLVZTOU03Qlh4N3BFelRYM2w1R3Q3T3NmR00xbEZQcUhRQzR4cEEtN1loYkxaY3lQMmw1a1cyRm5ORi14YkxaX0NVNmtIMVdsX04tVmVyRWlWUUpseHFsYVFWSU53bEZ5LTNGZXVSSG55bDFw?oc=5\" target=\"_blank\">تقلبات جوية تضرب 10 دول عربية ومصر تعلّق الدراسة</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">الجزيرة نت</font>",
+      "date": "Sun, 06 Dec 2026 06:41:34 GMT",
+      "source": "Google News مصر",
+      "sourceScore": 6,
+      "sourceType": "aggregator",
+      "cat": "مصر",
+      "image": "",
+      "sourceCount": 1,
+      "sources": [
+        "Google News مصر"
+      ]
+    },
+    {
+      "title": "مصر تدعو إيران لتحييد الممرات البحرية عن التصعيد - سكاي نيوز عربية",
+      "link": "https://news.google.com/rss/articles/CBMilwNBVV95cUxNNVZfLUR4REpPeWNiZjdNRTZTYzQtaW01bHlLM0RFQTVhX2dPTzRoX2lWWmVRUTM0eDJzN2FfQXJOUk4tY2xoaHJtbkJlYVc4WVFOdHg2OWJyWHNja2dvUERlLWpIQWcxc2cteTVJR3hnTVF4UzAwYzVPdzNoOThlMUtzdVJLTFdrX2pEeDk4eGNlY2stb3h1czk4UjByal9xY213dXgxZ194MUszOC0zb0o1eEpOa2JiUWUtcXVDa1o5ZFgzY3lHVzJ0ZXh6Z3JXMTVXbVlSMzA5NTZYdWxnSkIxckw3aDE5YXZYdEthZWx6dDZPSWRqMFphWWw2QnNLdnNzSmp2WDM0TEd6Z3ZFeXpLd0JiOGdOOW5JSS1ha3VtbXdHNlh3aWhsVHo0cFYyNVE5Z1YtbmJ0YW94WkhqVU12ZTUwMVNkSHZrak5ZWW1NNW1PZDR2d2t0MlpJQ0F1NGxRcG1QNnlrRmM5SGdwOVc1V2FnM2gteDNVWjA2VmZVS091bll3alJ1SFNqWGdpOERkaWFCY9IBnANBVV95cUxQMklWVW9sRFJCblJMSXoxeGtWbW9jYnFVUW9yX3l0LWZwTW1jZDhWUkJMdUJIMXNNRnNPeFdQUTFTUnJ2alVrR3RZYlRVNFpKRDhxNGFZM200aG9YTTFYUm44WS1Pb3hHallpZVVaeDJhZWlJclR6ZUVJYWxkdldnMEdia3pyM2ZWRktuOHlJX0NYcEhVMXVVZ0lkN01xMm1JdWtKN1Bod3VIRkVMbHVwOEpZZGtDRUZ3b0ZlNmJsaTBmTklhdGJiVEVJeElKcS1xUHdDa2R0SVJjN280blRVWWd4aFB1cVR1Y0ZhRURLYzc1N0E3RVhmV1cyc0Nod0NfOWpjTUlyNEViMEk0LWVneVlwQ0lJSXJUSllTV1JmYUdxdzZpSHVfdVBUekQ3bENycFdnUUhVYXBiQjNVY3NUbjN1a1ljaXNiTndMTlJhcWh1STdZOVNrMVY0MGttRE4wdHN0bWVKdVEtem5JajdLRmN3WENOelpIbmw0MXpGb2JQTzE1V1VjRWNaTGFuSEwweG95S1NndkFqNVVv?oc=5",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMilwNBVV95cUxNNVZfLUR4REpPeWNiZjdNRTZTYzQtaW01bHlLM0RFQTVhX2dPTzRoX2lWWmVRUTM0eDJzN2FfQXJOUk4tY2xoaHJtbkJlYVc4WVFOdHg2OWJyWHNja2dvUERlLWpIQWcxc2cteTVJR3hnTVF4UzAwYzVPdzNoOThlMUtzdVJLTFdrX2pEeDk4eGNlY2stb3h1czk4UjByal9xY213dXgxZ194MUszOC0zb0o1eEpOa2JiUWUtcXVDa1o5ZFgzY3lHVzJ0ZXh6Z3JXMTVXbVlSMzA5NTZYdWxnSkIxckw3aDE5YXZYdEthZWx6dDZPSWRqMFphWWw2QnNLdnNzSmp2WDM0TEd6Z3ZFeXpLd0JiOGdOOW5JSS1ha3VtbXdHNlh3aWhsVHo0cFYyNVE5Z1YtbmJ0YW94WkhqVU12ZTUwMVNkSHZrak5ZWW1NNW1PZDR2d2t0MlpJQ0F1NGxRcG1QNnlrRmM5SGdwOVc1V2FnM2gteDNVWjA2VmZVS091bll3alJ1SFNqWGdpOERkaWFCY9IBnANBVV95cUxQMklWVW9sRFJCblJMSXoxeGtWbW9jYnFVUW9yX3l0LWZwTW1jZDhWUkJMdUJIMXNNRnNPeFdQUTFTUnJ2alVrR3RZYlRVNFpKRDhxNGFZM200aG9YTTFYUm44WS1Pb3hHallpZVVaeDJhZWlJclR6ZUVJYWxkdldnMEdia3pyM2ZWRktuOHlJX0NYcEhVMXVVZ0lkN01xMm1JdWtKN1Bod3VIRkVMbHVwOEpZZGtDRUZ3b0ZlNmJsaTBmTklhdGJiVEVJeElKcS1xUHdDa2R0SVJjN280blRVWWd4aFB1cVR1Y0ZhRURLYzc1N0E3RVhmV1cyc0Nod0NfOWpjTUlyNEViMEk0LWVneVlwQ0lJSXJUSllTV1JmYUdxdzZpSHVfdVBUekQ3bENycFdnUUhVYXBiQjNVY3NUbjN1a1ljaXNiTndMTlJhcWh1STdZOVNrMVY0MGttRE4wdHN0bWVKdVEtem5JajdLRmN3WENOelpIbmw0MXpGb2JQTzE1V1VjRWNaTGFuSEwweG95S1NndkFqNVVv?oc=5\" target=\"_blank\">مصر تدعو إيران لتحييد الممرات البحرية عن التصعيد</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">سكاي نيوز عربية</font>",
+      "date": "Sat, 05 Dec 2026 11:36:04 GMT",
+      "source": "Google News مصر",
+      "sourceScore": 6,
+      "sourceType": "aggregator",
+      "cat": "مصر",
+      "image": "",
+      "sourceCount": 1,
+      "sources": [
+        "Google News مصر"
+      ]
+    },
+    {
+      "title": "تغيير البوصلة في وادي السيليكون: السلامة أولاً ولو بثمن باهظ",
+      "link": "https://www.skynewsarabia.com/business/1909385-%D8%AA%D8%BA%D9%8A%D9%8A%D8%B1-%D8%A7%D9%84%D8%A8%D9%88%D8%B5%D9%84%D8%A9-%D9%88%D8%A7%D8%AF%D9%8A-%D8%A7%D9%84%D8%B3%D9%8A%D9%84%D9%8A%D9%83%D9%88%D9%86-%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%D8%A9-%D8%A3%D9%88%D9%84%D8%A7-%D9%88%D9%84%D9%88-%D8%A8%D8%AB%D9%85%D9%86-%D8%A8%D8%A7%D9%87%D8%B8",
+      "description": "في تحوّل ملفت قد يعيد رسم قواعد اللعبة في وادي السيليكون، بدأ عملاقا الذكاء الاصطناعي \"أوبن إيه آي\" و\"أنثروبيك\"، بالضغط على مكابح التطوير المتسارع لهذه التكنولوجيا، حتى لو كان ذلك على حساب تكبد خسائر مالية قد تصل إلى عشرات ملايين الدولارات.",
+      "date": "Mon, 07 Dec 2026 04:04:27 GMT",
+      "source": "Sky News عربية",
+      "sourceScore": 10,
+      "sourceType": "official-rss",
+      "cat": "العالم",
+      "image": "https://images.skynewsarabia.com/images/v3/2025/11/26/1836475/95/53/1-1836475.jpg",
+      "sourceCount": 1,
+      "sources": [
+        "Sky News عربية"
+      ]
+    },
+    {
+      "title": "New 23-hour-a-day Wall Street trading kicks off in Asia",
+      "link": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss",
+      "description": "It is now easier for investors in key Asian financial hubs to trade US shares during their own working day.",
+      "date": "Mon, 07 Dec 2026 03:47:59 GMT",
       "source": "BBC World",
       "sourceScore": 10,
       "sourceType": "official-rss",
       "cat": "العالم",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9649/live/70320160-f1c6-11f1-a094-5fdc692f3e33.jpg",
-      "sourceCount": 1,
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7dff/live/17848fb0-f1ee-11f1-8a6a-99a06e0f920d.png",
+      "sourceCount": 2,
       "sources": [
-        "BBC World"
-      ]
-    },
-    {
-      "title": "السعودية تعلن استهداف الحوثيين لمحطة كهرباء في جزيرة فرسان",
-      "link": "https://www.skynewsarabia.com/middle-east/1909360-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-%D8%AA%D8%B9%D9%84%D9%86-%D8%A7%D8%B3%D8%AA%D9%87%D8%AF%D8%A7%D9%81-%D8%A7%D9%84%D8%AD%D9%88%D8%AB%D9%8A%D9%8A%D9%86-%D9%84%D9%85%D8%AD%D8%B7%D8%A9-%D9%83%D9%87%D8%B1%D8%A8%D8%A7%D8%A1-%D8%AC%D8%B2%D9%8A%D8%B1%D8%A9-%D9%81%D8%B1%D8%B3%D8%A7%D9%86",
-      "description": "أعلنت وزارة الدفاع السعودية، ليل الأحد الاثنين، أن الحوثيين استهدفوا محطة لتوليد الكهرباء في جزيرة فرسان السعودية بالبحر الأحمر، من دون وقوع إصابات.",
-      "date": "Sun, 06 Dec 2026 22:50:35 GMT",
-      "source": "Sky News عربية",
-      "sourceScore": 10,
-      "sourceType": "official-rss",
-      "cat": "العالم",
-      "image": "https://images.skynewsarabia.com/images/v4/2026/03/09/1857595/95/53/1-1857595.jpg",
-      "sourceCount": 1,
-      "sources": [
-        "Sky News عربية"
-      ]
-    },
-    {
-      "title": "مناصرو حزب الله يقطعون طريق مطار بيروت مجددا",
-      "link": "https://www.skynewsarabia.com/middle-east/1909359-%D9%85%D9%86%D8%A7%D8%B5%D8%B1%D9%88-%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87-%D9%8A%D9%82%D8%B7%D8%B9%D9%88%D9%86-%D8%B7%D8%B1%D9%8A%D9%82-%D9%85%D8%B7%D8%A7%D8%B1-%D8%A8%D9%8A%D8%B1%D9%88%D8%AA-%D9%85%D8%AC%D8%AF%D8%AF%D8%A7",
-      "description": "قطع مناصرو حزب الله، ليل الأحد، طريق مطار بيروت الدولي، في إطار تجدد احتجاجاتهم رفضا لقرار الحكومة إحالة قضية شحنة متفجرات تابعة للحزب إلى المجلس العدلي، وذلك رغم تحذير الرئيس اللبناني جوزيف عون من تداعيات التصعيد في الشارع، في ظل تفاقم التوتر بين الحزب والسلطات.",
-      "date": "Sun, 06 Dec 2026 21:46:37 GMT",
-      "source": "Sky News عربية",
-      "sourceScore": 10,
-      "sourceType": "official-rss",
-      "cat": "العالم",
-      "image": "https://images.skynewsarabia.com/images/v1/2026/12/07/1909358/95/53/1-1909358.jpg",
-      "sourceCount": 1,
-      "sources": [
-        "Sky News عربية"
-      ]
-    },
-    {
-      "title": "آيزنكوت يبلّغ الرئيس الإسرائيلي بنجاحه في تشكيل حكومة جديدة",
-      "link": "https://www.bbc.com/arabic/articles/cw8r74jv1d0vo?at_medium=RSS&at_campaign=rss",
-      "description": "آيزنكوت يبلغ الرئيس الإسرائيلي بأنه جاهز لعرض الحكومة الثامنة والثلاثين لإسرائيل على الكنيست، ما يمهد لإزاحة بنيامين نتنياهو من السلطة.",
-      "date": "Sun, 06 Dec 2026 21:45:44 GMT",
-      "source": "BBC العربية",
-      "sourceScore": 10,
-      "sourceType": "official-rss",
-      "cat": "العالم",
-      "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/238c/live/0af908e0-f1ba-11f1-93c9-4597c5220ebb.jpg",
-      "sourceCount": 1,
-      "sources": [
-        "BBC العربية"
-      ]
-    },
-    {
-      "title": "الرئيس الغامبي بارو يتفوق على منافسيه الستة ويفوز بعهدة رئاسية ثالثة",
-      "link": "https://www.france24.com/ar/%D8%A3%D9%81%D8%B1%D9%8A%D9%82%D9%8A%D8%A7/20261206-%D8%A7%D9%84%D8%B1%D8%A6%D9%8A%D8%B3-%D8%A7%D9%84%D8%BA%D8%A7%D9%85%D8%A8%D9%8A-%D8%A8%D8%A7%D8%B1%D9%88-%D9%8A%D8%AA%D9%81%D9%88%D9%82-%D8%B9%D9%84%D9%89-%D9%85%D9%86%D8%A7%D9%81%D8%B3%D9%8A%D9%87-%D8%A7%D9%84%D8%B3%D8%AA%D8%A9-%D9%88%D9%8A%D9%81%D9%88%D8%B2-%D8%A8%D8%B9%D9%87%D8%AF%D8%A9-%D8%B1%D8%A6%D8%A7%D8%B3%D9%8A%D8%A9-%D8%AB%D8%A7%D9%84%D8%AB%D8%A9",
-      "description": "أعلنت اللجنة الانتخابية في غامبيا الأحد فوز أداما بارو رئيسا لغامبيا لولاية ثالثة بعد حصوله على 39 في المئة من الأصوات، ما يمدد فترة حكمه المستمرة منذ عشر سنوات. وقالت مفوضية الانتخابات إن عملية التصويت جرت \"في ​أجواء سلمية ومنظمة\" وبلغت نسبة المشاركة 68.8 بالمئة.",
-      "date": "Sun, 06 Dec 2026 21:31:10 GMT",
-      "source": "France 24 العربية",
-      "sourceScore": 10,
-      "sourceType": "official-rss",
-      "cat": "العالم",
-      "image": "https://s.france24.com/media/display/66615a3c-f1b7-11f1-9908-dbc46eed09f8/w:1024/p:16x9/2026-12-05T115403Z-56830843-RC2M1PAN7X6V-RTRMADP-3-GAMBIA-ELECTION.jpg",
-      "sourceCount": 1,
-      "sources": [
-        "France 24 العربية"
-      ]
-    },
-    {
-      "title": "Watch: Destruction as tornadoes hit southern US states",
-      "link": "https://www.bbc.co.uk/news/videos/cq8j4k87k0l2o?at_medium=RSS&at_campaign=rss",
-      "description": "Multiple tornadoes have been reported in Texas, Arkansas, Louisiana and Mississippi.",
-      "date": "Sun, 06 Dec 2026 21:27:27 GMT",
-      "source": "BBC World",
-      "sourceScore": 10,
-      "sourceType": "official-rss",
-      "cat": "العالم",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/febd/live/bc624050-f1bb-11f1-a094-5fdc692f3e33.jpg",
-      "sourceCount": 1,
-      "sources": [
-        "BBC World"
-      ]
-    },
-    {
-      "title": "الترجي يهزم نواذيبو بثلاثية ويتصدر مجموعته بدوري الأبطال",
-      "link": "https://www.skynewsarabia.com/sport/1909357-%D8%A7%D9%84%D8%AA%D8%B1%D8%AC%D9%8A-%D9%8A%D9%87%D8%B2%D9%85-%D9%86%D9%88%D8%A7%D8%B0%D9%8A%D8%A8%D9%88-%D8%A8%D8%AB%D9%84%D8%A7%D8%AB%D9%8A%D8%A9-%D9%88%D9%8A%D8%AA%D8%B5%D8%AF%D8%B1-%D9%85%D8%AC%D9%85%D9%88%D8%B9%D8%AA%D9%87-%D8%A8%D8%AF%D9%88%D8%B1%D9%8A-%D8%A7%D9%84%D8%A3%D8%A8%D8%B7%D8%A7%D9%84",
-      "description": "واصل الترجي التونسي انطلاقته القوية في دور المجموعات ببطولة دوري أبطال إفريقيا لكرة القدم، بعدما حقق فوزه الثاني تواليا، بتغلبه على مضيفه نواذيبو الموريتاني 3-1، الأحد، ضمن منافسات الجولة الثانية للمجموعة الأولى.",
-      "date": "Sun, 06 Dec 2026 21:26:58 GMT",
-      "source": "Sky News عربية",
-      "sourceScore": 10,
-      "sourceType": "official-rss",
-      "cat": "العالم",
-      "image": "https://images.skynewsarabia.com/images/v1/2026/12/07/1909356/95/53/1-1909356.jpg",
-      "sourceCount": 1,
-      "sources": [
-        "Sky News عربية"
-      ]
-    },
-    {
-      "title": "مصادر في حزب الله لبي بي سي: اتخذنا قراراً بعدم تنظيم أي تحركات على طريق المطار مؤقتاً",
-      "link": "https://www.bbc.com/arabic/articles/cqde15ydew5ko?at_medium=RSS&at_campaign=rss",
-      "description": "أشارت المصادر إلى أن هذا القرار جاء في ظل مشاركة من وُصِفوا بـ \"بعض المندسّين في التحركات\"، وقيامهم بـ\"ممارسات لا تتوافق مع أهداف حزب الله من تلك التحركات\".",
-      "date": "Sun, 06 Dec 2026 21:03:25 GMT",
-      "source": "BBC العربية",
-      "sourceScore": 10,
-      "sourceType": "official-rss",
-      "cat": "العالم",
-      "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3573/live/49c12560-f1b7-11f1-b2d7-bbd195328efc.png",
-      "sourceCount": 1,
-      "sources": [
-        "BBC العربية"
-      ]
-    },
-    {
-      "title": "القيادة المركزية الأميركية تكشف ملابسات سقوط مقاتلة \"إف-16\"",
-      "link": "https://www.skynewsarabia.com/world/1909355-%D8%A7%D9%84%D9%82%D9%8A%D8%A7%D8%AF%D8%A9-%D8%A7%D9%84%D9%85%D8%B1%D9%83%D8%B2%D9%8A%D8%A9-%D8%A7%D9%84%D8%A3%D9%85%D9%8A%D8%B1%D9%83%D9%8A%D8%A9-%D8%AA%D9%83%D8%B4%D9%81-%D9%85%D9%84%D8%A7%D8%A8%D8%B3%D8%A7%D8%AA-%D8%B3%D9%82%D9%88%D8%B7-%D9%85%D9%82%D8%A7%D8%AA%D9%84%D8%A9-%D8%A5%D9%81-16",
-      "description": "كشفت القيادة المركزية الأميركية (سنتكوم) ملابسات سقوط مقاتلة من طراز \"إف 16\" قرب إيران في الرابع من ديسمبر الجاري.",
-      "date": "Sun, 06 Dec 2026 21:01:42 GMT",
-      "source": "Sky News عربية",
-      "sourceScore": 10,
-      "sourceType": "official-rss",
-      "cat": "العالم",
-      "image": "https://images.skynewsarabia.com/images/v1/2026/12/07/1909354/95/53/1-1909354.jpg",
-      "sourceCount": 1,
-      "sources": [
-        "Sky News عربية"
-      ]
-    },
-    {
-      "title": "الليكود يتهم آيزنكوت بتشكيل حكومة يهيمن عليها \"أعداء الدولة\"",
-      "link": "https://www.skynewsarabia.com/world/1909353-%D8%A7%D9%84%D9%84%D9%8A%D9%83%D9%88%D8%AF-%D9%8A%D8%AA%D9%87%D9%85-%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA-%D8%A8%D8%AA%D8%B4%D9%83%D9%8A%D9%84-%D8%AD%D9%83%D9%88%D9%85%D8%A9-%D9%8A%D9%87%D9%8A%D9%85%D9%86-%D8%B9%D9%84%D9%8A%D9%87%D8%A7-%D8%A3%D8%B9%D8%AF%D8%A7%D8%A1-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A9",
-      "description": "قال حزب الليكود إن غادي آيزنكوت يختار، عن وعي، تشكيل حكومة أقلية يهيمن عليها شركاؤه المؤيدون للإرهاب، والذين وصفهم بأنهم \"أعداء الدولة\".",
-      "date": "Sun, 06 Dec 2026 20:42:33 GMT",
-      "source": "Sky News عربية",
-      "sourceScore": 10,
-      "sourceType": "official-rss",
-      "cat": "العالم",
-      "image": "https://images.skynewsarabia.com/images/v1/2026/12/07/1909352/95/53/1-1909352.jpg",
-      "sourceCount": 1,
-      "sources": [
-        "Sky News عربية"
+        "BBC World",
+        "BBC Business"
       ]
     },
     {
       "title": "الحوثيون يتبنون قصف برج الفيصلية في الرياض",
       "link": "https://www.bbc.com/arabic/articles/c6grelynejelo?at_medium=RSS&at_campaign=rss",
       "description": "نقلت وكالة رويترز للأنباء عن شاهد عيان قوله إن طائرة مسيّرة استهدفت برج الفيصلية، أحد أبرز المعالم المعمارية للمدينة.",
-      "date": "Sun, 06 Dec 2026 20:32:26 GMT",
+      "date": "Mon, 07 Dec 2026 03:37:48 GMT",
       "source": "BBC العربية",
       "sourceScore": 10,
       "sourceType": "official-rss",
@@ -182,48 +274,198 @@
       ]
     },
     {
-      "title": "اكتشاف المفتاح الخفي لالنوم داخل الدماغ.. كيف تعيد تشغيله؟",
-      "link": "https://www.skynewsarabia.com/technology/1909342-%D8%A7%D9%83%D8%AA%D8%B4%D8%A7%D9%81-%D8%A7%D9%84%D9%85%D9%81%D8%AA%D8%A7%D8%AD-%D8%A7%D9%84%D8%AE%D9%81%D9%8A-%D9%84%D8%A7%D9%84%D9%86%D9%88%D9%85-%D8%AF%D8%A7%D8%AE%D9%84-%D8%A7%D9%84%D8%AF%D9%85%D8%A7%D8%BA-%D8%AA%D8%B9%D9%8A%D8%AF-%D8%AA%D8%B4%D8%BA%D9%8A%D9%84%D9%87",
-      "description": "يظل النوم أحد الألغاز التي تشغل العلماء، ليس فقط لأهميته بالنسبة إلى صحة الإنسان، بل أيضا بسبب الطريقة التي يحدد بها الدماغ اللحظة التي يصبح فيها الجسم في حاجة ملحة إلى الراحة.",
-      "date": "Sun, 06 Dec 2026 20:21:17 GMT",
+      "title": "إيران تسمح للنساء بقيادة الدراجات النارية شرط ارتداء الحجاب",
+      "link": "https://www.bbc.com/arabic/articles/cqgm3e8j2ry3o?at_medium=RSS&at_campaign=rss",
+      "description": "أطلقت طهران برنامجاً يتيح للنساء الحصول على رخصة لقيادة الدراجات النارية، وفق شروط حددتها الشرطة.",
+      "date": "Mon, 07 Dec 2026 03:27:56 GMT",
+      "source": "BBC العربية",
+      "sourceScore": 10,
+      "sourceType": "official-rss",
+      "cat": "العالم",
+      "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/35ff/live/0ed2dac0-f185-11f1-b8ec-f71800d56289.jpg",
+      "sourceCount": 1,
+      "sources": [
+        "BBC العربية"
+      ]
+    },
+    {
+      "title": "كيف عاد مايك والتز إلى دائرة ترامب المقربة؟",
+      "link": "https://www.skynewsarabia.com/world/1909380-%D9%85%D8%A7%D9%8A%D9%83-%D9%88%D8%A7%D9%84%D8%AA%D8%B2-%D8%AF%D8%A7%D8%A6%D8%B1%D8%A9-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D8%A7%D9%84%D9%85%D9%82%D8%B1%D8%A8%D8%A9",
+      "description": "بعد أشهر من محاولاته استعادة ثقة الرئيس الأميركي دونالد ترامب، نجح مايك والتز في تحويل منصبه سفيرا للولايات المتحدة لدى الأمم المتحدة إلى محطة للعودة إلى البيت الأبيض، بعدما اختاره ترامب لتولي منصب السكرتير الصحفي، في تحول لافت لمسار مسؤول غادر إدارة الرئيس في أعقاب أزمة سياسية.",
+      "date": "Mon, 07 Dec 2026 02:52:39 GMT",
       "source": "Sky News عربية",
       "sourceScore": 10,
       "sourceType": "official-rss",
       "cat": "العالم",
-      "image": "https://images.skynewsarabia.com/images/v1/2026/12/06/1909341/95/53/1-1909341.jpg",
+      "image": "https://images.skynewsarabia.com/images/v1/2026/12/07/1909379/95/53/1-1909379.jpg",
       "sourceCount": 1,
       "sources": [
         "Sky News عربية"
       ]
     },
     {
-      "title": "بين التجمع الوطني وفرنسا الأبية... غلوكسمان يسعى لتجنب \"جولة ثانية انتحارية\"",
-      "link": "https://www.france24.com/ar/%D9%81%D8%B1%D9%86%D8%B3%D8%A7/20261206-%D8%A8%D9%8A%D9%86-%D8%A7%D9%84%D8%AA%D8%AC%D9%85%D8%B9-%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A-%D9%88%D9%81%D8%B1%D9%86%D8%B3%D8%A7-%D8%A7%D9%84%D8%A3%D8%A8%D9%8A%D8%A9-%D8%BA%D9%84%D9%88%D9%83%D8%B3%D9%85%D8%A7%D9%86-%D9%8A%D8%B3%D8%B9%D9%89-%D9%84%D8%AA%D8%AC%D9%86%D8%A8-%D8%AC%D9%88%D9%84%D8%A9-%D8%AB%D8%A7%D9%86%D9%8A%D8%A9-%D8%A7%D9%86%D8%AA%D8%AD%D8%A7%D8%B1%D9%8A%D8%A9",
-      "description": "في أول تجمع انتخابي له الأحد، شدد رفاييل غلوكسمان مرشح الحزب الاشتراكي للانتخابات الرئاسية الفرنسية، في خطابه على ضرورة إقناع الناخبين برفض \"جولة ثانية انتحارية\" بين حزب التجمع الوطني (اليمين المتطرف) وحزب فرنسا الأبية (اليسار الراديكالي). ومن المقرر أن يتم الكشف عن برنامجه الانتخابي في شهر يناير/ كانون الثاني المقبل.",
-      "date": "Sun, 06 Dec 2026 20:14:11 GMT",
+      "title": "شمال قبرص: المعارضة المؤيدة لإعادة التوحيد تتصدر الانتخابات دون حسم الأغلبية",
+      "link": "https://www.france24.com/ar/%D8%A3%D9%88%D8%B1%D9%88%D8%A8%D8%A7/20261207-%D8%B4%D9%85%D8%A7%D9%84-%D9%82%D8%A8%D8%B1%D8%B5-%D8%A7%D9%84%D8%A7%D9%86%D8%AA%D8%AE%D8%A7%D8%A8%D8%A7%D8%AA-%D8%A7%D9%84%D8%A8%D8%B1%D9%84%D9%85%D8%A7%D9%86%D9%8A%D8%A9-%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D8%B1%D8%B6%D8%A9-%D8%A5%D8%B9%D8%A7%D8%AF%D8%A9-%D8%AA%D9%88%D8%AD%D9%8A%D8%AF-%D8%A7%D9%84%D8%AC%D8%B2%D9%8A%D8%B1%D8%A9-%D8%AA%D8%B1%D9%83%D9%8A%D8%A7-%D8%A7%D9%84%D9%8A%D9%88%D9%86%D8%A7%D9%86",
+      "description": "أظهرت نتائج شبه نهائية للانتخابات في شمال قبرص تصدر الحزب الجمهوري التركي المعارض والمؤيد لإعادة توحيد الجزيرة، بحصوله على 25 مقعدا من أصل 50، بفارق مقعد واحد عن الأغلبية المطلقة. وتأتي النتيجة بعد نحو عام من انتخاب توفان إرهورمان رئيسا، وقبل اجتماع مرتقب في نيويورك برعاية الأمم المتحدة لإحياء جهود تسوية القضية القبرصية، في ظل خلاف بين دعاة إعادة التوحيد والمؤيدين لحل الدولتين الذي تدعمه تركيا.",
+      "date": "Mon, 07 Dec 2026 02:48:56 GMT",
       "source": "France 24 العربية",
       "sourceScore": 10,
       "sourceType": "official-rss",
       "cat": "العالم",
-      "image": "https://s.france24.com/media/display/020844c4-f199-11f1-9717-6f4f4903fd92/w:1024/p:16x9/AFP-20261206-D9N798X-v1-HighRes-France2027PoliticsElection.jpg",
+      "image": "https://s.france24.com/media/display/611039a0-f1e8-11f1-87ac-7347ce762d59/w:1024/p:16x9/AFP-20261206-D9MQ4G4-v1-HighRes-CyprusTurkeyPoliticsVote.jpg",
       "sourceCount": 1,
       "sources": [
         "France 24 العربية"
       ]
     },
     {
-      "title": "نتنياهو يتعهد بالعمل على إسقاط حكومة آيزنكوت",
-      "link": "https://www.skynewsarabia.com/middle-east/1909351-%D9%86%D8%AA%D9%86%D9%8A%D8%A7%D9%87%D9%88-%D9%8A%D8%AA%D8%B9%D9%87%D8%AF-%D8%A8%D8%A7%D9%84%D8%B9%D9%85%D9%84-%D8%A5%D8%B3%D9%82%D8%A7%D8%B7-%D8%AD%D9%83%D9%88%D9%85%D8%A9-%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA",
-      "description": "هاجم رئيس الوزراء الإسرائيلي بنيامين نتنياهو، الأحد، زعيم حزب \"يشار\" غادي آيزنكوت، بعد إعلانه نجاحه في تشكيل حكومة طوارئ، ودعا أعضاء الكنيست إلى التصويت ضدها.",
-      "date": "Sun, 06 Dec 2026 20:07:54 GMT",
+      "title": "\"تسلح أوروبا\" يدفع إيرادات شركات السلاح لمستوى قياسي",
+      "link": "https://www.skynewsarabia.com/world/1909377-%D8%AA%D8%B3%D9%84%D8%AD-%D8%A3%D9%88%D8%B1%D9%88%D8%A8%D8%A7-%D9%8A%D8%AF%D9%81%D8%B9-%D8%A5%D9%8A%D8%B1%D8%A7%D8%AF%D8%A7%D8%AA-%D8%B4%D8%B1%D9%83%D8%A7%D8%AA-%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D8%AD-%D9%84%D9%85%D8%B3%D8%AA%D9%88%D9%89-%D9%82%D9%8A%D8%A7%D8%B3%D9%8A",
+      "description": "حققت أكبر 100 شركة مصنعة للأسلحة في العالم إيرادات قياسية بلغت 766 مليار دولار خلال عام 2025، مدفوعة بتصاعد النزاعات وزيادة الإنفاق الدفاعي، لا سيما في أوروبا، وفق ما أعلنه معهد ستوكهولم الدولي لأبحاث السلام (سيبري)، الإثنين.",
+      "date": "Mon, 07 Dec 2026 02:38:44 GMT",
       "source": "Sky News عربية",
       "sourceScore": 10,
       "sourceType": "official-rss",
       "cat": "العالم",
-      "image": "https://images.skynewsarabia.com/images/v1/2026/11/29/1907854/95/53/1-1907854.jpg",
+      "image": "https://images.skynewsarabia.com/images/v1/2026/12/07/1909376/95/53/1-1909376.jpg",
       "sourceCount": 1,
       "sources": [
         "Sky News عربية"
+      ]
+    },
+    {
+      "title": "الدوري الإسباني: ريال مدريد يتعثر أمام بلباو والزلزولي يقود بيتيس لفوز مثير على أتلتيكو",
+      "link": "https://www.france24.com/ar/%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9/20261207-%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%8A-%D8%A7%D9%84%D8%A5%D8%B3%D8%A8%D8%A7%D9%86%D9%8A-%D8%B1%D9%8A%D8%A7%D9%84-%D9%85%D8%AF%D8%B1%D9%8A%D8%AF-%D9%8A%D8%AA%D8%B9%D8%AB%D8%B1-%D8%A8%D9%84%D8%A8%D8%A7%D9%88-%D8%A7%D9%84%D8%B2%D9%84%D8%B2%D9%88%D9%84%D9%8A-%D8%A8%D9%8A%D8%AA%D9%8A%D8%B3-%D9%81%D9%88%D8%B2-%D8%A3%D8%AA%D9%84%D8%AA%D9%8A%D9%83%D9%88-%D9%85%D8%AF%D8%B1%D9%8A%D8%AF",
+      "description": "عزز برشلونة موقعه في صدارة الدوري الإسباني مستفيدا من تعثر قطبي مدريد، بعدما تعادل ريال مدريد مع أتلتيك بلباو 1-1 في مباراة شهدت طرد أوريليان تشواميني ومشاركة متأخرة لكيليان مبابي. وفي مواجهة مثيرة شهدت 11 هدفا، قاد المغربي عبد الصمد الزلزولي ريال بيتيس إلى فوز على أتلتيكو مدريد 6-5 بهدف قاتل في الوقت بدل الضائع، ليرتفع الفارق بين برشلونة وملاحقيه إلى ثماني نقاط و11 نقطة تواليا.",
+      "date": "Mon, 07 Dec 2026 01:58:10 GMT",
+      "source": "France 24 العربية",
+      "sourceScore": 10,
+      "sourceType": "official-rss",
+      "cat": "العالم",
+      "image": "https://s.france24.com/media/display/76abe52c-f1e1-11f1-ba7c-6f4f4903fd92/w:1024/p:16x9/AFP-20261206-D9N86VQ-v1-HighRes-FblEspLigaAthleticBilbaoRealMadrid.jpg",
+      "sourceCount": 1,
+      "sources": [
+        "France 24 العربية"
+      ]
+    },
+    {
+      "title": "سنتكوم تعلن استهداف ناقلة تجارية حاولت خرق حصار إيران",
+      "link": "https://www.skynewsarabia.com/middle-east/1909375-%D8%B3%D9%86%D8%AA%D9%83%D9%88%D9%85-%D8%AA%D8%B9%D9%84%D9%86-%D8%A7%D8%B3%D8%AA%D9%87%D8%AF%D8%A7%D9%81-%D9%86%D8%A7%D9%82%D9%84%D8%A9-%D8%AA%D8%AC%D8%A7%D8%B1%D9%8A%D8%A9-%D8%AD%D8%A7%D9%88%D9%84%D8%AA-%D8%AE%D8%B1%D9%82-%D8%AD%D8%B5%D8%A7%D8%B1-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86",
+      "description": "أعلنت القيادة المركزية الأميركية \"سنتكوم\" تعطيل ناقلة تجارية في خليج عُمان، في 6 ديسمبر، بعد تجاهل طاقمها مرارا توجيهات القوات الأميركية، خلال محاولته خرق الحصار البحري المفروض على إيران.",
+      "date": "Mon, 07 Dec 2026 01:40:18 GMT",
+      "source": "Sky News عربية",
+      "sourceScore": 10,
+      "sourceType": "official-rss",
+      "cat": "العالم",
+      "image": "https://images.skynewsarabia.com/images/v1/2026/12/07/1909374/95/53/1-1909374.jpg",
+      "sourceCount": 1,
+      "sources": [
+        "Sky News عربية"
+      ]
+    },
+    {
+      "title": "Search for missing MH370 plane resumes, families say, as they 'remain hopeful'",
+      "link": "https://www.bbc.co.uk/news/articles/cmz9d05ypvzqo?at_medium=RSS&at_campaign=rss",
+      "description": "The Malaysia Airlines jet vanished in 2014, sparking one of the largest search operations in aviation history.",
+      "date": "Mon, 07 Dec 2026 01:35:32 GMT",
+      "source": "BBC World",
+      "sourceScore": 10,
+      "sourceType": "official-rss",
+      "cat": "العالم",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8c3d/live/d0809f00-f1de-11f1-be28-a7c392c6bd17.jpg",
+      "sourceCount": 1,
+      "sources": [
+        "BBC World"
+      ]
+    },
+    {
+      "title": "Eisenkot says he's ready to form Israeli government",
+      "link": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss",
+      "description": "His declaration puts him a step closer to replacing Benjamin Netanyahu on a path to a minority government.",
+      "date": "Mon, 07 Dec 2026 01:32:32 GMT",
+      "source": "BBC World",
+      "sourceScore": 10,
+      "sourceType": "official-rss",
+      "cat": "العالم",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f375/live/92dff5e0-f1bd-11f1-9630-09b3bd638639.jpg",
+      "sourceCount": 1,
+      "sources": [
+        "BBC World"
+      ]
+    },
+    {
+      "title": "New plot lines and corners of Hogwarts – Harry Potter cast on the new TV show",
+      "link": "https://www.bbc.co.uk/news/articles/cq39g790rmngo?at_medium=RSS&at_campaign=rss",
+      "description": "The BBC sits down on set with the stars of the new Harry Potter TV series.",
+      "date": "Mon, 07 Dec 2026 01:20:04 GMT",
+      "source": "BBC World",
+      "sourceScore": 10,
+      "sourceType": "official-rss",
+      "cat": "العالم",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fede/live/34f3cdf0-ef63-11f1-99b6-a35a62fa4264.jpg",
+      "sourceCount": 1,
+      "sources": [
+        "BBC World"
+      ]
+    },
+    {
+      "title": "مقتل شخصين بضربة أميركية استهدفت قاربا في الكاريبي",
+      "link": "https://www.skynewsarabia.com/world/1909373-%D9%85%D9%82%D8%AA%D9%84-%D8%B4%D8%AE%D8%B5%D9%8A%D9%86-%D8%A8%D8%B6%D8%B1%D8%A8%D8%A9-%D8%A3%D9%85%D9%8A%D8%B1%D9%83%D9%8A%D8%A9-%D8%A7%D8%B3%D8%AA%D9%87%D8%AF%D9%81%D8%AA-%D9%82%D8%A7%D8%B1%D8%A8%D8%A7-%D8%A7%D9%84%D9%83%D8%A7%D8%B1%D9%8A%D8%A8%D9%8A",
+      "description": "أعلن الجيش الأميركي، الأحد، تدمير قارب يُشتبه في استخدامه لتهريب المخدرات في البحر الكاريبي، ما أسفر عن مقتل شخصين.",
+      "date": "Mon, 07 Dec 2026 01:19:17 GMT",
+      "source": "Sky News عربية",
+      "sourceScore": 10,
+      "sourceType": "official-rss",
+      "cat": "العالم",
+      "image": "https://images.skynewsarabia.com/images/v1/2026/12/07/1909372/95/53/1-1909372.jpg",
+      "sourceCount": 1,
+      "sources": [
+        "Sky News عربية"
+      ]
+    },
+    {
+      "title": "قتلى وجرحى في حادث انقلاب حافلة جنوب المغرب",
+      "link": "https://www.skynewsarabia.com/middle-east/1909371-%D9%82%D8%AA%D9%84%D9%89-%D9%88%D8%AC%D8%B1%D8%AD%D9%89-%D8%AD%D8%A7%D8%AF%D8%AB-%D8%A7%D9%86%D9%82%D9%84%D8%A7%D8%A8-%D8%AD%D8%A7%D9%81%D9%84%D8%A9-%D8%AC%D9%86%D9%88%D8%A8-%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8",
+      "description": "لقي 10 أشخاص مصرعهم، وأصيب أكثر من 45 آخرين، الأحد، إثر انقلاب حافلة للنقل العمومي على الطريق الوطنية الرابطة بين كلميم وتزنيت، في إقليم سيدي إفني جنوب المغرب.",
+      "date": "Mon, 07 Dec 2026 01:01:52 GMT",
+      "source": "Sky News عربية",
+      "sourceScore": 10,
+      "sourceType": "official-rss",
+      "cat": "العالم",
+      "image": "https://images.skynewsarabia.com/images/v1/2026/12/07/1909370/95/53/1-1909370.jpg",
+      "sourceCount": 1,
+      "sources": [
+        "Sky News عربية"
+      ]
+    },
+    {
+      "title": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
+      "link": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss",
+      "description": "The pilot ejected and was rescued by a drone boat after the F-16 fighter jet was accidentally targeted by another US aircraft.",
+      "date": "Mon, 07 Dec 2026 00:45:21 GMT",
+      "source": "BBC World",
+      "sourceScore": 10,
+      "sourceType": "official-rss",
+      "cat": "العالم",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e679/live/351d9be0-f1ba-11f1-99a1-253766e7ad8b.jpg",
+      "sourceCount": 1,
+      "sources": [
+        "BBC World"
+      ]
+    },
+    {
+      "title": "Dodging rounds and ditching impulse buys – three ways to save in December",
+      "link": "https://www.bbc.co.uk/news/articles/cm5y1qvxlvedo?at_medium=RSS&at_campaign=rss",
+      "description": "Sticking to a budget doesn't mean missing out and three experts share their tips on how to keep your spending in check.",
+      "date": "Mon, 07 Dec 2026 00:05:33 GMT",
+      "source": "BBC Business",
+      "sourceScore": 10,
+      "sourceType": "official-rss",
+      "cat": "اقتصاد",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c044/live/59b54cc0-ee34-11f1-9d3a-1beaa81e5006.jpg",
+      "sourceCount": 1,
+      "sources": [
+        "BBC Business"
       ]
     },
     {
@@ -314,6 +556,21 @@
       "sourceCount": 1,
       "sources": [
         "Google News اقتصاد"
+      ]
+    },
+    {
+      "title": "Jensen Huang's Senate grilling may be just a preview for what big tech has coming",
+      "link": "https://www.bbc.co.uk/news/articles/cmlywz07290po?at_medium=RSS&at_campaign=rss",
+      "description": "Big Tech allied itself with Trump's Republicans. Soon, the Democrats will control Congress - and executives are rethinking",
+      "date": "Sun, 06 Dec 2026 01:04:36 GMT",
+      "source": "BBC Business",
+      "sourceScore": 10,
+      "sourceType": "official-rss",
+      "cat": "اقتصاد",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4d53/live/7eb12c50-f001-11f1-99b6-a35a62fa4264.jpg",
+      "sourceCount": 1,
+      "sources": [
+        "BBC Business"
       ]
     },
     {
@@ -425,33 +682,18 @@
       ]
     },
     {
-      "title": "Chancellor confirms £1.2bn miners' pension cash move",
-      "link": "https://www.bbc.co.uk/news/articles/cm4gnvnw4890o?at_medium=RSS&at_campaign=rss",
-      "description": "Michelle Welsh, Sherwood Forest MP, describes it as \"the last hurdle we needed to overcome\".",
-      "date": "Fri, 04 Dec 2026 20:51:29 GMT",
-      "source": "BBC Business",
-      "sourceScore": 10,
-      "sourceType": "official-rss",
-      "cat": "اقتصاد",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8798/live/0937b250-f024-11f1-99a1-253766e7ad8b.jpg",
+      "title": "الدراجات روح المدينة.. فتيات وشباب وكبار سن يجوبون كورنيش بني سويف أسبوعيًا بالدراجات.. الفتيات يتصدرن المشهد في الماراثون أسبوعيا ضمن مبادرة لياقة المصريين.. ووكيل الرياضة: تعاون مثمر مع منطقة الدراجات.. صور - اليوم السابع",
+      "link": "https://news.google.com/rss/articles/CBMi9gNBVV95cUxORmU2TnNyM01XaGJMYXdFNC1RYW5MYVR4dFhQODUzYXQyNFlUUWQ0TTdMSmFoUm1tcEtqcGI0QnVKTF9TUmlIa1E1ZldPN1RBdWp1YnRmcmlqeTJ5VmhZZnpaTWg2bUZLM0lnVHpwVEpoUjdmSGdjYmxlUV9CMm1yX0xUUDJSa2xsR0RIbjJPWGJHa2JRV09aZnVZc2loOGhMNkZvRHR4RTZoSlBON3BEekFpc0hyVTlwakMwM0liajJMNmg4eGRna1R4TE1ZNmhNRS1EVkhkVllEcXJBRnZBOFB2V1ZOS3Q1UmNrNy1tY0N1enBjenpMeHo0bFZHSUJyTWhYczVmc3R3eHE1cG1XYjNaekNpeDg0RERKM0l2YTNrZjV6RWZpTGh3NFNQNm9NRjloQXZQVTRVenJlSVZLZ2doaDY2MXZLVVRDZDAwZ2s0UlhBQ3dYU1pxby1zVDFscHJ4bE14cG01WWVyWloyLXNxMDB6Q3R1TERPT29SUFJuVzhjX1FTMkp3bl9nbkxKRkNZb3V1WFBYYloxdzlQSWpMYlZoQ21ZdklOM2pjOUVEcDRGVE5YdTRZbldJcTJQZEpaTXlTNWVYY3pSNUREcVlJc05BRl9pd3pGemdJRDB3bWk1SkZuT0tVVDVfRnMzQmF3ZHhB0gHwA0FVX3lxTFB2eGEzeXVyc1NTaDdQOC16Y0lYQlJPd2tjMF9xclc2THlxRllkOEZSVDJyc0Q3aEtyU2ZsYkJOZkFOUnlfUVpnamtXcHVIbmhjNUtJeFJsdW5JMGxiaGF4YlVTa1RrQVU2dnMtLXdybTVfc2dXbHZLMmlkX09aVHFPY3ZyaDZTc0YyZVV1SF9TWFg5Z0V2X0E0dkJveEp2QmdpWkpvcGI4aVg2Umt0V3F6M1pJRzZlcFBXYkx1dUJRc19jZUpkOUFwbTBqS18yNDVvYUlpNFpMV0hRNXFsUldrdkhCNlZaNVQwT3NDWnJZTkZiaVl5d1NEcWh5RTJvczdheXlPbEdad2V0anlOSHExZ3p2OXBfS09TajNzczF0R1J4Nl9UaE9tVmtPMTFCRnJldlNGQXNxSEVoYlRfLWhEaDRjZGE4VWN2UlEyanB0ZUpmcW1JQjNadzJ1STdKSUZ4eFpCZjZtcmVBX3I5bzd0MVZhVWliZ0N3WmE5NzREOE9wMFI3ZWRYNGQ2MHNvUl9MRHR0VzllcllmVlFLZlgyRXVpVjlUVEQ1aTFZa3NfN3NqME5zVWs4bkM1Q3g4VHBvQlJvNFpBaVMxRWk4Qnh0NWpQM3pvYTZGTmJ4Q2tCNjFXY2hFWTltZUZibEZ0SXA?oc=5",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMi9gNBVV95cUxORmU2TnNyM01XaGJMYXdFNC1RYW5MYVR4dFhQODUzYXQyNFlUUWQ0TTdMSmFoUm1tcEtqcGI0QnVKTF9TUmlIa1E1ZldPN1RBdWp1YnRmcmlqeTJ5VmhZZnpaTWg2bUZLM0lnVHpwVEpoUjdmSGdjYmxlUV9CMm1yX0xUUDJSa2xsR0RIbjJPWGJHa2JRV09aZnVZc2loOGhMNkZvRHR4RTZoSlBON3BEekFpc0hyVTlwakMwM0liajJMNmg4eGRna1R4TE1ZNmhNRS1EVkhkVllEcXJBRnZBOFB2V1ZOS3Q1UmNrNy1tY0N1enBjenpMeHo0bFZHSUJyTWhYczVmc3R3eHE1cG1XYjNaekNpeDg0RERKM0l2YTNrZjV6RWZpTGh3NFNQNm9NRjloQXZQVTRVenJlSVZLZ2doaDY2MXZLVVRDZDAwZ2s0UlhBQ3dYU1pxby1zVDFscHJ4bE14cG01WWVyWloyLXNxMDB6Q3R1TERPT29SUFJuVzhjX1FTMkp3bl9nbkxKRkNZb3V1WFBYYloxdzlQSWpMYlZoQ21ZdklOM2pjOUVEcDRGVE5YdTRZbldJcTJQZEpaTXlTNWVYY3pSNUREcVlJc05BRl9pd3pGemdJRDB3bWk1SkZuT0tVVDVfRnMzQmF3ZHhB0gHwA0FVX3lxTFB2eGEzeXVyc1NTaDdQOC16Y0lYQlJPd2tjMF9xclc2THlxRllkOEZSVDJyc0Q3aEtyU2ZsYkJOZkFOUnlfUVpnamtXcHVIbmhjNUtJeFJsdW5JMGxiaGF4YlVTa1RrQVU2dnMtLXdybTVfc2dXbHZLMmlkX09aVHFPY3ZyaDZTc0YyZVV1SF9TWFg5Z0V2X0E0dkJveEp2QmdpWkpvcGI4aVg2Umt0V3F6M1pJRzZlcFBXYkx1dUJRc19jZUpkOUFwbTBqS18yNDVvYUlpNFpMV0hRNXFsUldrdkhCNlZaNVQwT3NDWnJZTkZiaVl5d1NEcWh5RTJvczdheXlPbEdad2V0anlOSHExZ3p2OXBfS09TajNzczF0R1J4Nl9UaE9tVmtPMTFCRnJldlNGQXNxSEVoYlRfLWhEaDRjZGE4VWN2UlEyanB0ZUpmcW1JQjNadzJ1STdKSUZ4eFpCZjZtcmVBX3I5bzd0MVZhVWliZ0N3WmE5NzREOE9wMFI3ZWRYNGQ2MHNvUl9MRHR0VzllcllmVlFLZlgyRXVpVjlUVEQ1aTFZa3NfN3NqME5zVWs4bkM1Q3g4VHBvQlJvNFpBaVMxRWk4Qnh0NWpQM3pvYTZGTmJ4Q2tCNjFXY2hFWTltZUZibEZ0SXA?oc=5\" target=\"_blank\">الدراجات روح المدينة.. فتيات وشباب وكبار سن يجوبون كورنيش بني سويف أسبوعيًا بالدراجات.. الفتيات يتصدرن المشهد في الماراثون أسبوعيا ضمن مبادرة لياقة المصريين.. ووكيل الرياضة: تعاون مثمر مع منطقة الدراجات.. صور</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">اليوم السابع</font>",
+      "date": "Mon, 07 Dec 2026 00:00:00 GMT",
+      "source": "Google News رياضة",
+      "sourceScore": 6,
+      "sourceType": "aggregator",
+      "cat": "رياضة",
+      "image": "",
       "sourceCount": 1,
       "sources": [
-        "BBC Business"
-      ]
-    },
-    {
-      "title": "State pension and child maintenance sites back online after cyber-attack",
-      "link": "https://www.bbc.co.uk/news/articles/c64gnrgdxex7o?at_medium=RSS&at_campaign=rss",
-      "description": "Millions were affected by services being pulled offline, with officials slowly restoring systems.",
-      "date": "Fri, 04 Dec 2026 19:29:18 GMT",
-      "source": "BBC Business",
-      "sourceScore": 10,
-      "sourceType": "official-rss",
-      "cat": "اقتصاد",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/45e9/live/19bca950-f015-11f1-99a1-253766e7ad8b.jpg",
-      "sourceCount": 1,
-      "sources": [
-        "BBC Business"
+        "Google News رياضة"
       ]
     },
     {
@@ -500,40 +742,10 @@
       ]
     },
     {
-      "title": "3 عروض عربية على طاولة اتحاد الكرة لاستضافة السوبر المصرى - اليوم السابع",
-      "link": "https://news.google.com/rss/articles/CBMi3wNBVV95cUxPR2VPMWRNWWFndWtnanBJRjRrZWhaSGxrRWRnMlNpY2JPQTdTeUFsNVlzWmMwSy1fTHE2NFlXWjlza3duclpUT0dBaG03aFY5NU53cHJPeGlEYjBEMGNBRVNPYzJmdEM3WUZzUm1LUE1uUWJfQTlyTWlwWE54ZmRhcTN3dVV4SWtodzFlZ1RXYjNrTkxFZDFDcjJMVWRpWkVnSjVMU25wSVNqajM5YXZaRVd3OXZEcXRaMlBnV2FMX1VGbHZ1T1RDckNjVjVjam5xdldQVy1CZ2haOXZVUUZ5Yk1pbjJMeVZ0T25HQ2dJdkVjN29HODFHNzU3VDFuNHpwbVJ0N3JDTk9hRVRyX2tjTWczcnFySm9OeWJuUnd0MmJXNnZ5c2ljUHRWenNnYjhGNi1GMDVWcnBnME1oMXJZTGZ3V0VzaXBxYWk0ZzFsSmhGZ3J3dWJ0TnFkQU5ZVlhNZWplUmNwbTB3NTlocS1zNkt6NHM2aGxRcjJzWUx6SlI3QVEyeV81emFfR0xkSXg4WkFibTh3SjgwdG82VHE0LWtkLW9LQjA2ck9BaFVqMW5QZTZreG1sWVlfTkZuTGVycXNxVEJDSVJOVFdRR1QzWHhkclFXeXNJWVg3OGdVY9IB2gNBVV95cUxQMTRJemtTb08wdlNNSHJHRy1oLWllVjJWNE8yWDVfMGZVTkxOal80RlVlYmpMWlVSUFJGWVh2OUV5TVRPcFJaLWZwc1pDbm9LYVBOdUpLbE9jVzJ0S1lpRnF1YzNCTWhZcjhvdm9McXZZMTRlNU5OSWdZbElkYmpyWU9QdVREeGs2aXdfN0g2bjE4UGJGOFFRY3hKOWVZaEFHa2pmdnh2azA0YWJyR1puMFhacTZyTjRycHRmYmpiX005d1YxclR0elM1bHFlUEs0S3hWMnAzalZ2U2JRMGdINHhoSTZMR1dPQTJVclJIaFcwR0ZteXQtOGlzTk9UMW1neG1RM09aY2gwdHFwQU9LdUhjYXpwVGM5V0I3MU1pMGNmaHpOcE9ERV90dURtOGVhc2lGS2NSRHVBM25VTHBkZVE3UjY0dE1Bbmh1S1VUel9TZWJuOGdER01BX3J0eHZOM3lwNkVKVGlhdDNIbjlwUnYxN2dUREoyeWpRdnFNWTRNdktQNl9NNEE4MjRYV3ZobE5yNzJfanBlYUxJcVAzUndmLTRNSnlKSktHOEJRN1o3eG0wbUFtYTVVemNxVGsyX0RGWHFkZW1kQTh2RTJvSVBVbjdPN1hWUWc?oc=5",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMi3wNBVV95cUxPR2VPMWRNWWFndWtnanBJRjRrZWhaSGxrRWRnMlNpY2JPQTdTeUFsNVlzWmMwSy1fTHE2NFlXWjlza3duclpUT0dBaG03aFY5NU53cHJPeGlEYjBEMGNBRVNPYzJmdEM3WUZzUm1LUE1uUWJfQTlyTWlwWE54ZmRhcTN3dVV4SWtodzFlZ1RXYjNrTkxFZDFDcjJMVWRpWkVnSjVMU25wSVNqajM5YXZaRVd3OXZEcXRaMlBnV2FMX1VGbHZ1T1RDckNjVjVjam5xdldQVy1CZ2haOXZVUUZ5Yk1pbjJMeVZ0T25HQ2dJdkVjN29HODFHNzU3VDFuNHpwbVJ0N3JDTk9hRVRyX2tjTWczcnFySm9OeWJuUnd0MmJXNnZ5c2ljUHRWenNnYjhGNi1GMDVWcnBnME1oMXJZTGZ3V0VzaXBxYWk0ZzFsSmhGZ3J3dWJ0TnFkQU5ZVlhNZWplUmNwbTB3NTlocS1zNkt6NHM2aGxRcjJzWUx6SlI3QVEyeV81emFfR0xkSXg4WkFibTh3SjgwdG82VHE0LWtkLW9LQjA2ck9BaFVqMW5QZTZreG1sWVlfTkZuTGVycXNxVEJDSVJOVFdRR1QzWHhkclFXeXNJWVg3OGdVY9IB2gNBVV95cUxQMTRJemtTb08wdlNNSHJHRy1oLWllVjJWNE8yWDVfMGZVTkxOal80RlVlYmpMWlVSUFJGWVh2OUV5TVRPcFJaLWZwc1pDbm9LYVBOdUpLbE9jVzJ0S1lpRnF1YzNCTWhZcjhvdm9McXZZMTRlNU5OSWdZbElkYmpyWU9QdVREeGs2aXdfN0g2bjE4UGJGOFFRY3hKOWVZaEFHa2pmdnh2azA0YWJyR1puMFhacTZyTjRycHRmYmpiX005d1YxclR0elM1bHFlUEs0S3hWMnAzalZ2U2JRMGdINHhoSTZMR1dPQTJVclJIaFcwR0ZteXQtOGlzTk9UMW1neG1RM09aY2gwdHFwQU9LdUhjYXpwVGM5V0I3MU1pMGNmaHpOcE9ERV90dURtOGVhc2lGS2NSRHVBM25VTHBkZVE3UjY0dE1Bbmh1S1VUel9TZWJuOGdER01BX3J0eHZOM3lwNkVKVGlhdDNIbjlwUnYxN2dUREoyeWpRdnFNWTRNdktQNl9NNEE4MjRYV3ZobE5yNzJfanBlYUxJcVAzUndmLTRNSnlKSktHOEJRN1o3eG0wbUFtYTVVemNxVGsyX0RGWHFkZW1kQTh2RTJvSVBVbjdPN1hWUWc?oc=5\" target=\"_blank\">3 عروض عربية على طاولة اتحاد الكرة لاستضافة السوبر المصرى</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">اليوم السابع</font>",
-      "date": "Sun, 06 Dec 2026 21:15:00 GMT",
-      "source": "Google News رياضة",
-      "sourceScore": 6,
-      "sourceType": "aggregator",
-      "cat": "رياضة",
-      "image": "",
-      "sourceCount": 1,
-      "sources": [
-        "Google News رياضة"
-      ]
-    },
-    {
       "title": "سامي قمصان.. لماذا لا يتحول \"المصري المؤقت\" إلى مدرب دائم؟ - الجزيرة نت",
       "link": "https://news.google.com/rss/articles/CBMiswJBVV95cUxQNW1yN0dzNU1oX0JramNvOVpHTVVlMmJ2WngxVkFvbkE3Um5RdExOMnl1MWpoQnpKR0lSRmwzekY1MFVhRUd6TG9vNGo1cFhjTEx1ck9obndfUTJ6TmRRWDRrYkl5bWlGWHlPRVNEeUNvTjVCaURNbWRwc3NocDNPS3I3SnZZUW1nN2xQMm5sb3M2YzFPSWtqYkFsUXlQY3RlXzR1MG1CbFhTdVJ5dDZSbFRmakk0RVY2SzlxcWlOUzd5SF9YbXhwSTVmbGNLWS1WNXd3dlE4d3ZVYXA0dUQ0bmUwcnpUN25ZekZhSy1uZVNUTXhWOU8wMnJLVzlTSkxOeXFxT3JrQTAwS3FCY3J2SDF2c0pXNVg0bEZldWF1bm9aUkdFR01NMFI0NVdBTHprZ0NJ?oc=5",
       "description": "<a href=\"https://news.google.com/rss/articles/CBMiswJBVV95cUxQNW1yN0dzNU1oX0JramNvOVpHTVVlMmJ2WngxVkFvbkE3Um5RdExOMnl1MWpoQnpKR0lSRmwzekY1MFVhRUd6TG9vNGo1cFhjTEx1ck9obndfUTJ6TmRRWDRrYkl5bWlGWHlPRVNEeUNvTjVCaURNbWRwc3NocDNPS3I3SnZZUW1nN2xQMm5sb3M2YzFPSWtqYkFsUXlQY3RlXzR1MG1CbFhTdVJ5dDZSbFRmakk0RVY2SzlxcWlOUzd5SF9YbXhwSTVmbGNLWS1WNXd3dlE4d3ZVYXA0dUQ0bmUwcnpUN25ZekZhSy1uZVNUTXhWOU8wMnJLVzlTSkxOeXFxT3JrQTAwS3FCY3J2SDF2c0pXNVg0bEZldWF1bm9aUkdFR01NMFI0NVdBTHprZ0NJ?oc=5\" target=\"_blank\">سامي قمصان.. لماذا لا يتحول \"المصري المؤقت\" إلى مدرب دائم؟</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">الجزيرة نت</font>",
       "date": "Sun, 06 Dec 2026 20:59:00 GMT",
-      "source": "Google News رياضة",
-      "sourceScore": 6,
-      "sourceType": "aggregator",
-      "cat": "رياضة",
-      "image": "",
-      "sourceCount": 1,
-      "sources": [
-        "Google News رياضة"
-      ]
-    },
-    {
-      "title": "قطع فى الغضروف الداخلى يبعد بركات حجاج عن منتخب السويس بتروجت - اليوم السابع",
-      "link": "https://news.google.com/rss/articles/CBMizgNBVV95cUxPanV1RWFEVTRVMHFxRnJucUJaUXk4RWxLcFlnczdSdlJTc0JuRTJsVUN4TzR1YjUybExqRGk4d3otVVhFdGppZUtuTngwZTRuM1FNcE1xdm1URkVIZ2M5TUFxcDZEUWZvRDVockdabEVPd3ZTODBTbXZmLXVYVHFSNXlPbEZtUHgwUVpGclZmdldQeTY2Y1IwZ25FZjQ5YkFyOV9JVlRJcVVhbVVQdXBCRXcwVDJ6bFlnOVZnbWNubVFZQlNlRUpZYUhtLThocGp2WFJGU3FhWGRvcmZ5UmxKM2F1TjFZTFN2MWxMdEpTLXZFMGMxcWk0QkQxUW8ta1VZcGRzWVoxU2N2QktmNEZXTmZzNTZHc1B2SnJzemw5Mmh1ZjN5N2hYdHV3Zm9WRVFoU180eFZGV3dUZ0ZlUDcza2taRmItNlJPZXVNbmcyckJLZkJvVHk0QVMtb09MQUx0R1NQSzY0MDlGVzkxcVV0Qnh4WnVlUktSZDZWTnR2UTFvV0dtbHpoRjlSOElSLUpJLVVTTkZkRk5Rby1FX1Vvc3Rvck1walBJRjdMNW01MF8zT0FqVm0xM3RVSW13ZWNUZS1tU2Zsc0E0NzlpcUHSAcgDQVVfeXFMTV95dzJWQ2hDamFJWmd3bVozTFEwbGJOVGNWSDBOSXg4LVpyLVJfLVN6UXFDMXlNQURMcDFBLUJ3ZUliaWY4MVNqdXd6TVVXOGx0R2pMa2VRZXUtbVJHY3pmYkFxU2xhWVVYcmtuZlNYY3h1NV9ZYXcwOUJmLVBwNmd2TEFFNWhkTzI4UlVJNXVYVF9wNExqaHJBak5JMEVoLXgtN2JFY240NW8xbGdzQ0p0V2FZanp4V0pXMjFKTk1XVktSUDVIeHlXbkVFNWhhUlJUbUczTmdwTzUxQThsX05Kck9SbXJheFhNcVMyNnNLcW9Idkd3SXFicURLU2p6aFdTZkk3STNGc2dqUU52dEdMREVMWW9sN0lYbVBDOFB5bnNfMzRpVEE5VzV5N3VjamhZTUZWRTZ2eUdMcnhub2RJdFlYQzBBTXd2NzFCNFJqd2pSck4wbnBGUU92X3JoS09zZDNZUFRPcDlmVjRiQkYzRUpYY1pGMzhuTWIwVlBFNS1ta3U5Vlh6ZWE5b2x4NGZpb3JvSUh2R0JyNGJVY3phNWlVYVJuekRuZHowbDR1UndibGEyMWlOMndrUTBsYnJvSmhnalhw?oc=5",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMizgNBVV95cUxPanV1RWFEVTRVMHFxRnJucUJaUXk4RWxLcFlnczdSdlJTc0JuRTJsVUN4TzR1YjUybExqRGk4d3otVVhFdGppZUtuTngwZTRuM1FNcE1xdm1URkVIZ2M5TUFxcDZEUWZvRDVockdabEVPd3ZTODBTbXZmLXVYVHFSNXlPbEZtUHgwUVpGclZmdldQeTY2Y1IwZ25FZjQ5YkFyOV9JVlRJcVVhbVVQdXBCRXcwVDJ6bFlnOVZnbWNubVFZQlNlRUpZYUhtLThocGp2WFJGU3FhWGRvcmZ5UmxKM2F1TjFZTFN2MWxMdEpTLXZFMGMxcWk0QkQxUW8ta1VZcGRzWVoxU2N2QktmNEZXTmZzNTZHc1B2SnJzemw5Mmh1ZjN5N2hYdHV3Zm9WRVFoU180eFZGV3dUZ0ZlUDcza2taRmItNlJPZXVNbmcyckJLZkJvVHk0QVMtb09MQUx0R1NQSzY0MDlGVzkxcVV0Qnh4WnVlUktSZDZWTnR2UTFvV0dtbHpoRjlSOElSLUpJLVVTTkZkRk5Rby1FX1Vvc3Rvck1walBJRjdMNW01MF8zT0FqVm0xM3RVSW13ZWNUZS1tU2Zsc0E0NzlpcUHSAcgDQVVfeXFMTV95dzJWQ2hDamFJWmd3bVozTFEwbGJOVGNWSDBOSXg4LVpyLVJfLVN6UXFDMXlNQURMcDFBLUJ3ZUliaWY4MVNqdXd6TVVXOGx0R2pMa2VRZXUtbVJHY3pmYkFxU2xhWVVYcmtuZlNYY3h1NV9ZYXcwOUJmLVBwNmd2TEFFNWhkTzI4UlVJNXVYVF9wNExqaHJBak5JMEVoLXgtN2JFY240NW8xbGdzQ0p0V2FZanp4V0pXMjFKTk1XVktSUDVIeHlXbkVFNWhhUlJUbUczTmdwTzUxQThsX05Kck9SbXJheFhNcVMyNnNLcW9Idkd3SXFicURLU2p6aFdTZkk3STNGc2dqUU52dEdMREVMWW9sN0lYbVBDOFB5bnNfMzRpVEE5VzV5N3VjamhZTUZWRTZ2eUdMcnhub2RJdFlYQzBBTXd2NzFCNFJqd2pSck4wbnBGUU92X3JoS09zZDNZUFRPcDlmVjRiQkYzRUpYY1pGMzhuTWIwVlBFNS1ta3U5Vlh6ZWE5b2x4NGZpb3JvSUh2R0JyNGJVY3phNWlVYVJuekRuZHowbDR1UndibGEyMWlOMndrUTBsYnJvSmhnalhw?oc=5\" target=\"_blank\">قطع فى الغضروف الداخلى يبعد بركات حجاج عن منتخب السويس بتروجت</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">اليوم السابع</font>",
-      "date": "Sun, 06 Dec 2026 19:24:00 GMT",
       "source": "Google News رياضة",
       "sourceScore": 6,
       "sourceType": "aggregator",
@@ -575,10 +787,10 @@
       ]
     },
     {
-      "title": "بمشاركة أكثر من 40 دولة.. مصر تستعد لاستضافة بطولة العالم للشطرنج - اليوم السابع",
-      "link": "https://news.google.com/rss/articles/CBMiyANBVV95cUxNVThPZkg2b0V6dVBrZDJRRlZadWtQWVB1VTJVbE5VNnlUOUVOYWZoSzRpeWl0RWJzbjc0dmMxMGRMTWFNWWxDd1psZ2V1S2lPQmFpWjR1bVo0YlpGOUZJOF83dHYtQlQzZEcycUs2NUlhMndWLVhVRE1Mb21uZm93aG1ZNnBJZVZzUjJuSHJnZnBqejhkYUlYcFBFejFtNkNEY1dYVUJtN0JzN2JNaWhpTmNyU0NDeUtDVEZ2a1FTTmlNbWV5M0ttaU1BcjVkZXgwSU4xRkU0bFdKVndyajlGU0s3LU12ekV4ZGV5cHVlaWVrYmhaTzBwcWVfVGtUSWZYSklZUF8xNnF3a09XMkhhZUkwR0d6bzZpSzZfQUpMRnREUXA2UkxPUHNuRnFpaHFxcE0wMlR4dGxtSTBXQWE1X2oyM2Y0NUFGWk9uTjZjTDFoTDQtUFNSQW5QVDEtVlRpN1FwbXFfeUJCZE9zX0NVMWhiT055Vktkc0JRY1IxR1FnQWdSVEVTeUlNU3hXQ2Q5cTctUGJOX1lNeFM0eFRtOGpEOXQzVnFudkRZSUwyalNoTWc2MnNFZzRlaDAyY0QySDd0Nlc1WmjSAcMDQVVfeXFMUHN4YUhIYVlqTFoyeFNteWV0YlNpdndBWjhCTW02SHRsaUJzSDYtWWNFN0EzdVF6SUFkQzBWdHhJdDJoanJxTHN5LUdYVVBoRGRJR1luQzNqQnF3aTNrdUhkSnZCNEw1bTBhOTRlbTFjQWlpSFZRZDN4S2QyWTQyUzJDSlY3V0Z5amtXRFFQRGNGYTV6cnVlRE9YdGZlSlN0NUZaUkVGX3JPeGhDZEd5cHRFejVyckNCZjhUTU1TdkJTa2w2RnlQVldQTzVYdXAwbUNwcnpxeGJiRkRSa1l0SFRkUlMzb2N1T2NlZ0kwRlZpbVFsbXhkem8xaEFXRHU0bFl2Q0ZZY0ZLZTE4ZmFOMHVuSDBtU0MxZ3BaQ1lBM05DWENvVnBROF93ZUlZNWpKYnRqejRRcEZnMWpkZ3hMUXZuSEFJUHkyNktvR0c4NllzSVlPX1dGaXZmenZfM21Gd3VqRTBJSzFaYmhTSUZwMWdacEhNUEZhQ2dHVTJJZWMzTy1UV1F5LUVIVXkzdDZncUFIS2NXZ0lqOXZVbGhNbTkzX1dVd19IdUxETDFpSGZSSmlqWDRtWmtmcmdQUmJIc1l2TQ?oc=5",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiyANBVV95cUxNVThPZkg2b0V6dVBrZDJRRlZadWtQWVB1VTJVbE5VNnlUOUVOYWZoSzRpeWl0RWJzbjc0dmMxMGRMTWFNWWxDd1psZ2V1S2lPQmFpWjR1bVo0YlpGOUZJOF83dHYtQlQzZEcycUs2NUlhMndWLVhVRE1Mb21uZm93aG1ZNnBJZVZzUjJuSHJnZnBqejhkYUlYcFBFejFtNkNEY1dYVUJtN0JzN2JNaWhpTmNyU0NDeUtDVEZ2a1FTTmlNbWV5M0ttaU1BcjVkZXgwSU4xRkU0bFdKVndyajlGU0s3LU12ekV4ZGV5cHVlaWVrYmhaTzBwcWVfVGtUSWZYSklZUF8xNnF3a09XMkhhZUkwR0d6bzZpSzZfQUpMRnREUXA2UkxPUHNuRnFpaHFxcE0wMlR4dGxtSTBXQWE1X2oyM2Y0NUFGWk9uTjZjTDFoTDQtUFNSQW5QVDEtVlRpN1FwbXFfeUJCZE9zX0NVMWhiT055Vktkc0JRY1IxR1FnQWdSVEVTeUlNU3hXQ2Q5cTctUGJOX1lNeFM0eFRtOGpEOXQzVnFudkRZSUwyalNoTWc2MnNFZzRlaDAyY0QySDd0Nlc1WmjSAcMDQVVfeXFMUHN4YUhIYVlqTFoyeFNteWV0YlNpdndBWjhCTW02SHRsaUJzSDYtWWNFN0EzdVF6SUFkQzBWdHhJdDJoanJxTHN5LUdYVVBoRGRJR1luQzNqQnF3aTNrdUhkSnZCNEw1bTBhOTRlbTFjQWlpSFZRZDN4S2QyWTQyUzJDSlY3V0Z5amtXRFFQRGNGYTV6cnVlRE9YdGZlSlN0NUZaUkVGX3JPeGhDZEd5cHRFejVyckNCZjhUTU1TdkJTa2w2RnlQVldQTzVYdXAwbUNwcnpxeGJiRkRSa1l0SFRkUlMzb2N1T2NlZ0kwRlZpbVFsbXhkem8xaEFXRHU0bFl2Q0ZZY0ZLZTE4ZmFOMHVuSDBtU0MxZ3BaQ1lBM05DWENvVnBROF93ZUlZNWpKYnRqejRRcEZnMWpkZ3hMUXZuSEFJUHkyNktvR0c4NllzSVlPX1dGaXZmenZfM21Gd3VqRTBJSzFaYmhTSUZwMWdacEhNUEZhQ2dHVTJJZWMzTy1UV1F5LUVIVXkzdDZncUFIS2NXZ0lqOXZVbGhNbTkzX1dVd19IdUxETDFpSGZSSmlqWDRtWmtmcmdQUmJIc1l2TQ?oc=5\" target=\"_blank\">بمشاركة أكثر من 40 دولة.. مصر تستعد لاستضافة بطولة العالم للشطرنج</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">اليوم السابع</font>",
-      "date": "Sun, 06 Dec 2026 12:42:00 GMT",
+      "title": "وزير الرياضة ورئيس اتحاد الجولف يعلنان تفاصيل بطولة مصر المفتوحة للمحترفين - صدى البلد",
+      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5peWtUZTRBQUZOUEJxSVUzSkZJUi1IUS1DMWNHdHZMUFZxT2QzTExEaGNjaXdfNXhkUDAxM3RnZnBxbUN0cHBJ?oc=5",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiR0FVX3lxTE5peWtUZTRBQUZOUEJxSVUzSkZJUi1IUS1DMWNHdHZMUFZxT2QzTExEaGNjaXdfNXhkUDAxM3RnZnBxbUN0cHBJ?oc=5\" target=\"_blank\">وزير الرياضة ورئيس اتحاد الجولف يعلنان تفاصيل بطولة مصر المفتوحة للمحترفين</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">صدى البلد</font>",
+      "date": "Sun, 06 Dec 2026 14:25:00 GMT",
       "source": "Google News رياضة",
       "sourceScore": 6,
       "sourceType": "aggregator",
@@ -590,10 +802,10 @@
       ]
     },
     {
-      "title": "اتحاد الكرة: 1932حكما أداروا 322 مباراة بالدورى خلال عام.. و442 لكأس مصر - اليوم السابع",
-      "link": "https://news.google.com/rss/articles/CBMiuwNBVV95cUxQQjYxUjRnWHNqVzd2Z3ZKdU00ZDNlVWJGLTRLVlVBS3ZUMFdyZ2t5WlJWemxQWlZzUXFoeFNrel9vY1pKWmhqNGk5cDZfLWtRZTRWTU00dEg2Q0ZtdzZMbFpaQ1h5aUZpNXhLRXJyeF9xOTdCeDh3eUtVbVM4RDJkV0lhWnFMZThHSEpZTEpUblZDQXdCQ0k5OG9RTWNUSEhCbWpxakJId0xNMk1Bd0RZNmt3S18xTnFFUURDaTI4M2Mtb2lZQ3B2RVF6NjNPUF80bUg2cDBhSWZKTll0N2pfOEZoZTE3eV9wbHIyQ3gyS1dmYVliODF0VzB3Qk1rSjQzN09OS0hKSWNBeDJJZjE4c3pGcllYRnZYTWdTaHFZbmdiMTZWMUFpMkt1RHR4ckxfNzZuZE9zYmtkQUFUZnJtZFRWc2JDaGJVWGlXNjV5N0dEZmp3RExhZ2toYzVmTzN1WTNsa3ZFSjFsTnFXUjFhc3k3VGlyQVpKbW90OVl4SDBkNy0zWHhKUTBlWXZWQlRyc3ppajRySzR1RjNNRFJwM2hsV2tGVi1OZFcxUi11WHVpM0pLNEhRR2RUVdIBtgNBVV95cUxQV1dULVN5LW53U2pBTHdINVRfZkNXWUItRzFSblhhQ0dXa3F1Skg3NFBCQjdHVDlsVTRHYUJ6QVoyNG1zYmV4bzZIQ3h4bVZ0S2lSV3NndnVCTEJ0TFFNaTFxcklGaUZFdkhOa3FqN2d1RXVZa2JCeG5PYXd4Tmdqam81bHh4bmY0Y3BsdGdaN0UwaElrRVpYSDJOV3FFLV91YmJjVDFDTmFLY0VxLW1lWTM0M0dyTklQWTJUTXA2LXVMRUtmWEdyT19qLV85SFd3aTFJODdSRFZxTW1OLWFoZjRWbURPbWdzclZhamE1YjVqcVBvMmwzUWlPYUJEa1c0Y2hHanNYSW9yS1gyMU5TZmpmUlJUOE5tVFpMUmJISUwwLThpQTJhOWdmNzBtYUpyMUFDU3RqcGs0ZlRoZzNUZ2ZrQnB2TFVZNEtiUXkxN2VUbURYcWE0WHFFZTZlYmo5OG5MRmYwWkIzNFZLd0JkamNpSXplZ2hkTHhKNVVoVWxSRVlZTU9xdXVUSkpJNkZlanRYY1pDbkNIWDZ3RjNjNWNfTGJPdno0VlF0aHVsaUJYNE1WTnc?oc=5",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiuwNBVV95cUxQQjYxUjRnWHNqVzd2Z3ZKdU00ZDNlVWJGLTRLVlVBS3ZUMFdyZ2t5WlJWemxQWlZzUXFoeFNrel9vY1pKWmhqNGk5cDZfLWtRZTRWTU00dEg2Q0ZtdzZMbFpaQ1h5aUZpNXhLRXJyeF9xOTdCeDh3eUtVbVM4RDJkV0lhWnFMZThHSEpZTEpUblZDQXdCQ0k5OG9RTWNUSEhCbWpxakJId0xNMk1Bd0RZNmt3S18xTnFFUURDaTI4M2Mtb2lZQ3B2RVF6NjNPUF80bUg2cDBhSWZKTll0N2pfOEZoZTE3eV9wbHIyQ3gyS1dmYVliODF0VzB3Qk1rSjQzN09OS0hKSWNBeDJJZjE4c3pGcllYRnZYTWdTaHFZbmdiMTZWMUFpMkt1RHR4ckxfNzZuZE9zYmtkQUFUZnJtZFRWc2JDaGJVWGlXNjV5N0dEZmp3RExhZ2toYzVmTzN1WTNsa3ZFSjFsTnFXUjFhc3k3VGlyQVpKbW90OVl4SDBkNy0zWHhKUTBlWXZWQlRyc3ppajRySzR1RjNNRFJwM2hsV2tGVi1OZFcxUi11WHVpM0pLNEhRR2RUVdIBtgNBVV95cUxQV1dULVN5LW53U2pBTHdINVRfZkNXWUItRzFSblhhQ0dXa3F1Skg3NFBCQjdHVDlsVTRHYUJ6QVoyNG1zYmV4bzZIQ3h4bVZ0S2lSV3NndnVCTEJ0TFFNaTFxcklGaUZFdkhOa3FqN2d1RXVZa2JCeG5PYXd4Tmdqam81bHh4bmY0Y3BsdGdaN0UwaElrRVpYSDJOV3FFLV91YmJjVDFDTmFLY0VxLW1lWTM0M0dyTklQWTJUTXA2LXVMRUtmWEdyT19qLV85SFd3aTFJODdSRFZxTW1OLWFoZjRWbURPbWdzclZhamE1YjVqcVBvMmwzUWlPYUJEa1c0Y2hHanNYSW9yS1gyMU5TZmpmUlJUOE5tVFpMUmJISUwwLThpQTJhOWdmNzBtYUpyMUFDU3RqcGs0ZlRoZzNUZ2ZrQnB2TFVZNEtiUXkxN2VUbURYcWE0WHFFZTZlYmo5OG5MRmYwWkIzNFZLd0JkamNpSXplZ2hkTHhKNVVoVWxSRVlZTU9xdXVUSkpJNkZlanRYY1pDbkNIWDZ3RjNjNWNfTGJPdno0VlF0aHVsaUJYNE1WTnc?oc=5\" target=\"_blank\">اتحاد الكرة: 1932حكما أداروا 322 مباراة بالدورى خلال عام.. و442 لكأس مصر</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">اليوم السابع</font>",
-      "date": "Sun, 06 Dec 2026 12:30:00 GMT",
+      "title": "بمشاركة أكثر من 40 دولة.. مصر تستعد لاستضافة بطولة العالم للشطرنج - اليوم السابع",
+      "link": "https://news.google.com/rss/articles/CBMiyANBVV95cUxNVThPZkg2b0V6dVBrZDJRRlZadWtQWVB1VTJVbE5VNnlUOUVOYWZoSzRpeWl0RWJzbjc0dmMxMGRMTWFNWWxDd1psZ2V1S2lPQmFpWjR1bVo0YlpGOUZJOF83dHYtQlQzZEcycUs2NUlhMndWLVhVRE1Mb21uZm93aG1ZNnBJZVZzUjJuSHJnZnBqejhkYUlYcFBFejFtNkNEY1dYVUJtN0JzN2JNaWhpTmNyU0NDeUtDVEZ2a1FTTmlNbWV5M0ttaU1BcjVkZXgwSU4xRkU0bFdKVndyajlGU0s3LU12ekV4ZGV5cHVlaWVrYmhaTzBwcWVfVGtUSWZYSklZUF8xNnF3a09XMkhhZUkwR0d6bzZpSzZfQUpMRnREUXA2UkxPUHNuRnFpaHFxcE0wMlR4dGxtSTBXQWE1X2oyM2Y0NUFGWk9uTjZjTDFoTDQtUFNSQW5QVDEtVlRpN1FwbXFfeUJCZE9zX0NVMWhiT055Vktkc0JRY1IxR1FnQWdSVEVTeUlNU3hXQ2Q5cTctUGJOX1lNeFM0eFRtOGpEOXQzVnFudkRZSUwyalNoTWc2MnNFZzRlaDAyY0QySDd0Nlc1WmjSAcMDQVVfeXFMUHN4YUhIYVlqTFoyeFNteWV0YlNpdndBWjhCTW02SHRsaUJzSDYtWWNFN0EzdVF6SUFkQzBWdHhJdDJoanJxTHN5LUdYVVBoRGRJR1luQzNqQnF3aTNrdUhkSnZCNEw1bTBhOTRlbTFjQWlpSFZRZDN4S2QyWTQyUzJDSlY3V0Z5amtXRFFQRGNGYTV6cnVlRE9YdGZlSlN0NUZaUkVGX3JPeGhDZEd5cHRFejVyckNCZjhUTU1TdkJTa2w2RnlQVldQTzVYdXAwbUNwcnpxeGJiRkRSa1l0SFRkUlMzb2N1T2NlZ0kwRlZpbVFsbXhkem8xaEFXRHU0bFl2Q0ZZY0ZLZTE4ZmFOMHVuSDBtU0MxZ3BaQ1lBM05DWENvVnBROF93ZUlZNWpKYnRqejRRcEZnMWpkZ3hMUXZuSEFJUHkyNktvR0c4NllzSVlPX1dGaXZmenZfM21Gd3VqRTBJSzFaYmhTSUZwMWdacEhNUEZhQ2dHVTJJZWMzTy1UV1F5LUVIVXkzdDZncUFIS2NXZ0lqOXZVbGhNbTkzX1dVd19IdUxETDFpSGZSSmlqWDRtWmtmcmdQUmJIc1l2TQ?oc=5",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiyANBVV95cUxNVThPZkg2b0V6dVBrZDJRRlZadWtQWVB1VTJVbE5VNnlUOUVOYWZoSzRpeWl0RWJzbjc0dmMxMGRMTWFNWWxDd1psZ2V1S2lPQmFpWjR1bVo0YlpGOUZJOF83dHYtQlQzZEcycUs2NUlhMndWLVhVRE1Mb21uZm93aG1ZNnBJZVZzUjJuSHJnZnBqejhkYUlYcFBFejFtNkNEY1dYVUJtN0JzN2JNaWhpTmNyU0NDeUtDVEZ2a1FTTmlNbWV5M0ttaU1BcjVkZXgwSU4xRkU0bFdKVndyajlGU0s3LU12ekV4ZGV5cHVlaWVrYmhaTzBwcWVfVGtUSWZYSklZUF8xNnF3a09XMkhhZUkwR0d6bzZpSzZfQUpMRnREUXA2UkxPUHNuRnFpaHFxcE0wMlR4dGxtSTBXQWE1X2oyM2Y0NUFGWk9uTjZjTDFoTDQtUFNSQW5QVDEtVlRpN1FwbXFfeUJCZE9zX0NVMWhiT055Vktkc0JRY1IxR1FnQWdSVEVTeUlNU3hXQ2Q5cTctUGJOX1lNeFM0eFRtOGpEOXQzVnFudkRZSUwyalNoTWc2MnNFZzRlaDAyY0QySDd0Nlc1WmjSAcMDQVVfeXFMUHN4YUhIYVlqTFoyeFNteWV0YlNpdndBWjhCTW02SHRsaUJzSDYtWWNFN0EzdVF6SUFkQzBWdHhJdDJoanJxTHN5LUdYVVBoRGRJR1luQzNqQnF3aTNrdUhkSnZCNEw1bTBhOTRlbTFjQWlpSFZRZDN4S2QyWTQyUzJDSlY3V0Z5amtXRFFQRGNGYTV6cnVlRE9YdGZlSlN0NUZaUkVGX3JPeGhDZEd5cHRFejVyckNCZjhUTU1TdkJTa2w2RnlQVldQTzVYdXAwbUNwcnpxeGJiRkRSa1l0SFRkUlMzb2N1T2NlZ0kwRlZpbVFsbXhkem8xaEFXRHU0bFl2Q0ZZY0ZLZTE4ZmFOMHVuSDBtU0MxZ3BaQ1lBM05DWENvVnBROF93ZUlZNWpKYnRqejRRcEZnMWpkZ3hMUXZuSEFJUHkyNktvR0c4NllzSVlPX1dGaXZmenZfM21Gd3VqRTBJSzFaYmhTSUZwMWdacEhNUEZhQ2dHVTJJZWMzTy1UV1F5LUVIVXkzdDZncUFIS2NXZ0lqOXZVbGhNbTkzX1dVd19IdUxETDFpSGZSSmlqWDRtWmtmcmdQUmJIc1l2TQ?oc=5\" target=\"_blank\">بمشاركة أكثر من 40 دولة.. مصر تستعد لاستضافة بطولة العالم للشطرنج</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">اليوم السابع</font>",
+      "date": "Sun, 06 Dec 2026 12:42:00 GMT",
       "source": "Google News رياضة",
       "sourceScore": 6,
       "sourceType": "aggregator",
@@ -620,10 +832,10 @@
       ]
     },
     {
-      "title": "بالأرقام.. 36 معسكرا و40 مباراة رسمية و27 ودية للمنتخبات المصرية خلال عام - اليوم السابع",
-      "link": "https://news.google.com/rss/articles/CBMi5gNBVV95cUxPM1JSZEdxSkl6cGItdXV6MlVYdzcweXVXOUdUNTNTZXc3VDNGN2pKUDNzeTgtV2ptdVI5UjJmdWFnMmY5RWZjYUZDbW1XTHcxQWlrNWRycFd4QVZ0U3o5SnFQT2tDcVZHQkJzdWNIRENmM0hpS205a29CMGhtNVh6dUlGSWhsS2N3TndzUlV6eGtzbXpZUklpdzNQTU1NZTJNa2c0OGJ4RHhTTTJQVHJFS0RSdWJMWVlua3BIMUlrUWp2M3lQX0JoZkt4U0FkNkktZnB5VXk5Wi1NdVVYVmllZU13cWY4TnpYbnBhM054WjRULXkwT2hQRk9yT2Y3SzFFU3o1TS1NNUlKQnJLcXFsNHMzUko1ZmF6UHNPSHdqelAyZnZ4c3hTdDFZU0lMNXllWHdTTTYyV1ozWnh2UElpM1BCREVocVNMN0dsT2tydnByR3RxZWhZeERUdllDRE9MdDc2RXVuMkVRcnpfSGI4M0dFVmdJVENoMkxjTUI4YlV0Y29pQzJpblNaN2NJTlExNkhBMGh6ZVpZdHBSN0Fmd0dGb0I5U0FHcTFyNlFtb0pZcVlWcjF5azhXOEVTdzR5bVJvRnpXWWR1QnB2UEpKbmZMS25WdmwtY2ZPbVVTNV9WbnhFSkHSAeADQVVfeXFMTU00dzdyZmpfQzltTHZFZlRKTVNLVlNiQnpBUFRHRktSeVFaeTMzanUwdVVoQjIxR2hfTHFmYWx1WnlCS19aTmZGMVdOVmZxcFp2SmxOMUIzdWFYaEpkSjhCM1piQnlxWWF4WTg0RkJFT0c5UWplLVpCVEpJdXRRR01ITzhvc0RFNHVFRnNoUGdiNkI2MWtTYlB6eFZwa0ZWeFFzSDFvX1BOUmdYeU5STWctRU1hUWhEVW81NWhVMllZU19nd1RKVVpGOWx4SlNtNUs1eGxVWkZTb2VtYzZhb2JKMThoNmRvcVE2R05KZmdvQnhLTEE0UDNvaWMySkdST2NWcHNuOHpRbmZpeGtSLVphUmhUREFvbEZ3YWhtSG9ScTcxeFJ0LUU3NTJoVGNzWHh3ZU4ybVg3RGNPMjlyRzNHN01XdWtvWVFBWkExcEpqRFZGVzMtZWp6d2QwekJ1T29KWjB3bk9JeWtLTEhkdjBkN21KbzFQOFdhb256Z2ZPeUtBWVcyVUNoWFRZRmgwaXZqcEt1aUlYdTA1NUJMV0ZUUnR5ajRnSmtqY253VEx3aVVUMVJQQU1aOThGSEtxb0tjMTBQdlRlMmZsN2NNblBhbXdIMzM2LVNiNWtnemsz?oc=5",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMi5gNBVV95cUxPM1JSZEdxSkl6cGItdXV6MlVYdzcweXVXOUdUNTNTZXc3VDNGN2pKUDNzeTgtV2ptdVI5UjJmdWFnMmY5RWZjYUZDbW1XTHcxQWlrNWRycFd4QVZ0U3o5SnFQT2tDcVZHQkJzdWNIRENmM0hpS205a29CMGhtNVh6dUlGSWhsS2N3TndzUlV6eGtzbXpZUklpdzNQTU1NZTJNa2c0OGJ4RHhTTTJQVHJFS0RSdWJMWVlua3BIMUlrUWp2M3lQX0JoZkt4U0FkNkktZnB5VXk5Wi1NdVVYVmllZU13cWY4TnpYbnBhM054WjRULXkwT2hQRk9yT2Y3SzFFU3o1TS1NNUlKQnJLcXFsNHMzUko1ZmF6UHNPSHdqelAyZnZ4c3hTdDFZU0lMNXllWHdTTTYyV1ozWnh2UElpM1BCREVocVNMN0dsT2tydnByR3RxZWhZeERUdllDRE9MdDc2RXVuMkVRcnpfSGI4M0dFVmdJVENoMkxjTUI4YlV0Y29pQzJpblNaN2NJTlExNkhBMGh6ZVpZdHBSN0Fmd0dGb0I5U0FHcTFyNlFtb0pZcVlWcjF5azhXOEVTdzR5bVJvRnpXWWR1QnB2UEpKbmZMS25WdmwtY2ZPbVVTNV9WbnhFSkHSAeADQVVfeXFMTU00dzdyZmpfQzltTHZFZlRKTVNLVlNiQnpBUFRHRktSeVFaeTMzanUwdVVoQjIxR2hfTHFmYWx1WnlCS19aTmZGMVdOVmZxcFp2SmxOMUIzdWFYaEpkSjhCM1piQnlxWWF4WTg0RkJFT0c5UWplLVpCVEpJdXRRR01ITzhvc0RFNHVFRnNoUGdiNkI2MWtTYlB6eFZwa0ZWeFFzSDFvX1BOUmdYeU5STWctRU1hUWhEVW81NWhVMllZU19nd1RKVVpGOWx4SlNtNUs1eGxVWkZTb2VtYzZhb2JKMThoNmRvcVE2R05KZmdvQnhLTEE0UDNvaWMySkdST2NWcHNuOHpRbmZpeGtSLVphUmhUREFvbEZ3YWhtSG9ScTcxeFJ0LUU3NTJoVGNzWHh3ZU4ybVg3RGNPMjlyRzNHN01XdWtvWVFBWkExcEpqRFZGVzMtZWp6d2QwekJ1T29KWjB3bk9JeWtLTEhkdjBkN21KbzFQOFdhb256Z2ZPeUtBWVcyVUNoWFRZRmgwaXZqcEt1aUlYdTA1NUJMV0ZUUnR5ajRnSmtqY253VEx3aVVUMVJQQU1aOThGSEtxb0tjMTBQdlRlMmZsN2NNblBhbXdIMzM2LVNiNWtnemsz?oc=5\" target=\"_blank\">بالأرقام.. 36 معسكرا و40 مباراة رسمية و27 ودية للمنتخبات المصرية خلال عام</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">اليوم السابع</font>",
-      "date": "Sun, 06 Dec 2026 10:30:00 GMT",
+      "title": "مصر تحتفي بحصد 58 ميدالية في «ألعاب البحر المتوسط» - الشرق الأوسط",
+      "link": "https://news.google.com/rss/articles/CBMiigRBVV95cUxQbFRoZFZ1TWtuQnhGQWZFeUJiOGVWOFJ3NkhYYU1tenk4RTJod1RtTWhRNHcwYWhXN1VnQjRSQ01PdXFNdUc0RFVWMG51Qkx6aEctY2p1QVJfeDBKa1Zfanh5NWhTZ0xZVWZ6UVMyZDFsdGFEcFhyZ1FHbDdtTzRLUEUyWFpXOTlpR0JYNFV2Z2IxNzdmcXVyakxYNHJ5QXp6QjlSLTU0WWxiOGZJeE0tWXlrbHBQeHE2UXk4MXI4ekZPdGdHbjZscXZydE9ob204ckNyYjFoQklnZGNvdVZzbmdVUW9HblRPR3VoQUVkcE53OUVkbHMyTjlyNUdKTXdrX1dTUk93TGxuQzFoQTlMbFlvZGh5LTZHYTdNN1J6YWZXekY2QnVhSklMSTA4QkR4c3VjWUJYc3BpcWRURWE0cnF3eW43X3VtZ1NKbjgxZ05WaTA2WUkyZFdMbmtUWUpnemU5cTBNSExZWUliT2JoRnVlXzJPbS1mVm40WnFwNWowSjZabE5NeGtfX2ZlZDQwNE5MQXptWWptT2Q3Q3g2R0hEVXhrb0JDcUdRcGsxaFZfSzVEWXc5YnBFZXFyVUhUWWtqYWFyX0N6MkJXb2xuV1dhSDZJc2ROMV9qRGd2TzFUYUlLZ2pjM3BuQmhVMkVYN3ZHVldTbF80eFRWVUdTYlF3dmdmRHpnQ1E?oc=5",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiigRBVV95cUxQbFRoZFZ1TWtuQnhGQWZFeUJiOGVWOFJ3NkhYYU1tenk4RTJod1RtTWhRNHcwYWhXN1VnQjRSQ01PdXFNdUc0RFVWMG51Qkx6aEctY2p1QVJfeDBKa1Zfanh5NWhTZ0xZVWZ6UVMyZDFsdGFEcFhyZ1FHbDdtTzRLUEUyWFpXOTlpR0JYNFV2Z2IxNzdmcXVyakxYNHJ5QXp6QjlSLTU0WWxiOGZJeE0tWXlrbHBQeHE2UXk4MXI4ekZPdGdHbjZscXZydE9ob204ckNyYjFoQklnZGNvdVZzbmdVUW9HblRPR3VoQUVkcE53OUVkbHMyTjlyNUdKTXdrX1dTUk93TGxuQzFoQTlMbFlvZGh5LTZHYTdNN1J6YWZXekY2QnVhSklMSTA4QkR4c3VjWUJYc3BpcWRURWE0cnF3eW43X3VtZ1NKbjgxZ05WaTA2WUkyZFdMbmtUWUpnemU5cTBNSExZWUliT2JoRnVlXzJPbS1mVm40WnFwNWowSjZabE5NeGtfX2ZlZDQwNE5MQXptWWptT2Q3Q3g2R0hEVXhrb0JDcUdRcGsxaFZfSzVEWXc5YnBFZXFyVUhUWWtqYWFyX0N6MkJXb2xuV1dhSDZJc2ROMV9qRGd2TzFUYUlLZ2pjM3BuQmhVMkVYN3ZHVldTbF80eFRWVUdTYlF3dmdmRHpnQ1E?oc=5\" target=\"_blank\">مصر تحتفي بحصد 58 ميدالية في «ألعاب البحر المتوسط»</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">الشرق الأوسط</font>",
+      "date": "Sun, 06 Dec 2026 11:18:40 GMT",
       "source": "Google News رياضة",
       "sourceScore": 6,
       "sourceType": "aggregator",
@@ -680,123 +892,243 @@
       ]
     },
     {
-      "title": "Hits, misses and hidden gems - the games that made 2026",
-      "link": "https://www.bbc.co.uk/news/articles/cwm25d75l8gro?at_medium=RSS&at_campaign=rss",
-      "description": "These are the games that caught our attention, and what they told us about the wider video game industry.",
-      "date": "Sun, 06 Dec 2026 10:17:43 GMT",
-      "source": "BBC Technology",
-      "sourceScore": 10,
-      "sourceType": "official-rss",
-      "cat": "تكنولوجيا",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a84f/live/d9165b10-ee63-11f1-aca5-a54ec43fd11f.jpg",
+      "title": "مواعيد مباريات الجولة الرابعة بكأس عاصمة مصر.. عودة الأهلي والزمالك تشعل المنافسة - اليوم السابع",
+      "link": "https://news.google.com/rss/articles/CBMipgRBVV95cUxOSmFraXdJWnRGdXZuUVBvMExQbXRxT0pjenRZdi0yYVI2QVBSZWJhS3dROEJua2NWeDBtQjVrenlUTlE4YmpWZmZmZUtobWJqLWRPalJYZ1R1MVQ0em55Mjk3d2M0Wk5SWWtNakdzdzhuRkN5Y1lNelctemtXX0NCZGFGX0NqcXZZOFRTdFpEQTBBLXFPZ1lYazV5ZDVWaDdidFZ2Q2RfRWFjTGI1LWQ1OFFhbkFqdXhJU1p2MmhQMzgwQmxwaEhXVngtY0NqTHRzc1RfcHpqM0lBODd2SVNkTHFacXBPaGtDN0pQaXJkckVNc0FoWjFTN3huWkR1WFhfVGRMZFlZQ0tIUG5JMllOV3VfVTBFMHl3RjBlU3FjeTNEMlRJRjFSU05aQmxsalMxU2J5a2c4WXo1Vlo5NjR2TWpPZlVFTkVOa1UxU09obTRPUzI2LUVSTjJmd09xYzNldDFUejZRUlZvdmxGVkxmNmF0SFpmcW1Ucnp6dDVtbkRMVjZaR3VmdGFseGRNenVBMU5idDNIZTVtX3BUTTA0NVZxR2Fkc01mcThqYXZYLV84Zm85NUVuR2JmcHVCd1dnSEpDcGpuUVVLZDdNWW5MZ1BLcVpZQk9wYVFtdmw0cnhVN1ZGOTFkVURUUjdJRE1fQURfOFBhd05ubUhVZVpEd1IyTnQ5dzkzZUt1dU9BbnN0SG5GNTk4MFpHSjJ0aXptWGJjaW9n0gGgBEFVX3lxTFBxSFU2Q21KNXNRVWJlTWlZNzJWVE5Xd3RGZVF3Ym5OenZmVWItR1BsMi1tWW9HcGM1YmNjdFhRT1U3dHN5bmJFWEJIS1llclp4bU9FTUxNVW1UTEF3REJCTS02TGxaMGwxelU2UngwRkhLamdEc3NFRmZ0TGZOSS1KMnNleVQwd2JRRXkyRTJYUnRIMmxTcEhmX1VyclJSRkhiZTB0Mmk3ME5YRXJrczhKSHF1dUNqaWU5YXdZV2tQZnpvYXdsM2F4cmMzS2lTUWY4bDl3WDdJM2YySjRhZjY3YWtKUGR4MlhORV9VTHBObHloU0NhTU5sOEdES1U3UE50eTYxVHRmZm9uRkVKTzhfM3Iwam9CZHBhYk1CWU1qT3VjdGFUQ2ZiUkVJQnRSWTdMVUxramZBZXU4d3FwY25iQmZlUG1nWFJlVmhzQ1FzdVJpdXI0dTk3cmVRdE13RVJDTEd6dk01ZWxLMFFRcF95UHBHSW1PMHNiakRST3ljY2dyaUZiTUZ5aWpfRUlJWWhXZW9rN0ptb3JCbjhzWjUtVE1TYjNuRFF4ZENBc3lpdzhFbkExbGx4b3JTUHQ4Zm9fNFV4YW96UTBjMU1zWE5qa2ZmeEN1elAyMFNXOVl2QTlUMWZROGxCUS1hc2xKWFBGbTF1dXBkRzNnSTdnMVJkYklfUy10c1A1TVg2TnBfS1ZremJfbmo4am1STE94Zlc?oc=5",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMipgRBVV95cUxOSmFraXdJWnRGdXZuUVBvMExQbXRxT0pjenRZdi0yYVI2QVBSZWJhS3dROEJua2NWeDBtQjVrenlUTlE4YmpWZmZmZUtobWJqLWRPalJYZ1R1MVQ0em55Mjk3d2M0Wk5SWWtNakdzdzhuRkN5Y1lNelctemtXX0NCZGFGX0NqcXZZOFRTdFpEQTBBLXFPZ1lYazV5ZDVWaDdidFZ2Q2RfRWFjTGI1LWQ1OFFhbkFqdXhJU1p2MmhQMzgwQmxwaEhXVngtY0NqTHRzc1RfcHpqM0lBODd2SVNkTHFacXBPaGtDN0pQaXJkckVNc0FoWjFTN3huWkR1WFhfVGRMZFlZQ0tIUG5JMllOV3VfVTBFMHl3RjBlU3FjeTNEMlRJRjFSU05aQmxsalMxU2J5a2c4WXo1Vlo5NjR2TWpPZlVFTkVOa1UxU09obTRPUzI2LUVSTjJmd09xYzNldDFUejZRUlZvdmxGVkxmNmF0SFpmcW1Ucnp6dDVtbkRMVjZaR3VmdGFseGRNenVBMU5idDNIZTVtX3BUTTA0NVZxR2Fkc01mcThqYXZYLV84Zm85NUVuR2JmcHVCd1dnSEpDcGpuUVVLZDdNWW5MZ1BLcVpZQk9wYVFtdmw0cnhVN1ZGOTFkVURUUjdJRE1fQURfOFBhd05ubUhVZVpEd1IyTnQ5dzkzZUt1dU9BbnN0SG5GNTk4MFpHSjJ0aXptWGJjaW9n0gGgBEFVX3lxTFBxSFU2Q21KNXNRVWJlTWlZNzJWVE5Xd3RGZVF3Ym5OenZmVWItR1BsMi1tWW9HcGM1YmNjdFhRT1U3dHN5bmJFWEJIS1llclp4bU9FTUxNVW1UTEF3REJCTS02TGxaMGwxelU2UngwRkhLamdEc3NFRmZ0TGZOSS1KMnNleVQwd2JRRXkyRTJYUnRIMmxTcEhmX1VyclJSRkhiZTB0Mmk3ME5YRXJrczhKSHF1dUNqaWU5YXdZV2tQZnpvYXdsM2F4cmMzS2lTUWY4bDl3WDdJM2YySjRhZjY3YWtKUGR4MlhORV9VTHBObHloU0NhTU5sOEdES1U3UE50eTYxVHRmZm9uRkVKTzhfM3Iwam9CZHBhYk1CWU1qT3VjdGFUQ2ZiUkVJQnRSWTdMVUxramZBZXU4d3FwY25iQmZlUG1nWFJlVmhzQ1FzdVJpdXI0dTk3cmVRdE13RVJDTEd6dk01ZWxLMFFRcF95UHBHSW1PMHNiakRST3ljY2dyaUZiTUZ5aWpfRUlJWWhXZW9rN0ptb3JCbjhzWjUtVE1TYjNuRFF4ZENBc3lpdzhFbkExbGx4b3JTUHQ4Zm9fNFV4YW96UTBjMU1zWE5qa2ZmeEN1elAyMFNXOVl2QTlUMWZROGxCUS1hc2xKWFBGbTF1dXBkRzNnSTdnMVJkYklfUy10c1A1TVg2TnBfS1ZremJfbmo4am1STE94Zlc?oc=5\" target=\"_blank\">مواعيد مباريات الجولة الرابعة بكأس عاصمة مصر.. عودة الأهلي والزمالك تشعل المنافسة</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">اليوم السابع</font>",
+      "date": "Sun, 06 Dec 2026 03:30:00 GMT",
+      "source": "Google News رياضة",
+      "sourceScore": 6,
+      "sourceType": "aggregator",
+      "cat": "رياضة",
+      "image": "",
       "sourceCount": 1,
       "sources": [
-        "BBC Technology"
+        "Google News رياضة"
       ]
     },
     {
-      "title": "OpenAI and Anthropic say their discovery prompted US encryption warning",
-      "link": "https://www.bbc.co.uk/news/articles/ckreg03197ygo?at_medium=RSS&at_campaign=rss",
-      "description": "The two firms say they identified weaknesses in security systems and disclosed this to the National Security Agency.",
-      "date": "Sat, 05 Dec 2026 20:56:26 GMT",
-      "source": "BBC Technology",
-      "sourceScore": 10,
-      "sourceType": "official-rss",
+      "title": "ملابس تخدع الذكاء الاصطناعي.. \"كاب أبل\" تطوّر منسوجات تربك الخوارزميات | التلفزيون العربي - التلفزيون العربي",
+      "link": "https://news.google.com/rss/articles/CBMijwRBVV95cUxQOXZhUG11d3VGOXA1S3hHVkI1SUJKeThSbUlRWkFJbEpsN1B5b1Jwa0c3MEF4cHI5RUptOXZ6QjIxbFJSY2I5NWkzRDBMX0NFQU5wOS1WRERqcHZzZTRiWHZmOUZIV1lFYTBDNzNUb1FMMmw3TVlTNDBINEY0QVBXNWtwQ01KdjlCVHpKU1hGbEdwZVJRZUw0NXJ3OWZxVUFobGJOZnRnWTlfQldGUm1VdVlqdkRHdG1zQ05vZkstbVRaQXFveEFaV2h1SW9Ld29rSzFwYjBrZXZWTFhMTGloczlTY2JYVXh5dURJSE9PM3ZXdnAyTmVLcnRmWDd0Y0hqM2YzcVRKa01KTXA3TkRmdDRkV1h5eHJHYWtvc2xiYnFnbDFoUTh2R0VnN2lMVjN6UkthRzhtZHZEWlF2cTZpOEpZaF9ReUo3bGFEWDhFNGkwNHZOSWNlSWdGQzVJODZ1VUdhYTJSZHFMU0RvTWs4dzRrSllxb2hMNURfcUJiSmJtWUhHcE1qZXd1Sy1panhGQmRhYjNjdmJ3ZFlybUhYOEtDbzNpQndUU2NGb25Lc0hvQ0lzaVpESVF4SUxDU1owcjJyTXRvV2ZCbWk0d0l1Q2hwTXJTdVB3b0xZeDFRREljdU9wWUd4ZnVwajNJcTFDMjdRSjh3NnBidUpBMEdHMDU5NTd2djZiSWQzYVhrTdIBlARBVV95cUxQT29HT1VzNzFRZXFzRVJZQkZLZjJzNjVWc1Y2TktDSklzYUR6dWl0c3Y5WGo1empUaG4wbWxFWmpmbVBpNllBQTBIM2VZbkpnWjRTaUl5UnNGaFJ6dUlUOTVEdUNDMzNqWm50TUhxRUUzdzZBNGtWb3I2SVVhNDNEbW4tY0REeVNlQ1o5cFlWQWlLaXUyZmZPZk16ajJsZHVuTFJzYS1qY3NoZDUyNGVCZHhhZHRhTDZrSmFUY1B2dEFGOXRIVndFMmdrY0psQUdDOWhUQl9Ha3lLZ1pGMjkzR2Etb1phVDY2NHFWRWxzeU5mcVk1UndNcWNHWkdMa01iYTFUT2U1TVhEUEdQOE1JbmFRb3ZOZ0pLQ0h3SHJJaUZvazFqcXZvdUdVdUh4aDVWR1pjOGdQb3Z1Z1R1TmdLSFhfcXFwbW9ESzcyVjZQSVZFV2M2UkdORG96dFpldkF2a3VHSjVOdUhMY0p4U1c3Qy1rZ0E4OUtuVURDNTNYbXJ1R3N5NU1DS1NNbEJxVGdWTW5FS3lJdDVuZ3VLcFJwRTllTkphX01tdVJPVHZ2bXJxampxLS16N21lSGs5QkgzTzlJVjM1TnJHeGhjOWw1VWtZdWdSd1dSRW5mcU5hWE1wNE9ucjFyQ01ZM3lPSXBTWXQxaHpxOFN3bjVybnVvenJNd0MyVEJYbkpFUjM2X1ZwVDJF?oc=5",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMijwRBVV95cUxQOXZhUG11d3VGOXA1S3hHVkI1SUJKeThSbUlRWkFJbEpsN1B5b1Jwa0c3MEF4cHI5RUptOXZ6QjIxbFJSY2I5NWkzRDBMX0NFQU5wOS1WRERqcHZzZTRiWHZmOUZIV1lFYTBDNzNUb1FMMmw3TVlTNDBINEY0QVBXNWtwQ01KdjlCVHpKU1hGbEdwZVJRZUw0NXJ3OWZxVUFobGJOZnRnWTlfQldGUm1VdVlqdkRHdG1zQ05vZkstbVRaQXFveEFaV2h1SW9Ld29rSzFwYjBrZXZWTFhMTGloczlTY2JYVXh5dURJSE9PM3ZXdnAyTmVLcnRmWDd0Y0hqM2YzcVRKa01KTXA3TkRmdDRkV1h5eHJHYWtvc2xiYnFnbDFoUTh2R0VnN2lMVjN6UkthRzhtZHZEWlF2cTZpOEpZaF9ReUo3bGFEWDhFNGkwNHZOSWNlSWdGQzVJODZ1VUdhYTJSZHFMU0RvTWs4dzRrSllxb2hMNURfcUJiSmJtWUhHcE1qZXd1Sy1panhGQmRhYjNjdmJ3ZFlybUhYOEtDbzNpQndUU2NGb25Lc0hvQ0lzaVpESVF4SUxDU1owcjJyTXRvV2ZCbWk0d0l1Q2hwTXJTdVB3b0xZeDFRREljdU9wWUd4ZnVwajNJcTFDMjdRSjh3NnBidUpBMEdHMDU5NTd2djZiSWQzYVhrTdIBlARBVV95cUxQT29HT1VzNzFRZXFzRVJZQkZLZjJzNjVWc1Y2TktDSklzYUR6dWl0c3Y5WGo1empUaG4wbWxFWmpmbVBpNllBQTBIM2VZbkpnWjRTaUl5UnNGaFJ6dUlUOTVEdUNDMzNqWm50TUhxRUUzdzZBNGtWb3I2SVVhNDNEbW4tY0REeVNlQ1o5cFlWQWlLaXUyZmZPZk16ajJsZHVuTFJzYS1qY3NoZDUyNGVCZHhhZHRhTDZrSmFUY1B2dEFGOXRIVndFMmdrY0psQUdDOWhUQl9Ha3lLZ1pGMjkzR2Etb1phVDY2NHFWRWxzeU5mcVk1UndNcWNHWkdMa01iYTFUT2U1TVhEUEdQOE1JbmFRb3ZOZ0pLQ0h3SHJJaUZvazFqcXZvdUdVdUh4aDVWR1pjOGdQb3Z1Z1R1TmdLSFhfcXFwbW9ESzcyVjZQSVZFV2M2UkdORG96dFpldkF2a3VHSjVOdUhMY0p4U1c3Qy1rZ0E4OUtuVURDNTNYbXJ1R3N5NU1DS1NNbEJxVGdWTW5FS3lJdDVuZ3VLcFJwRTllTkphX01tdVJPVHZ2bXJxampxLS16N21lSGs5QkgzTzlJVjM1TnJHeGhjOWw1VWtZdWdSd1dSRW5mcU5hWE1wNE9ucjFyQ01ZM3lPSXBTWXQxaHpxOFN3bjVybnVvenJNd0MyVEJYbkpFUjM2X1ZwVDJF?oc=5\" target=\"_blank\">ملابس تخدع الذكاء الاصطناعي.. \"كاب أبل\" تطوّر منسوجات تربك الخوارزميات | التلفزيون العربي</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">التلفزيون العربي</font>",
+      "date": "Mon, 07 Dec 2026 04:09:58 GMT",
+      "source": "Google News تكنولوجيا",
+      "sourceScore": 6,
+      "sourceType": "aggregator",
       "cat": "تكنولوجيا",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/645a/live/f52494d0-f0dd-11f1-9e7a-2f3e6e7f1688.jpg",
+      "image": "",
       "sourceCount": 1,
       "sources": [
-        "BBC Technology"
+        "Google News تكنولوجيا"
       ]
     },
     {
-      "title": "Anthropic investor warns of 'human extinction' threat from AI",
-      "link": "https://www.bbc.co.uk/news/videos/cw20x41m4n82o?at_medium=RSS&at_campaign=rss",
-      "description": "Billionaire Skype co-founder and Anthropic investor Jaan Tallinn told the BBC that governments are not braced for the true impact of AI and they must take steps to regulate it.",
-      "date": "Sat, 05 Dec 2026 09:14:54 GMT",
-      "source": "BBC Technology",
-      "sourceScore": 10,
-      "sourceType": "official-rss",
+      "title": "قيود الرقائق قد تعزز تفوق أميركا على الصين في الذكاء الاصطناعي - الشرق بلومبرغ",
+      "link": "https://news.google.com/rss/articles/CBMi_gNBVV95cUxQY0VmYnRoOXVPYkUzM1JHamlfbGZ1SDZacmlSOFNDMWd1QUhYTUsxWnJIa1JQWjlxWmZMcmNfd2M2aDdpSlZ3WGJoT0JkNmhBblNtTjdHTVdXUi1tX2hkRllLY2ZkSVN6OE16a3BEUmJRbDB5MGZHbnNaV0U0Q2wzb0s5MTcyV2VicFdkNk1sa3lBd0p2LW03aVFlU2Fid3NyVmFfdDVkQTJ4azk2THZyMGVGaFhIempFMVk2RzV1ZTkzQjladTJ6Ul9qZTQwRGszNXBvRVFZRGxhaFpQZEdEa2xQeXNBX2drVmJoaFFiZkdfb2NZNWo5XzFUcDZ6dXhVa2haWDlrT0MwcWxua1hjWnFGejFZb19kbDlGdkZUTlVRYS1pajdZN0J5bnpuci1SM0twUGJlVEVUTlowSm9RT1ZNMEhrVkJzbWdkNldIX0hEbFZiQUo1aml2cDFhUHV1dzQ1RUVLVF9SSW52U21PdVZYM2RvTUYyc2VHT1pZZkFVT2t3LUs0WU9BcktDanFwN0hfdXNST1JLX1BLeTlUQTUwZ2E1MEdkdmRIektsU3kyLVZMbkNHRDVFcU1WOF9ac1ZNM0tDT1ppS0dkMHMzQmk0NF9DRVlJMXh6eEsyRHZTcFlIcF82ZGIyRW0tZ0JRWlA1UjJKYUc1SXJ1M3c?oc=5",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMi_gNBVV95cUxQY0VmYnRoOXVPYkUzM1JHamlfbGZ1SDZacmlSOFNDMWd1QUhYTUsxWnJIa1JQWjlxWmZMcmNfd2M2aDdpSlZ3WGJoT0JkNmhBblNtTjdHTVdXUi1tX2hkRllLY2ZkSVN6OE16a3BEUmJRbDB5MGZHbnNaV0U0Q2wzb0s5MTcyV2VicFdkNk1sa3lBd0p2LW03aVFlU2Fid3NyVmFfdDVkQTJ4azk2THZyMGVGaFhIempFMVk2RzV1ZTkzQjladTJ6Ul9qZTQwRGszNXBvRVFZRGxhaFpQZEdEa2xQeXNBX2drVmJoaFFiZkdfb2NZNWo5XzFUcDZ6dXhVa2haWDlrT0MwcWxua1hjWnFGejFZb19kbDlGdkZUTlVRYS1pajdZN0J5bnpuci1SM0twUGJlVEVUTlowSm9RT1ZNMEhrVkJzbWdkNldIX0hEbFZiQUo1aml2cDFhUHV1dzQ1RUVLVF9SSW52U21PdVZYM2RvTUYyc2VHT1pZZkFVT2t3LUs0WU9BcktDanFwN0hfdXNST1JLX1BLeTlUQTUwZ2E1MEdkdmRIektsU3kyLVZMbkNHRDVFcU1WOF9ac1ZNM0tDT1ppS0dkMHMzQmk0NF9DRVlJMXh6eEsyRHZTcFlIcF82ZGIyRW0tZ0JRWlA1UjJKYUc1SXJ1M3c?oc=5\" target=\"_blank\">قيود الرقائق قد تعزز تفوق أميركا على الصين في الذكاء الاصطناعي</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">الشرق بلومبرغ</font>",
+      "date": "Mon, 07 Dec 2026 03:36:16 GMT",
+      "source": "Google News تكنولوجيا",
+      "sourceScore": 6,
+      "sourceType": "aggregator",
       "cat": "تكنولوجيا",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/83f0/live/aee783f0-f089-11f1-99b6-a35a62fa4264.jpg",
+      "image": "",
       "sourceCount": 1,
       "sources": [
-        "BBC Technology"
+        "Google News تكنولوجيا"
       ]
     },
     {
-      "title": "Meet the face behind a viral AI chatbot",
-      "link": "https://www.bbc.co.uk/news/videos/cm7427nlk0yko?at_medium=RSS&at_campaign=rss",
-      "description": "An AI chatbot modelled on a real person has gone viral - with some clips of its interactions being viewed more than 70 million times.",
-      "date": "Sat, 05 Dec 2026 07:48:33 GMT",
-      "source": "BBC Technology",
-      "sourceScore": 10,
-      "sourceType": "official-rss",
+      "title": "مع زيادة الإيرادات ستة أضعاف، تستمر شركة الذكاء الاصطناعي الفيتنامية الناشئة في جذب الاستثمارات الدولية. - Vietnam.vn",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQWlNWd0xLYzFaY1FrR0ZwSHVNOVRLTXg0aTlwd3FIOElRelBHcXlpTTZkQjZObjNaMU1uZ3dIUmVXZGhQOEc5WlkwaXN5UGJLN1lsWkRtcmQxYi13X1oyTFItdTByVFFVNWFKTGE2TDd0OVFZdHVOWDZib3ZIUlRmSk9jc1FzR0lQaUpteFZQODJrMkFaX3FtYUVvOA?oc=5",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxQWlNWd0xLYzFaY1FrR0ZwSHVNOVRLTXg0aTlwd3FIOElRelBHcXlpTTZkQjZObjNaMU1uZ3dIUmVXZGhQOEc5WlkwaXN5UGJLN1lsWkRtcmQxYi13X1oyTFItdTByVFFVNWFKTGE2TDd0OVFZdHVOWDZib3ZIUlRmSk9jc1FzR0lQaUpteFZQODJrMkFaX3FtYUVvOA?oc=5\" target=\"_blank\">مع زيادة الإيرادات ستة أضعاف، تستمر شركة الذكاء الاصطناعي الفيتنامية الناشئة في جذب الاستثمارات الدولية.</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Vietnam.vn</font>",
+      "date": "Mon, 07 Dec 2026 00:34:45 GMT",
+      "source": "Google News تكنولوجيا",
+      "sourceScore": 6,
+      "sourceType": "aggregator",
       "cat": "تكنولوجيا",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/41c1/live/5e5bbc70-f07b-11f1-a094-5fdc692f3e33.png",
+      "image": "",
       "sourceCount": 1,
       "sources": [
-        "BBC Technology"
+        "Google News تكنولوجيا"
       ]
     },
     {
-      "title": "Tech Now",
-      "link": "https://www.bbc.co.uk/iplayer/episode/m0035ckw?at_medium=RSS&at_campaign=rss",
-      "description": "The high-altitude balloons being deployed to power more accurate weather forecasts.",
-      "date": "Sat, 05 Dec 2026 01:00:00 GMT",
-      "source": "BBC Technology",
-      "sourceScore": 10,
-      "sourceType": "official-rss",
+      "title": "الذكاء الاصطناعى يتعلم إلقاء النكات.. هل ينافس البشر فى عالم الكوميديا؟ - اليوم السابع",
+      "link": "https://news.google.com/rss/articles/CBMi7gNBVV95cUxOd1o3eWxJT1FYbXpheEJhSVNQREV6b0JIa19kU3pTZ3NJN0NrUTRxOWpQVDdZd2U4SlNyYXBxb3F4UHdDUjQ1TzlDN2ZXNTFoSXRKc1A1UHY1V29MREZlUmlxV1FNcTcwd0hUbm9pMDJ4TU5qN3d3OVJxSFEzeUZaak44THkyTWtEQlhDalhsWWhSbzBQQ1YzRVh0bTRmOHFsV2YzOVJ0UTFxVGdfWWRkLS1KeGpYazJpei14YUQwR3lGdTNJVjU0dmZfaVFNSzEzRmtzUmZMaWVoRFRLZHpsYlBaX3pDZ1pwcktDeVVIYUJxQ2JENWt2WUJJdVNRYU90bWJTUkttcjFKNTVQdGVEXzlSTXJDa21LRDYwbkhxUGtWb2RhekFxUjhGcUJxZGhVSGVOeHNpY242aVg4YVFuOU9PcFR4SW1mUjRXSkYyYzBEWk5TTTVxcFlndi1PYlJUWndaM3Q1QmxOM0RfSmNTVXdheXBQRFB1dG9vZVNKSGk5LVhualhrTURBNDRSR0s3Z0l6OXhRZ2lqN2JKcE9LSW1YNTBTcVpIUGpJNTFoN3c0d0lsY3lQZWVfUVY1OERucEVVRDJqcmt3cDg5eXJPSlVYbkdhdEhCU3BzdUhTcUR3VDNweF9MYms0ZU1hUdIB6ANBVV95cUxOMDdfeE4yNUhBYlVtaU4zRTFSbUZRb0twN1E4RTM0VXNOYXFZTXJ1Yl9ISlZ5RDFSRXlFTGtxRjdyU0xUTkU4WHpMWWRUVm51VUpXZGN2NDV6Z1Z3UmJtU3l5WlF5QjV3WGE5MEdSUTk4emtLMFJ0R0lDOFBPLWVCYWY1dmpCa2ZfbE53TVp4RnktVGR2TEVvUlNQN2dGdkFzbmIxZERHWnREWldXUVB1eGZ0N29HaXY1TDBpc2JNN1lkend6eDV3MV9yTDU4cVUwUFZEZlQ0YW5mbUotN1FSeldvQlRiakhIc1VSYW9DMU5rYThrQnVqeXRoYkQtWEtFYWwwYlpCcjZlV0psY2NQNmVwWURqa2JtQUVRZXdaaktkbmZVRVNOeThhZXl5VlNKUlYzYzdEbFNQODk4ZnVzblFORTlmLVdrTHU1eU9KczJDNHl4N29SN0Z2bWsweDNrRTJ3U1dMUVpyNndIdEZHRk4zeFUtcUNZcUtYeEVSSUtIV0ZCckc5c1hfX3FoNXlVUnNpb0dGY1lOallZSkZlblZPRXdpYS1vdFNqcy1qNkFWVi1WbzF1UmNkc1BIUGs5M1d6Vms2ZDNwLTVFUnh0UGRFb2xYTW80dlQxQ09sR2N1MEdTbk13OA?oc=5",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMi7gNBVV95cUxOd1o3eWxJT1FYbXpheEJhSVNQREV6b0JIa19kU3pTZ3NJN0NrUTRxOWpQVDdZd2U4SlNyYXBxb3F4UHdDUjQ1TzlDN2ZXNTFoSXRKc1A1UHY1V29MREZlUmlxV1FNcTcwd0hUbm9pMDJ4TU5qN3d3OVJxSFEzeUZaak44THkyTWtEQlhDalhsWWhSbzBQQ1YzRVh0bTRmOHFsV2YzOVJ0UTFxVGdfWWRkLS1KeGpYazJpei14YUQwR3lGdTNJVjU0dmZfaVFNSzEzRmtzUmZMaWVoRFRLZHpsYlBaX3pDZ1pwcktDeVVIYUJxQ2JENWt2WUJJdVNRYU90bWJTUkttcjFKNTVQdGVEXzlSTXJDa21LRDYwbkhxUGtWb2RhekFxUjhGcUJxZGhVSGVOeHNpY242aVg4YVFuOU9PcFR4SW1mUjRXSkYyYzBEWk5TTTVxcFlndi1PYlJUWndaM3Q1QmxOM0RfSmNTVXdheXBQRFB1dG9vZVNKSGk5LVhualhrTURBNDRSR0s3Z0l6OXhRZ2lqN2JKcE9LSW1YNTBTcVpIUGpJNTFoN3c0d0lsY3lQZWVfUVY1OERucEVVRDJqcmt3cDg5eXJPSlVYbkdhdEhCU3BzdUhTcUR3VDNweF9MYms0ZU1hUdIB6ANBVV95cUxOMDdfeE4yNUhBYlVtaU4zRTFSbUZRb0twN1E4RTM0VXNOYXFZTXJ1Yl9ISlZ5RDFSRXlFTGtxRjdyU0xUTkU4WHpMWWRUVm51VUpXZGN2NDV6Z1Z3UmJtU3l5WlF5QjV3WGE5MEdSUTk4emtLMFJ0R0lDOFBPLWVCYWY1dmpCa2ZfbE53TVp4RnktVGR2TEVvUlNQN2dGdkFzbmIxZERHWnREWldXUVB1eGZ0N29HaXY1TDBpc2JNN1lkend6eDV3MV9yTDU4cVUwUFZEZlQ0YW5mbUotN1FSeldvQlRiakhIc1VSYW9DMU5rYThrQnVqeXRoYkQtWEtFYWwwYlpCcjZlV0psY2NQNmVwWURqa2JtQUVRZXdaaktkbmZVRVNOeThhZXl5VlNKUlYzYzdEbFNQODk4ZnVzblFORTlmLVdrTHU1eU9KczJDNHl4N29SN0Z2bWsweDNrRTJ3U1dMUVpyNndIdEZHRk4zeFUtcUNZcUtYeEVSSUtIV0ZCckc5c1hfX3FoNXlVUnNpb0dGY1lOallZSkZlblZPRXdpYS1vdFNqcy1qNkFWVi1WbzF1UmNkc1BIUGs5M1d6Vms2ZDNwLTVFUnh0UGRFb2xYTW80dlQxQ09sR2N1MEdTbk13OA?oc=5\" target=\"_blank\">الذكاء الاصطناعى يتعلم إلقاء النكات.. هل ينافس البشر فى عالم الكوميديا؟</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">اليوم السابع</font>",
+      "date": "Mon, 07 Dec 2026 00:00:00 GMT",
+      "source": "Google News تكنولوجيا",
+      "sourceScore": 6,
+      "sourceType": "aggregator",
       "cat": "تكنولوجيا",
-      "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0prgqkm.jpg",
+      "image": "",
       "sourceCount": 1,
       "sources": [
-        "BBC Technology"
+        "Google News تكنولوجيا"
       ]
     },
     {
-      "title": "Tech giants agree to 10 rules for AI development after meeting with the King",
-      "link": "https://www.bbc.co.uk/news/articles/cq4gnw481y3mo?at_medium=RSS&at_campaign=rss",
-      "description": "The Dumfries House Principles focus on responsibility and human-centred AI after meeting with tech leaders.",
-      "date": "Fri, 04 Dec 2026 18:26:00 GMT",
-      "source": "BBC Technology",
-      "sourceScore": 10,
-      "sourceType": "official-rss",
+      "title": "لماذا تتدخل وكالة الأمن القومي في إطلاق نماذج الذكاء الاصطناعي؟ - الشرق للأخبار",
+      "link": "https://news.google.com/rss/articles/CBMi4ANBVV95cUxPRk1UcWc5a0ZhNzhNQ2tpVDRvYUFkN1VleHNoZHRTVnJiTHJYLVJVS0hQZFZxUEE0bk1CTkF4ZGw1d2FuWmJqT2hIdXNNc1ZnaHY3VFp2eHV0RmtiVmhFbDQ5SThHVDZNQjVWTWM2dW5STlVsdmNndElwT2VGdHpGNTZuQUduNUY3ckY4bENzOE13X0hnM2JPZzBYbHdSVGdEbHVJeURGdkhmejhJRkZWX0FtOHJlUHpKVWtocnJSU0lRVmdSUVZQdmgyY3EzSmZDLUd5cHFwc0ZiYmxBdDJYeEtjVWdERi1CWUk0OTdrMUg1d3cxVE5KSnRELVBRMDcybXM1WWxaVm5JeEQwOXZrT2ZSTkZhZlViTTB0SUNRLTYwNlg2TGd3eFJ3YXZ5Z05MOWJONGdGaUNuN0tIZndRM09nX2J0R0hnbnF5TkpLeUxKNmdfdjFfY3BaUlF3WDdOVDRmMk45Y3V3RUFPRmlzRjhvOFU0cjNjdndkc2dSekl1R3JIbnRYNlJFUURKUmdULXVzVHlhNTEyXzVUNVpMUEpVNmhpVjdJQnA0OUlKWHFSN19GU0Q4N2dHVTZ5N2dBSzVlLWFxd2lJSy1FVnlyNWx5MXpXaUhZRFk5bWtlRXQ?oc=5",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMi4ANBVV95cUxPRk1UcWc5a0ZhNzhNQ2tpVDRvYUFkN1VleHNoZHRTVnJiTHJYLVJVS0hQZFZxUEE0bk1CTkF4ZGw1d2FuWmJqT2hIdXNNc1ZnaHY3VFp2eHV0RmtiVmhFbDQ5SThHVDZNQjVWTWM2dW5STlVsdmNndElwT2VGdHpGNTZuQUduNUY3ckY4bENzOE13X0hnM2JPZzBYbHdSVGdEbHVJeURGdkhmejhJRkZWX0FtOHJlUHpKVWtocnJSU0lRVmdSUVZQdmgyY3EzSmZDLUd5cHFwc0ZiYmxBdDJYeEtjVWdERi1CWUk0OTdrMUg1d3cxVE5KSnRELVBRMDcybXM1WWxaVm5JeEQwOXZrT2ZSTkZhZlViTTB0SUNRLTYwNlg2TGd3eFJ3YXZ5Z05MOWJONGdGaUNuN0tIZndRM09nX2J0R0hnbnF5TkpLeUxKNmdfdjFfY3BaUlF3WDdOVDRmMk45Y3V3RUFPRmlzRjhvOFU0cjNjdndkc2dSekl1R3JIbnRYNlJFUURKUmdULXVzVHlhNTEyXzVUNVpMUEpVNmhpVjdJQnA0OUlKWHFSN19GU0Q4N2dHVTZ5N2dBSzVlLWFxd2lJSy1FVnlyNWx5MXpXaUhZRFk5bWtlRXQ?oc=5\" target=\"_blank\">لماذا تتدخل وكالة الأمن القومي في إطلاق نماذج الذكاء الاصطناعي؟</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">الشرق للأخبار</font>",
+      "date": "Sun, 06 Dec 2026 23:42:55 GMT",
+      "source": "Google News تكنولوجيا",
+      "sourceScore": 6,
+      "sourceType": "aggregator",
       "cat": "تكنولوجيا",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/470e/live/e45acb50-efe9-11f1-94e8-f5fc2bd6120d.jpg",
+      "image": "",
       "sourceCount": 1,
       "sources": [
-        "BBC Technology"
+        "Google News تكنولوجيا"
       ]
     },
     {
-      "title": "Game companies told to do more to protect children from loot boxes",
-      "link": "https://www.bbc.co.uk/news/articles/cq98xjre6jeno?at_medium=RSS&at_campaign=rss",
-      "description": "The government says agreements with game companies are not working, but stops short of legislation.",
-      "date": "Fri, 04 Dec 2026 10:31:29 GMT",
-      "source": "BBC Technology",
-      "sourceScore": 10,
-      "sourceType": "official-rss",
+      "title": "وكالة الأمن القومي تدرس تقييد أبحاث التشفير بالذكاء الاصطناعي - الشرق بلومبرغ",
+      "link": "https://news.google.com/rss/articles/CBMihARBVV95cUxPNUI2OXBrclFFa2NDcFJmUGxkczRtV0c3UlhNLWR5MG01Q1liME1say1OVUZNV3dvZC1IQllGQmt0SmZBcmVnMk9hbkV6aDkwUzVQNEtSZEpRXzRXOWdoQndwLVpnSGphTmg2SFFPWXhMMzlMMVBUamYzVzdEcTYtMlB3c2tMX2FfYS1OMTJXNEVXdnJ3WGM2cUhvdDhQejhIS0lERVF3R3VmQWFQZDAzNU04MmxidnpjaklHejFudHBWTlJMSmNfQjVqTFJQVzBBQVFEekwtOFJES2JvaWVWM054M0tyVmtPWGlMLWZjcUdzVU9TeHJyQlByUXZDNm9pbTl2Qm1UUmVQN3ZjOFZLX1JEMDdLV2NtT29iOUxxdDFVZEY2X1BBUWdHMEp4X3lLbFQxclZKM2N5bzFrWjRQMzFvd0RJNE9pQ0VnTC1xVHZzN3ZKQnpLaGtnWWNfa2pDZ3hEQXZfeldiTXY2QkhQWG9nTkpUVTB2N19tTndrcWpFUDhzSjZ3SWlpOEg1YTBMVHBCMGFhSl9Ea1ZOTkZWU3p6Z191WEZPcHVvU2FIajlnMW8wM01RNHdkOGJLc2F0dEVCSDdqc2k4dUg2WEkxaWhmT3RsWVVJSk82d1RCOG80bk9scVFKMXNGVVFLOEZEd19Gc29ITG83bHNUOWhjZFppdHo?oc=5",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMihARBVV95cUxPNUI2OXBrclFFa2NDcFJmUGxkczRtV0c3UlhNLWR5MG01Q1liME1say1OVUZNV3dvZC1IQllGQmt0SmZBcmVnMk9hbkV6aDkwUzVQNEtSZEpRXzRXOWdoQndwLVpnSGphTmg2SFFPWXhMMzlMMVBUamYzVzdEcTYtMlB3c2tMX2FfYS1OMTJXNEVXdnJ3WGM2cUhvdDhQejhIS0lERVF3R3VmQWFQZDAzNU04MmxidnpjaklHejFudHBWTlJMSmNfQjVqTFJQVzBBQVFEekwtOFJES2JvaWVWM054M0tyVmtPWGlMLWZjcUdzVU9TeHJyQlByUXZDNm9pbTl2Qm1UUmVQN3ZjOFZLX1JEMDdLV2NtT29iOUxxdDFVZEY2X1BBUWdHMEp4X3lLbFQxclZKM2N5bzFrWjRQMzFvd0RJNE9pQ0VnTC1xVHZzN3ZKQnpLaGtnWWNfa2pDZ3hEQXZfeldiTXY2QkhQWG9nTkpUVTB2N19tTndrcWpFUDhzSjZ3SWlpOEg1YTBMVHBCMGFhSl9Ea1ZOTkZWU3p6Z191WEZPcHVvU2FIajlnMW8wM01RNHdkOGJLc2F0dEVCSDdqc2k4dUg2WEkxaWhmT3RsWVVJSk82d1RCOG80bk9scVFKMXNGVVFLOEZEd19Gc29ITG83bHNUOWhjZFppdHo?oc=5\" target=\"_blank\">وكالة الأمن القومي تدرس تقييد أبحاث التشفير بالذكاء الاصطناعي</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">الشرق بلومبرغ</font>",
+      "date": "Sun, 06 Dec 2026 23:38:11 GMT",
+      "source": "Google News تكنولوجيا",
+      "sourceScore": 6,
+      "sourceType": "aggregator",
       "cat": "تكنولوجيا",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fe1d/live/7b10b630-efc3-11f1-a716-1bf9cf1a0445.jpg",
+      "image": "",
       "sourceCount": 1,
       "sources": [
-        "BBC Technology"
+        "Google News تكنولوجيا"
       ]
     },
     {
-      "title": "Tech Life",
-      "link": "https://www.bbc.co.uk/sounds/play/w3ct8jyy?at_medium=RSS&at_campaign=rss",
-      "description": "How the Nvidia story could impact women in tech. Plus Reddit’s COO on AI and anonymity.",
-      "date": "Tue, 01 Dec 2026 20:30:00 GMT",
-      "source": "BBC Technology",
-      "sourceScore": 10,
-      "sourceType": "official-rss",
+      "title": "عوائد أقل للذكاء الاصطناعي وحماية أكبر للفنانين.. تغييرات في \"يوتيوب\" - الشرق للأخبار",
+      "link": "https://news.google.com/rss/articles/CBMi6gNBVV95cUxNZ2RYdHdLUFRGeG5SN0lKMlE5bktiQTJEcnBENFcydE5iekV6S19QVE5iMlkyckpwQlg2cHpVYWNNNUdiQXVzVlBaeGdneUVyQU1SaTRHOXpoY3VpZG1Dc3JZdDViN0xKY081MjBpUEhaNXJHX20wdEVLbE9MZkcxR1VnVV9STTNQeGpDSUwyWW5YbWlNejFVLTVOVWJSdThJMzY2bWZLbjZmb1FzNzBhYVFFajJiREJRTUJITlV5dFhIelpUVlVRZXRLdzRyYlNkNU9CUUJIMUEwWUw0cGxmZkNzdE5UWUEyTGVfajRod2xnenhsbnpGQW9VY1pjQzV1Qk1yTjZuRzhwRWFXSDNFVm1fc2NxQkt6akZrRUhMb2ljbDY2YjlES3hMdExXNFdoOVRtelA3RTQ3V1BOY29ULUdIdi1NbzNscTFKdHR0MU1zSWxDRF9reDBOX3V1VGpCck9BaGlFcHRmUmpMVnVoWEFJRFNINGptLXJ3WUdjRkRwaXFNWXN5RUtEY04ta0xSaEVUSFYtNk5PTDNIalNDOGp1T1JrX3NSSnlFWUF6Qi1QVFlnN3FMSi1odi1TR3d4RVBoYkhoZFJIN29JaTcxdVRTOEh6RzNxSWVLNDJxZ3JNYnlzSTZKcFJn?oc=5",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMi6gNBVV95cUxNZ2RYdHdLUFRGeG5SN0lKMlE5bktiQTJEcnBENFcydE5iekV6S19QVE5iMlkyckpwQlg2cHpVYWNNNUdiQXVzVlBaeGdneUVyQU1SaTRHOXpoY3VpZG1Dc3JZdDViN0xKY081MjBpUEhaNXJHX20wdEVLbE9MZkcxR1VnVV9STTNQeGpDSUwyWW5YbWlNejFVLTVOVWJSdThJMzY2bWZLbjZmb1FzNzBhYVFFajJiREJRTUJITlV5dFhIelpUVlVRZXRLdzRyYlNkNU9CUUJIMUEwWUw0cGxmZkNzdE5UWUEyTGVfajRod2xnenhsbnpGQW9VY1pjQzV1Qk1yTjZuRzhwRWFXSDNFVm1fc2NxQkt6akZrRUhMb2ljbDY2YjlES3hMdExXNFdoOVRtelA3RTQ3V1BOY29ULUdIdi1NbzNscTFKdHR0MU1zSWxDRF9reDBOX3V1VGpCck9BaGlFcHRmUmpMVnVoWEFJRFNINGptLXJ3WUdjRkRwaXFNWXN5RUtEY04ta0xSaEVUSFYtNk5PTDNIalNDOGp1T1JrX3NSSnlFWUF6Qi1QVFlnN3FMSi1odi1TR3d4RVBoYkhoZFJIN29JaTcxdVRTOEh6RzNxSWVLNDJxZ3JNYnlzSTZKcFJn?oc=5\" target=\"_blank\">عوائد أقل للذكاء الاصطناعي وحماية أكبر للفنانين.. تغييرات في \"يوتيوب\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">الشرق للأخبار</font>",
+      "date": "Sun, 06 Dec 2026 22:17:23 GMT",
+      "source": "Google News تكنولوجيا",
+      "sourceScore": 6,
+      "sourceType": "aggregator",
       "cat": "تكنولوجيا",
-      "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0pqvc9f.jpg",
+      "image": "",
       "sourceCount": 1,
       "sources": [
-        "BBC Technology"
+        "Google News تكنولوجيا"
+      ]
+    },
+    {
+      "title": "وضع خارطة طريق لتحديث .NET على مستوى المؤسسة في عصر الحوسبة السحابية - IBM",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQT01OdzNOaGw1SzJxWW4xUXBBZ1licDcweEZaTGJERnpxTkRueTV4X3J6eFF2WnRTcFN4S3pVSVZYVmI5M2I4eDhYbkNtaElldjBBdlNDRlAyLXJSREtnck53cXU5SHhjYUd1dFJBcWFFVkFpOUoyY1hMNzgwU1BMNzFzb2pUb2M?oc=5",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMihwFBVV95cUxQT01OdzNOaGw1SzJxWW4xUXBBZ1licDcweEZaTGJERnpxTkRueTV4X3J6eFF2WnRTcFN4S3pVSVZYVmI5M2I4eDhYbkNtaElldjBBdlNDRlAyLXJSREtnck53cXU5SHhjYUd1dFJBcWFFVkFpOUoyY1hMNzgwU1BMNzFzb2pUb2M?oc=5\" target=\"_blank\">وضع خارطة طريق لتحديث .NET على مستوى المؤسسة في عصر الحوسبة السحابية</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">IBM</font>",
+      "date": "Sun, 06 Dec 2026 21:56:15 GMT",
+      "source": "Google News تكنولوجيا",
+      "sourceScore": 6,
+      "sourceType": "aggregator",
+      "cat": "تكنولوجيا",
+      "image": "",
+      "sourceCount": 1,
+      "sources": [
+        "Google News تكنولوجيا"
+      ]
+    },
+    {
+      "title": "المهارات البشرية تتصدر أولويات توظيف المبتدئين رغم صعود الذكاء الاصطناعي - الشرق بلومبرغ",
+      "link": "https://news.google.com/rss/articles/CBMi-wNBVV95cUxPeWIyQTY0dU1HdnZRTnVsV0dnQkV0QzVhZFBRNElKeTdvaTVNeWdFQ3VOVGE5aFFudjBnNTFCbm9iaDlJMlV0bTFrREowVjc3eHhKSmhLMWVPaEIyRUI5RE1Ic2NIUUU0Sm1OdTloQ0g0bElwanBoci05bVNDb0dsTmpybC1SRV9yTzh1V29DMGx2WHVfR21CMXY0bEFYUkd4NHJ2Z0hnQkFoNkt4NEZjcGQ1SkhBY19HTjhDMlV4QUJEWGY0eThxMURYOXJncWhMNmhJdlZDX210VUczQmpmdERROEhKZUVuWUExa0FEeHRLZjgybnFpNG9BWkdBSGlrWU1jeWpVcFpEcXA5QUJnMkNtR2IzQkotVUVKSjl1NzB3Q1NXUm5qM1JCdU91WnRGUGd4cGl1VHBCcHQtZW1NVVlJemlyTUNIUE9xbU44SDdFcnNfN3lEczZ6cDNJSFhOYTAtb2VJY3ZiWmQ4VE9iYzB4VzdPbnNScEZYMnd0Y2ZfMFNFWUVWZkotTUhUSW5mbmlWTDlQR09TQk9QWHBPYzJXTGFuZDVLUjdrOWhpdjZMUUFDZ09NT3dEU0dhdFlvcHZNMzQzLXp0QVc4Tkx3QkxTWkt1NS1qdkFRWElPSTFndWJoZ2s0SHA1enNjQzVBMzJTRTlUbTdNSUU?oc=5",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMi-wNBVV95cUxPeWIyQTY0dU1HdnZRTnVsV0dnQkV0QzVhZFBRNElKeTdvaTVNeWdFQ3VOVGE5aFFudjBnNTFCbm9iaDlJMlV0bTFrREowVjc3eHhKSmhLMWVPaEIyRUI5RE1Ic2NIUUU0Sm1OdTloQ0g0bElwanBoci05bVNDb0dsTmpybC1SRV9yTzh1V29DMGx2WHVfR21CMXY0bEFYUkd4NHJ2Z0hnQkFoNkt4NEZjcGQ1SkhBY19HTjhDMlV4QUJEWGY0eThxMURYOXJncWhMNmhJdlZDX210VUczQmpmdERROEhKZUVuWUExa0FEeHRLZjgybnFpNG9BWkdBSGlrWU1jeWpVcFpEcXA5QUJnMkNtR2IzQkotVUVKSjl1NzB3Q1NXUm5qM1JCdU91WnRGUGd4cGl1VHBCcHQtZW1NVVlJemlyTUNIUE9xbU44SDdFcnNfN3lEczZ6cDNJSFhOYTAtb2VJY3ZiWmQ4VE9iYzB4VzdPbnNScEZYMnd0Y2ZfMFNFWUVWZkotTUhUSW5mbmlWTDlQR09TQk9QWHBPYzJXTGFuZDVLUjdrOWhpdjZMUUFDZ09NT3dEU0dhdFlvcHZNMzQzLXp0QVc4Tkx3QkxTWkt1NS1qdkFRWElPSTFndWJoZ2s0SHA1enNjQzVBMzJTRTlUbTdNSUU?oc=5\" target=\"_blank\">المهارات البشرية تتصدر أولويات توظيف المبتدئين رغم صعود الذكاء الاصطناعي</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">الشرق بلومبرغ</font>",
+      "date": "Sun, 06 Dec 2026 21:07:34 GMT",
+      "source": "Google News تكنولوجيا",
+      "sourceScore": 6,
+      "sourceType": "aggregator",
+      "cat": "تكنولوجيا",
+      "image": "",
+      "sourceCount": 1,
+      "sources": [
+        "Google News تكنولوجيا"
+      ]
+    },
+    {
+      "title": "الدول العربية والتشفير ما بعد الكمي.. أين نقف وسط عاصفة المخاطر؟ - الجزيرة نت",
+      "link": "https://news.google.com/rss/articles/CBMiygJBVV95cUxQakFLLUlObnVzSVNfSlZTdGxlWkRJMUpwQ1lZall6M3lxQWZlUzZTRlNmS1RFZlRZTzExREN5TEk3MUVIY2U1cXlDTlBiMUdZcTcyVTVkamRsaE1ZU0cwZzdVT21UTEtaek5LY1RqV0YzQjJ0LS12X3BRNmhWcjVZcTIyTkdjRGEtTG1MZjVQQnY3S3JseXo2aFpIMWhMdzlUcWRUQ3pTSlNiXy1Yd3ZQVjJhUldfN2UwUlpDMmRBcTFHTjZENGItN3NiRmE4YWMycnNzalh1VmV1XzNvVUFfOFZfYV8zUGdWZzU1U0JUZ0xCWk85MldPcW55bmg5dG9ERlEydGJ3ejFSVmFOVUMycGNFeUtiSmstcGkteG1RSUM4T2lpcHYtUUVoa0Ffc1VWT0JHYU5nM1BsUDQyMEJla0pwLTI0bFFKMHc?oc=5",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiygJBVV95cUxQakFLLUlObnVzSVNfSlZTdGxlWkRJMUpwQ1lZall6M3lxQWZlUzZTRlNmS1RFZlRZTzExREN5TEk3MUVIY2U1cXlDTlBiMUdZcTcyVTVkamRsaE1ZU0cwZzdVT21UTEtaek5LY1RqV0YzQjJ0LS12X3BRNmhWcjVZcTIyTkdjRGEtTG1MZjVQQnY3S3JseXo2aFpIMWhMdzlUcWRUQ3pTSlNiXy1Yd3ZQVjJhUldfN2UwUlpDMmRBcTFHTjZENGItN3NiRmE4YWMycnNzalh1VmV1XzNvVUFfOFZfYV8zUGdWZzU1U0JUZ0xCWk85MldPcW55bmg5dG9ERlEydGJ3ejFSVmFOVUMycGNFeUtiSmstcGkteG1RSUM4T2lpcHYtUUVoa0Ffc1VWT0JHYU5nM1BsUDQyMEJla0pwLTI0bFFKMHc?oc=5\" target=\"_blank\">الدول العربية والتشفير ما بعد الكمي.. أين نقف وسط عاصفة المخاطر؟</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">الجزيرة نت</font>",
+      "date": "Sun, 06 Dec 2026 18:30:13 GMT",
+      "source": "Google News تكنولوجيا",
+      "sourceScore": 6,
+      "sourceType": "aggregator",
+      "cat": "تكنولوجيا",
+      "image": "",
+      "sourceCount": 1,
+      "sources": [
+        "Google News تكنولوجيا"
+      ]
+    },
+    {
+      "title": "الذكاء الاصطناعي يكشف ثغرات في أنظمة التشفير.. هل باتت أسرارنا الرقمية مهددة؟ - مونت كارلو الدولية",
+      "link": "https://news.google.com/rss/articles/CBMi_ARBVV95cUxPY2ltNWFGX3M4cWJYNDJVUU5iUkdGX3RxcTNER3N1OWMtUkNvUGtmN3oxejZSVFhGY2VtSVVITGZtM0hnS0sxRDhqMHV5TWkyMy1lZWx1cG8xVVZqSDRsbEEtVzN3UmlydzZONFgtTUtjS3hpVGZJUERZZUhjc3BrT3k1bWYtNVhTWjdoZVJCNDlqUXJCek1aNkJQRTZGOGpaaG9VSTJVa3pGaEpEWkVPdUdqUmNvaVVVWWw3bXI2d0MyU05ZOG1MWkh0NG5aeVVpVmNrcVpPNGthT2dlQUtBTTJNeW5lcFVWakluMWV2ZHllREE3UXVleWJjeDBXTHdvQzB5Tm5nUnVrbjNfVXJvSjJxUDdEWUluMVREYnhPcFRUSDJjNU4wc0trNmVDeWllTkVvdWRUa0xjbDJxVDlhSG5GdlV0eHpDTUd4aHN4U1VHbW1oTXZUOTFndzNwYUZTWW5LUDhmLXBPTGxuT05qLWR4c09IVmlXMnlPY0d5Z3hwVmcxN3BDOVFSb1ZLMEZhQXpSS1d0RlRBcWRmbFJrMkhUWXBhcWpPVmlZdTBHUW5rOC1mWDZUM0hZSnVIVWFPSndwYUJPRDRkMEJQSHNYWWRGZXA3Y3VfLWNOSERfay1WbGlWOFFBbVRTbHlUYXBhT1pYZ0lENldGSWEtTVI2U1ZlNUhMVzZ6NU02aTdaRVdXQVdoME1OcjBUaEkzVjFkQkN0elczMUNTbzk2UXRhSG1UdjZ4YlJVaFI1WmZXS290dndZaWNyWHB2aUJfSVZMQl8wVVZfcjZKaWRwR082ZUpVZWo3MGRXQVJFLUNyTFhiUjVDWDIwcXZzcnY?oc=5",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMi_ARBVV95cUxPY2ltNWFGX3M4cWJYNDJVUU5iUkdGX3RxcTNER3N1OWMtUkNvUGtmN3oxejZSVFhGY2VtSVVITGZtM0hnS0sxRDhqMHV5TWkyMy1lZWx1cG8xVVZqSDRsbEEtVzN3UmlydzZONFgtTUtjS3hpVGZJUERZZUhjc3BrT3k1bWYtNVhTWjdoZVJCNDlqUXJCek1aNkJQRTZGOGpaaG9VSTJVa3pGaEpEWkVPdUdqUmNvaVVVWWw3bXI2d0MyU05ZOG1MWkh0NG5aeVVpVmNrcVpPNGthT2dlQUtBTTJNeW5lcFVWakluMWV2ZHllREE3UXVleWJjeDBXTHdvQzB5Tm5nUnVrbjNfVXJvSjJxUDdEWUluMVREYnhPcFRUSDJjNU4wc0trNmVDeWllTkVvdWRUa0xjbDJxVDlhSG5GdlV0eHpDTUd4aHN4U1VHbW1oTXZUOTFndzNwYUZTWW5LUDhmLXBPTGxuT05qLWR4c09IVmlXMnlPY0d5Z3hwVmcxN3BDOVFSb1ZLMEZhQXpSS1d0RlRBcWRmbFJrMkhUWXBhcWpPVmlZdTBHUW5rOC1mWDZUM0hZSnVIVWFPSndwYUJPRDRkMEJQSHNYWWRGZXA3Y3VfLWNOSERfay1WbGlWOFFBbVRTbHlUYXBhT1pYZ0lENldGSWEtTVI2U1ZlNUhMVzZ6NU02aTdaRVdXQVdoME1OcjBUaEkzVjFkQkN0elczMUNTbzk2UXRhSG1UdjZ4YlJVaFI1WmZXS290dndZaWNyWHB2aUJfSVZMQl8wVVZfcjZKaWRwR082ZUpVZWo3MGRXQVJFLUNyTFhiUjVDWDIwcXZzcnY?oc=5\" target=\"_blank\">الذكاء الاصطناعي يكشف ثغرات في أنظمة التشفير.. هل باتت أسرارنا الرقمية مهددة؟</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">مونت كارلو الدولية</font>",
+      "date": "Sun, 06 Dec 2026 16:40:53 GMT",
+      "source": "Google News تكنولوجيا",
+      "sourceScore": 6,
+      "sourceType": "aggregator",
+      "cat": "تكنولوجيا",
+      "image": "",
+      "sourceCount": 1,
+      "sources": [
+        "Google News تكنولوجيا"
+      ]
+    },
+    {
+      "title": "عمالقة التكنولوجيا يدعون لتحديث أنظمة التشفير لمواجهة مخاطر الذكاء الاصطناعي - الهيئة الوطنية للإعلام",
+      "link": "https://news.google.com/rss/articles/CBMilwVBVV95cUxNYXh5blcteUdPWWEtMFFuekY4NW94MmRHVG54djdmVXFsdDg5djF1eWw4WHotcEhkVWx1c0NZTG5wZ2xlRHFUa1Jvb2NQR2NMa2diQWtjVGZwLURXZTVEMUVqNFZmRzA4Tnl1bWtzN0RUSVB2VGUxOVd1QnNielZBOC1JXzZsbnlFWlZQbXMtVEMxWUFvMGJwdE5HUUZzNEVsNFdKa1dBZjRBYXdpdXVHeXVJU1ZVWkJvTE9GeEpTaHA2aERSVDJyaXNINzFha3pKcGZEQmNVbHdOa3Y1MFlyS1NDeEZGV01LdWVvTzJyUUQwcUU0djFLWlFMTzRmSFRfd0I0ZG1leWdxVnNDU1hGeFNna2p4YWJwaG9ZYmRQbEdibUdlWk9uR3ZicFNJVHZsU1Y3aXRoSnU1RWo5VXl5b2JIU2FnQWdwaEc2UlhZcG92SUdTeFUwLWo0dnFmS1Fia3FQek5mWlJBUFMwcDg2UXFwc0xpcEtzdGE0V0ktSlY2aG8tQURPYUIwVjE4alM3OXdSTUNYaXhwaWk3bjdXZTZCM0ZNRVlRbUY4YVFOTDJEQmo1UnRXVzJzVFEzV1BDbl9EWUNrb2dGMHJ6TDlMaXBURlNVTnhfSzQ4NXBhSk5TQURRMnF1ZUdIbFJPY3hwaEFWbUFkRXBZQ1F1dlotSTdpcUpNUFp0SnlLdzdEWGNIQjdYczBOVk5EWTMxajIzQVVoTThYbXhyV0hfWFZ3YjRqM0NuYUozRFNxdE1yTEo2d2I4dHlKcnRObUdQQTNQZzVna0NGUmlKZmZ1aF94VDNGYjRQNEN0czhXckYxWGRQaFhYY29YcWcyU0NfT0FuNk5LUDZCNGdCSzFfWHFBRUliTUlETVk?oc=5",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMilwVBVV95cUxNYXh5blcteUdPWWEtMFFuekY4NW94MmRHVG54djdmVXFsdDg5djF1eWw4WHotcEhkVWx1c0NZTG5wZ2xlRHFUa1Jvb2NQR2NMa2diQWtjVGZwLURXZTVEMUVqNFZmRzA4Tnl1bWtzN0RUSVB2VGUxOVd1QnNielZBOC1JXzZsbnlFWlZQbXMtVEMxWUFvMGJwdE5HUUZzNEVsNFdKa1dBZjRBYXdpdXVHeXVJU1ZVWkJvTE9GeEpTaHA2aERSVDJyaXNINzFha3pKcGZEQmNVbHdOa3Y1MFlyS1NDeEZGV01LdWVvTzJyUUQwcUU0djFLWlFMTzRmSFRfd0I0ZG1leWdxVnNDU1hGeFNna2p4YWJwaG9ZYmRQbEdibUdlWk9uR3ZicFNJVHZsU1Y3aXRoSnU1RWo5VXl5b2JIU2FnQWdwaEc2UlhZcG92SUdTeFUwLWo0dnFmS1Fia3FQek5mWlJBUFMwcDg2UXFwc0xpcEtzdGE0V0ktSlY2aG8tQURPYUIwVjE4alM3OXdSTUNYaXhwaWk3bjdXZTZCM0ZNRVlRbUY4YVFOTDJEQmo1UnRXVzJzVFEzV1BDbl9EWUNrb2dGMHJ6TDlMaXBURlNVTnhfSzQ4NXBhSk5TQURRMnF1ZUdIbFJPY3hwaEFWbUFkRXBZQ1F1dlotSTdpcUpNUFp0SnlLdzdEWGNIQjdYczBOVk5EWTMxajIzQVVoTThYbXhyV0hfWFZ3YjRqM0NuYUozRFNxdE1yTEo2d2I4dHlKcnRObUdQQTNQZzVna0NGUmlKZmZ1aF94VDNGYjRQNEN0czhXckYxWGRQaFhYY29YcWcyU0NfT0FuNk5LUDZCNGdCSzFfWHFBRUliTUlETVk?oc=5\" target=\"_blank\">عمالقة التكنولوجيا يدعون لتحديث أنظمة التشفير لمواجهة مخاطر الذكاء الاصطناعي</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">الهيئة الوطنية للإعلام</font>",
+      "date": "Sun, 06 Dec 2026 15:08:00 GMT",
+      "source": "Google News تكنولوجيا",
+      "sourceScore": 6,
+      "sourceType": "aggregator",
+      "cat": "تكنولوجيا",
+      "image": "",
+      "sourceCount": 1,
+      "sources": [
+        "Google News تكنولوجيا"
+      ]
+    },
+    {
+      "title": "مسؤول في تشاتام هاوس للجزيرة نت: سباق الذكاء الاصطناعي يهدد العالم - الجزيرة نت",
+      "link": "https://news.google.com/rss/articles/CBMiywJBVV95cUxPcmwzc21VZkhpOVc4V20xV3lCV3kwWFFtcWlLdmFoN0JneGgtLTFHelhZaWQ2YUg4d2hKYTVaSVdRcVR4ekM5dHdiNi0wNFMwRjQxcnozZm1QX1djdnFPZDFLNUNTNmM4U2lEci1mT2Eza3AtVkxsZlFjNnJEQnN0ZFRRR1lTS3pWRmFHb2M3T0ozVks1RmlXNXk0ZWtUcjc5TFdwMUc5dFY4ejJRdmFZRjEydVVkMU1zQ1ZrOEwxZzA2S0xOb0FpREZya2R6Tk16dW9LTlp4SGtUeWZmVTRmN2t1NlZsdDF0TF90SmY2VjVpamE1dldfWnNoWTRUdnNOeTBuR3ZtUVFUd1k2NTFiWVlFUm1ZejQtVmdGWDJhY3F6azd4VmJxSzdEeG5GRVYxeFpCellueUY3cl9yRHgwTk85ZDdTVllWbjdB?oc=5",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiywJBVV95cUxPcmwzc21VZkhpOVc4V20xV3lCV3kwWFFtcWlLdmFoN0JneGgtLTFHelhZaWQ2YUg4d2hKYTVaSVdRcVR4ekM5dHdiNi0wNFMwRjQxcnozZm1QX1djdnFPZDFLNUNTNmM4U2lEci1mT2Eza3AtVkxsZlFjNnJEQnN0ZFRRR1lTS3pWRmFHb2M3T0ozVks1RmlXNXk0ZWtUcjc5TFdwMUc5dFY4ejJRdmFZRjEydVVkMU1zQ1ZrOEwxZzA2S0xOb0FpREZya2R6Tk16dW9LTlp4SGtUeWZmVTRmN2t1NlZsdDF0TF90SmY2VjVpamE1dldfWnNoWTRUdnNOeTBuR3ZtUVFUd1k2NTFiWVlFUm1ZejQtVmdGWDJhY3F6azd4VmJxSzdEeG5GRVYxeFpCellueUY3cl9yRHgwTk85ZDdTVllWbjdB?oc=5\" target=\"_blank\">مسؤول في تشاتام هاوس للجزيرة نت: سباق الذكاء الاصطناعي يهدد العالم</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">الجزيرة نت</font>",
+      "date": "Sun, 06 Dec 2026 15:07:01 GMT",
+      "source": "Google News تكنولوجيا",
+      "sourceScore": 6,
+      "sourceType": "aggregator",
+      "cat": "تكنولوجيا",
+      "image": "",
+      "sourceCount": 1,
+      "sources": [
+        "Google News تكنولوجيا"
+      ]
+    },
+    {
+      "title": "بعد ثغرات التشفير.. هل أصبحت حساباتنا البنكية في خطر؟ - الجزيرة نت",
+      "link": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxNU3pwaElXVmFueTdxRzFLam5SMFFwRmU1YjFid3NPeC1wbktOak5yd0M3OTl1U3A5aWRpV3h0ajlpbkRmX3NsckFmSHVvYmtZeVhKbHNHSmRDT290dG02X1ViMlpBR0xiM3doMVJNZlJOaGVvcFo2YTJVandMWXRQWV9lc09SS1N6bHhURGEwWkZzQzhVdGVSN1lSMFIxTGV4d280Z0h1VU51UGxUc3pZczh1bzEzQlRTVDhnV2hlTXBmTmRMejllbm04UVdvdTlWMG11YkxkQlVGd05MLUpyVjZ4MXBNUUJqOExxLS1iM1ZGSXRkMVc1ejhJOHd5Ykh5QUNQZVJWZjRtWi1wc2s2Smc5Q1FCcVRhS1dvMDVSb3padElnR0VUanNlS01mazZIOW5OVktDTnh4V3UtbTlycndURU1KWndvNHJpZHUzbmo?oc=5",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMi0AJBVV95cUxNU3pwaElXVmFueTdxRzFLam5SMFFwRmU1YjFid3NPeC1wbktOak5yd0M3OTl1U3A5aWRpV3h0ajlpbkRmX3NsckFmSHVvYmtZeVhKbHNHSmRDT290dG02X1ViMlpBR0xiM3doMVJNZlJOaGVvcFo2YTJVandMWXRQWV9lc09SS1N6bHhURGEwWkZzQzhVdGVSN1lSMFIxTGV4d280Z0h1VU51UGxUc3pZczh1bzEzQlRTVDhnV2hlTXBmTmRMejllbm04UVdvdTlWMG11YkxkQlVGd05MLUpyVjZ4MXBNUUJqOExxLS1iM1ZGSXRkMVc1ejhJOHd5Ykh5QUNQZVJWZjRtWi1wc2s2Smc5Q1FCcVRhS1dvMDVSb3padElnR0VUanNlS01mazZIOW5OVktDTnh4V3UtbTlycndURU1KWndvNHJpZHUzbmo?oc=5\" target=\"_blank\">بعد ثغرات التشفير.. هل أصبحت حساباتنا البنكية في خطر؟</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">الجزيرة نت</font>",
+      "date": "Sun, 06 Dec 2026 15:02:20 GMT",
+      "source": "Google News تكنولوجيا",
+      "sourceScore": 6,
+      "sourceType": "aggregator",
+      "cat": "تكنولوجيا",
+      "image": "",
+      "sourceCount": 1,
+      "sources": [
+        "Google News تكنولوجيا"
+      ]
+    },
+    {
+      "title": "الذكاء الاصطناعي يتعلم فن النكتة.. هل يفهم الفكاهة؟ - مجلة الرجل",
+      "link": "https://news.google.com/rss/articles/CBMi8wNBVV95cUxQb0w2ZEtobktLVk9TUEpZNF84OFlESW11ZnVHOHd1WFBMT0N2TWlmOUlGTGJEUTZLdXdOMFBLQmlfNkRyNDNxRG9HbnJRSXNOQWMtU25Ed05pQS05NDRTSXJ3ZkY5N05NMU81TnZoNUVOOFlaOFpfbFdkOUoxZGQ0ekhKUG0tbFhNRUkxT1JrWDBqYmJoTFZSUkxONVlLbTNiRXFrTXg2cmREQ3R0ZmpZN3M4b0NfUXEtVXl1S0F0a1pqeUs4T3BSdEp4TkxjeWwzUjctaHZLd2dPR0E3eVJZeE5ENkJBcXBKSjJreVhGMXJWUnJMQkw0dVBGV3B4RzBqTXBvejlTUUFQQ01hRXVlTUtLSnEtanA4MDZOSzgzUzdBcVpmTVZwWURhSWltdVJ6MjM1LVd3UFdVVGU0LVJHVDdyUDktaXAtVEltRDZEZ21IcEZZYTBfX0RxMWpZZzVYYVZoTWJIamNGWmo4SFVDNTVCMDBtSlNnRUdxbHk0MGVyZGxvMlBrRlUwdE0wSzFBOTVNSzNmSF9raVYtNHFlbElEMk9GNlYwQV9CRzNKVzhrNWFfR3gyZHZlUHllYjlOU2gzckhyakJQQUp5Y2dNQkVWTVhIREpPbHBtNWR3VlB0VjFiYTRWZ2h0VFZZUmtscVgw?oc=5",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMi8wNBVV95cUxQb0w2ZEtobktLVk9TUEpZNF84OFlESW11ZnVHOHd1WFBMT0N2TWlmOUlGTGJEUTZLdXdOMFBLQmlfNkRyNDNxRG9HbnJRSXNOQWMtU25Ed05pQS05NDRTSXJ3ZkY5N05NMU81TnZoNUVOOFlaOFpfbFdkOUoxZGQ0ekhKUG0tbFhNRUkxT1JrWDBqYmJoTFZSUkxONVlLbTNiRXFrTXg2cmREQ3R0ZmpZN3M4b0NfUXEtVXl1S0F0a1pqeUs4T3BSdEp4TkxjeWwzUjctaHZLd2dPR0E3eVJZeE5ENkJBcXBKSjJreVhGMXJWUnJMQkw0dVBGV3B4RzBqTXBvejlTUUFQQ01hRXVlTUtLSnEtanA4MDZOSzgzUzdBcVpmTVZwWURhSWltdVJ6MjM1LVd3UFdVVGU0LVJHVDdyUDktaXAtVEltRDZEZ21IcEZZYTBfX0RxMWpZZzVYYVZoTWJIamNGWmo4SFVDNTVCMDBtSlNnRUdxbHk0MGVyZGxvMlBrRlUwdE0wSzFBOTVNSzNmSF9raVYtNHFlbElEMk9GNlYwQV9CRzNKVzhrNWFfR3gyZHZlUHllYjlOU2gzckhyakJQQUp5Y2dNQkVWTVhIREpPbHBtNWR3VlB0VjFiYTRWZ2h0VFZZUmtscVgw?oc=5\" target=\"_blank\">الذكاء الاصطناعي يتعلم فن النكتة.. هل يفهم الفكاهة؟</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">مجلة الرجل</font>",
+      "date": "Sun, 06 Dec 2026 14:53:52 GMT",
+      "source": "Google News تكنولوجيا",
+      "sourceScore": 6,
+      "sourceType": "aggregator",
+      "cat": "تكنولوجيا",
+      "image": "",
+      "sourceCount": 1,
+      "sources": [
+        "Google News تكنولوجيا"
       ]
     },
     {
@@ -819,21 +1151,6 @@
       "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBCTHp2OHc0Yzg0VUhSMHg0WUI4QmJsX253RHg0ZzMxVndaMkVpN1duWERNTXhRX1YwQVRNWDlGYUxtUkpjMGM3SjhlTU5Jd1VTUGNz?oc=5",
       "description": "<a href=\"https://news.google.com/rss/articles/CBMiU0FVX3lxTFBCTHp2OHc0Yzg0VUhSMHg0WUI4QmJsX253RHg0ZzMxVndaMkVpN1duWERNTXhRX1YwQVRNWDlGYUxtUkpjMGM3SjhlTU5Jd1VTUGNz?oc=5\" target=\"_blank\">رئيس جامعة عجلون الوطنية يشارك في جلسة حوارية دولية حول الفضاء والعلوم والطيران</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">وكالة عمون الاخبارية</font>",
       "date": "Wed, 11 Nov 2026 20:13:30 GMT",
-      "source": "Google News علوم",
-      "sourceScore": 6,
-      "sourceType": "aggregator",
-      "cat": "علوم",
-      "image": "",
-      "sourceCount": 1,
-      "sources": [
-        "Google News علوم"
-      ]
-    },
-    {
-      "title": "جامعة بني سويف تنظم لقاءً مع رائد أعمال ومؤتمرًا طبيًا وندوة توعوية للطلاب - المصري اليوم",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9VY2g1UEYtQlJQd0hMWG1WQU1sSnVmM2hKR3FJREdHdncyTGNoaGo2bjE2bFhtTVVxa3RUYjk0bG53Y0xhWl9MYTdYUUJ1cWJyWVliZmtLWlRoMTFPR2xJ?oc=5",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTE9VY2g1UEYtQlJQd0hMWG1WQU1sSnVmM2hKR3FJREdHdncyTGNoaGo2bjE2bFhtTVVxa3RUYjk0bG53Y0xhWl9MYTdYUUJ1cWJyWVliZmtLWlRoMTFPR2xJ?oc=5\" target=\"_blank\">جامعة بني سويف تنظم لقاءً مع رائد أعمال ومؤتمرًا طبيًا وندوة توعوية للطلاب</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">المصري اليوم</font>",
-      "date": "Sun, 01 Nov 2026 07:00:00 GMT",
       "source": "Google News علوم",
       "sourceScore": 6,
       "sourceType": "aggregator",
@@ -1014,6 +1331,21 @@
       "link": "https://news.google.com/rss/articles/CBMi5wRBVV95cUxOM0J4RXFqbnZlLVVYUEZkaTJMNlZLSXlEOURJaUxyaTBPWU4xSUwya18tai16dS03QXY3Qy11aE00U20zOTlSSnp6dVBPdDJPN0FqMW5zQXFlQzNIUW5ERjZCTS1XVDRDRWhJWFJYZ3hTVG5ZV2szUmRhSnNjZndxS1FncFZkakVPNjRPX0tYamJveDRZTUtOaGZjdnpERTMwdnduTjVXRzd0UENzVkIzZFQtNTFPTXg4MXRXa1NfXzB1bHBJSE1idDVZanlpY2tHTVBfTW5PZ3hUcXBwekl4cFotNEk3V1FxejhCMHZibGFhV3RrYl9QNlNqdHltbml0Yy1vWDl0UkpHZWY4RzNqcW1BX0xJQVZEbzZzSnFxMFBXbzJYckY5TjBmODVDRDZ2NXFXZ1BNcnYtcWtlRWsta3N5djh2bGNaOHVJRm1yWVZrRjMwUXpZeEU1WGFzZ2tTdklia1BkQVctTGFpeXljcmIxSXBPRmpZSFhld2VSUGpiQjFJSHJjX0x0YXJMY3NqZVV5YU00dXhOc25Zem5PZFZkM1d3aXdIWERaRndWLTRpenh2aUZGSG0wUlJ3TlJfeHlzX3pMY2ctUGVha3RmVTNIcGY2Rl9kb3BHX3RaR0d4bWNXVzdSY2pkenRBX2pzYW9GS1VsckVyTUg3RFl3Yko4RFhBUDlhS1QwNmJHT2k2U0d6Q3hxTXpYdml2OVo0WTBCaDNDMDFTM0hxQWFVMWVWcEplZ1hneVlzMVhFUW9qazk3ZjNmUkxRUFFQQjFlNi1aS1VFbV9rX0JfdTNtYmstMDNDazA?oc=5",
       "description": "<a href=\"https://news.google.com/rss/articles/CBMi5wRBVV95cUxOM0J4RXFqbnZlLVVYUEZkaTJMNlZLSXlEOURJaUxyaTBPWU4xSUwya18tai16dS03QXY3Qy11aE00U20zOTlSSnp6dVBPdDJPN0FqMW5zQXFlQzNIUW5ERjZCTS1XVDRDRWhJWFJYZ3hTVG5ZV2szUmRhSnNjZndxS1FncFZkakVPNjRPX0tYamJveDRZTUtOaGZjdnpERTMwdnduTjVXRzd0UENzVkIzZFQtNTFPTXg4MXRXa1NfXzB1bHBJSE1idDVZanlpY2tHTVBfTW5PZ3hUcXBwekl4cFotNEk3V1FxejhCMHZibGFhV3RrYl9QNlNqdHltbml0Yy1vWDl0UkpHZWY4RzNqcW1BX0xJQVZEbzZzSnFxMFBXbzJYckY5TjBmODVDRDZ2NXFXZ1BNcnYtcWtlRWsta3N5djh2bGNaOHVJRm1yWVZrRjMwUXpZeEU1WGFzZ2tTdklia1BkQVctTGFpeXljcmIxSXBPRmpZSFhld2VSUGpiQjFJSHJjX0x0YXJMY3NqZVV5YU00dXhOc25Zem5PZFZkM1d3aXdIWERaRndWLTRpenh2aUZGSG0wUlJ3TlJfeHlzX3pMY2ctUGVha3RmVTNIcGY2Rl9kb3BHX3RaR0d4bWNXVzdSY2pkenRBX2pzYW9GS1VsckVyTUg3RFl3Yko4RFhBUDlhS1QwNmJHT2k2U0d6Q3hxTXpYdml2OVo0WTBCaDNDMDFTM0hxQWFVMWVWcEplZ1hneVlzMVhFUW9qazk3ZjNmUkxRUFFQQjFlNi1aS1VFbV9rX0JfdTNtYmstMDNDazA?oc=5\" target=\"_blank\">الدكتور فاروق الباز :كنت أحلم بدراسة الطب ودخلت عالم الفضاء بسبب المجموع</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">الهيئة الوطنية للإعلام</font>",
       "date": "Wed, 25 Feb 2026 08:00:00 GMT",
+      "source": "Google News علوم",
+      "sourceScore": 6,
+      "sourceType": "aggregator",
+      "cat": "علوم",
+      "image": "",
+      "sourceCount": 1,
+      "sources": [
+        "Google News علوم"
+      ]
+    },
+    {
+      "title": "كلية الطب بالقوات المسلحة تفتح صرحا جديدا للمدنيين فقط.. مدير الكلية: الهدف تخريج طبيب «مدنى» يحمل سمات الانضباط والالتزام والتميز العلمى.. وتوسعات ضخمة ومعامل جديدة وشراكات دولية لتعزيز الاعتمادية الدولية - اليوم السابع",
+      "link": "https://news.google.com/rss/articles/CBMi9gNBVV95cUxPdzhoTVpTTHVRcnlGaEx6WGtqR0tFdmJ6ZlZvaFNDYVM0UUs2NUNweXBDR19KLUwyVXJ0cVFYdS16RVRBNE0zXzNxQWstZUo2T08zSjJJZmdjU0k1eU9mSURvYjJQNzJTZEdHdzcxd241azhPaUY3RUlPQXVld2JDLXBXaFhnNzBwemJqd2lzWkI1OG5VRjdfelAzVmF3U2tKZEd6dk8zMDBZNmhEczk4M1hJYk04Q0xCbUt0V2Q0cG1YQWVVaVRqcmVFMW92VHpKeVR4WF9JNEtmdHpNQmRIdWtJQlNEMUtjWlNmM3QxUW1hZ3ZMdThpZm12QUhsTmlXcUNpajN6YUY4aUY4TGN2M01fQ2w2Zy02d29iTDdlVVJmQ0V3VlpZcDRva19xOVgwZnBKallXWWdaUi1UZ1l0eWtHMnRYc0ZGRHVQM0tOTGREd0xZNlctQjJySjZTRWlQRGgxYUVYaDlreXJRUUZHWF93eXFVbEh0QW1DTG9wMjhCVmpscFdWWl9QMEw1NzBMM015ZVRtX3NGdERhcnZrTlJrUXQ4WXFIXy1FWmhKb2tLdUV6S1d3bUhISExFSDlZSFFMeC15VjhMb1dKV09lSWx5bXphWUVtaGRVQU1BUDlVTEZiT3hVV2FsTWhiaUhHSUd5ZHZR0gHwA0FVX3lxTFBNQmdVb3BDY2IwMmdjTjVTQndrWHZnWFNMZ3FIUThFZXpqVU5WcTJacVJQbXNReTJsX29hSzVqdWl3N2NZcEEwTVdnaHVUMEVrTkxBUFNNNnZ3bTZLWi0wQ2kyVldDMWJFdV9EVG53dENvWUxKeUVKRDZDalp3Z1dYTnlHcm8wdDBiVXgwV3hjdmZHUDFINHBjSGkzbnYyQ3BEZkxnSWJFV0V0T3YzNkJReUZOcmZWTVJLa2hBa0N6dnpPWFZFdU1XY1c2X0RFM0xzbXRwWkpQWU1tQnBNdzAtS2ZRTG5TS1BQa01qTjBVUFlVZzdtaW0tQmF1MTBpZ1JBQTlWeEZqXzh1LTNvdUd4MUZZT0VTNXFhVVd1bG5BX2JIOThWdkJSZG00TzRvdkVmZS1OMWxPZzBNOENCbGdpbXRVd1hfYS1ySkxRUDJrTDNWMHdXenVDTkRjQWpnWFA1UXZ1VlZxeDNmcjNKZllDSm80Zy1GTlFwa2NtMlBVZjZMOGlTbFdqMHh6RDg2a2RuV3VGczNrYjZxMHZKQnlGdnJybzFFTms2RWZYMG1mcDRZVjFkZ2VwaE5scWtENVNSQ0M0WFhleVhDQk84cy1TWnJsQmJERU1uME02ODVaVEtxZzZSdzZ6eDdWQkRkLWo?oc=5",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMi9gNBVV95cUxPdzhoTVpTTHVRcnlGaEx6WGtqR0tFdmJ6ZlZvaFNDYVM0UUs2NUNweXBDR19KLUwyVXJ0cVFYdS16RVRBNE0zXzNxQWstZUo2T08zSjJJZmdjU0k1eU9mSURvYjJQNzJTZEdHdzcxd241azhPaUY3RUlPQXVld2JDLXBXaFhnNzBwemJqd2lzWkI1OG5VRjdfelAzVmF3U2tKZEd6dk8zMDBZNmhEczk4M1hJYk04Q0xCbUt0V2Q0cG1YQWVVaVRqcmVFMW92VHpKeVR4WF9JNEtmdHpNQmRIdWtJQlNEMUtjWlNmM3QxUW1hZ3ZMdThpZm12QUhsTmlXcUNpajN6YUY4aUY4TGN2M01fQ2w2Zy02d29iTDdlVVJmQ0V3VlpZcDRva19xOVgwZnBKallXWWdaUi1UZ1l0eWtHMnRYc0ZGRHVQM0tOTGREd0xZNlctQjJySjZTRWlQRGgxYUVYaDlreXJRUUZHWF93eXFVbEh0QW1DTG9wMjhCVmpscFdWWl9QMEw1NzBMM015ZVRtX3NGdERhcnZrTlJrUXQ4WXFIXy1FWmhKb2tLdUV6S1d3bUhISExFSDlZSFFMeC15VjhMb1dKV09lSWx5bXphWUVtaGRVQU1BUDlVTEZiT3hVV2FsTWhiaUhHSUd5ZHZR0gHwA0FVX3lxTFBNQmdVb3BDY2IwMmdjTjVTQndrWHZnWFNMZ3FIUThFZXpqVU5WcTJacVJQbXNReTJsX29hSzVqdWl3N2NZcEEwTVdnaHVUMEVrTkxBUFNNNnZ3bTZLWi0wQ2kyVldDMWJFdV9EVG53dENvWUxKeUVKRDZDalp3Z1dYTnlHcm8wdDBiVXgwV3hjdmZHUDFINHBjSGkzbnYyQ3BEZkxnSWJFV0V0T3YzNkJReUZOcmZWTVJLa2hBa0N6dnpPWFZFdU1XY1c2X0RFM0xzbXRwWkpQWU1tQnBNdzAtS2ZRTG5TS1BQa01qTjBVUFlVZzdtaW0tQmF1MTBpZ1JBQTlWeEZqXzh1LTNvdUd4MUZZT0VTNXFhVVd1bG5BX2JIOThWdkJSZG00TzRvdkVmZS1OMWxPZzBNOENCbGdpbXRVd1hfYS1ySkxRUDJrTDNWMHdXenVDTkRjQWpnWFA1UXZ1VlZxeDNmcjNKZllDSm80Zy1GTlFwa2NtMlBVZjZMOGlTbFdqMHh6RDg2a2RuV3VGczNrYjZxMHZKQnlGdnJybzFFTms2RWZYMG1mcDRZVjFkZ2VwaE5scWtENVNSQ0M0WFhleVhDQk84cy1TWnJsQmJERU1uME02ODVaVEtxZzZSdzZ6eDdWQkRkLWo?oc=5\" target=\"_blank\">كلية الطب بالقوات المسلحة تفتح صرحا جديدا للمدنيين فقط.. مدير الكلية: الهدف تخريج طبيب «مدنى» يحمل سمات الانضباط والالتزام والتميز العلمى.. وتوسعات ضخمة ومعامل جديدة وشراكات دولية لتعزيز الاعتمادية الدولية</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">اليوم السابع</font>",
+      "date": "Thu, 15 Jan 2026 08:00:00 GMT",
       "source": "Google News علوم",
       "sourceScore": 6,
       "sourceType": "aggregator",
